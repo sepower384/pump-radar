@@ -764,3 +764,4 @@
 {"t": "trend", "ts": 1795915207, "symbol": "LISTAUSDT", "base": "LISTA", "price": 0.1, "score": 66.8, "rs7": 48.3, "rs30": 67.2, "new": true}
 {"t": "trend", "ts": 1795915207, "symbol": "FETUSDT", "base": "FET", "price": 0.1233, "score": 65.6, "rs7": 15.2, "rs30": -1.2, "new": true}
 {"t": "trend", "ts": 1795915207, "symbol": "LTCUSDT", "base": "LTC", "price": 43.98, "score": 65.0, "rs7": 11.9, "rs30": 3.7, "new": true}
+{"t": "trend", "ts": 1795922405, "symbol": "OPGUSDT", "base": "OPG", "price": 0.1745, "score": 94.3, "rs7": 30.5, "rs30": 90.4, "new": true}
