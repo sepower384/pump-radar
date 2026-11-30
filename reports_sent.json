@@ -128,5 +128,15 @@
    "status": "ok",
    "message_id": 1393
   }
+ },
+ "W-2026-48": {
+  "at": 1796001691,
+  "file": "급등탐정_주간리포트_2026-48.pdf",
+  "ups": 99,
+  "scored": 91,
+  "telegram": {
+   "status": "ok",
+   "message_id": 1548
+  }
  }
 }
