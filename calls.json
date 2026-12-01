@@ -1648,11 +1648,11 @@
 "ref_price": 194.67,
 "target_pct": 2.0,
 "deadline": 1796245200,
-"status": "pending",
-"best_price": 194.67,
-"last_price": null,
-"result_pct": null,
-"resolved_ts": null,
-"reported": 0
+"status": "hit",
+"best_price": 200.93,
+"last_price": 200.93,
+"result_pct": 3.22,
+"resolved_ts": 1796145476,
+"reported": 1
 }
 ]
