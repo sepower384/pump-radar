@@ -1630,11 +1630,11 @@
 "ref_price": 58400.0,
 "target_pct": 2.0,
 "deadline": 1796193000,
-"status": "pending",
-"best_price": 59200.0,
-"last_price": 59000.0,
-"result_pct": 1.03,
-"resolved_ts": null,
-"reported": 0
+"status": "hit",
+"best_price": 59800.0,
+"last_price": 59800.0,
+"result_pct": 2.4,
+"resolved_ts": 1796123866,
+"reported": 1
 }
 ]
