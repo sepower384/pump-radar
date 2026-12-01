@@ -1618,5 +1618,23 @@
 "result_pct": -0.6,
 "resolved_ts": null,
 "reported": 0
+},
+{
+"id": 92,
+"ts": 1796095069,
+"market": "KR",
+"symbol": "0158S0",
+"name": "엘리스",
+"theme": "2026 하반기 신규상장",
+"leader": "하나에어로",
+"ref_price": 58400.0,
+"target_pct": 2.0,
+"deadline": 1796193000,
+"status": "pending",
+"best_price": 58400.0,
+"last_price": null,
+"result_pct": null,
+"resolved_ts": null,
+"reported": 0
 }
 ]
