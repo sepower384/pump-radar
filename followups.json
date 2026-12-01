@@ -14057,7 +14057,7 @@
 "cur_ts": 1795579200,
 "hi": 13.9,
 "lo": -62.24,
-"checked": 1796080821,
+"checked": 1796087904,
 "done": false
 },
 "stock|KR|039860|1792991998": {
@@ -14325,7 +14325,7 @@
 "cur_ts": 1795708800,
 "hi": 881.11,
 "lo": -22.45,
-"checked": 1796080821,
+"checked": 1796087904,
 "done": false
 },
 "coin|binance|BREVUSDT|1793114367": {
@@ -14710,7 +14710,7 @@
 "cur_ts": 1795780800,
 "hi": 578.2,
 "lo": -92.04,
-"checked": 1796080821,
+"checked": 1796087904,
 "done": false
 },
 "coin|binance|SHELLUSDT|1793193583": {
@@ -14861,7 +14861,7 @@
 "cur_ts": 1795809600,
 "hi": 14.95,
 "lo": -39.37,
-"checked": 1796080821,
+"checked": 1796087904,
 "done": false
 },
 "coin|bitget|IDOLUSDT|1793229586": {
@@ -14895,7 +14895,7 @@
 "cur_ts": 1795824000,
 "hi": 241.24,
 "lo": -29.88,
-"checked": 1796080821,
+"checked": 1796087904,
 "done": false
 },
 "coin|binance|LITEBUSDT|1793229592": {
@@ -15352,14 +15352,19 @@
 "r": -22.87,
 "hi": 7.04,
 "lo": -24.78
+},
+"h720": {
+"r": -41.64,
+"hi": 7.04,
+"lo": -46.04
 }
 },
-"cur": -43.55,
-"cur_ts": 1796004000,
+"cur": -41.94,
+"cur_ts": 1796090400,
 "hi": 7.04,
 "lo": -46.04,
-"checked": 1796001637,
-"done": false
+"checked": 1796087904,
+"done": true
 },
 "coin|binance|牛来USDT|1793517485": {
 "asset": "coin",

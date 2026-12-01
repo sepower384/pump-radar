@@ -138,5 +138,15 @@
    "status": "ok",
    "message_id": 1548
   }
+ },
+ "M-2026-11": {
+  "at": 1796087941,
+  "file": "급등탐정_월간리포트_2026-11.pdf",
+  "ups": 333,
+  "scored": 318,
+  "telegram": {
+   "status": "ok",
+   "message_id": 1579
+  }
  }
 }
