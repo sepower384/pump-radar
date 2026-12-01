@@ -1594,12 +1594,12 @@
 "ref_price": 53.88,
 "target_pct": 2.0,
 "deadline": 1796158800,
-"status": "pending",
-"best_price": 54.92,
-"last_price": 54.27,
-"result_pct": 0.72,
-"resolved_ts": null,
-"reported": 0
+"status": "hit",
+"best_price": 57.655,
+"last_price": 56.32,
+"result_pct": 7.01,
+"resolved_ts": 1796138278,
+"reported": 1
 },
 {
 "id": 91,
@@ -1612,12 +1612,12 @@
 "ref_price": 188.87,
 "target_pct": 2.0,
 "deadline": 1796158800,
-"status": "pending",
-"best_price": 188.87,
-"last_price": 187.74,
-"result_pct": -0.6,
-"resolved_ts": null,
-"reported": 0
+"status": "hit",
+"best_price": 198.85,
+"last_price": 194.64,
+"result_pct": 5.28,
+"resolved_ts": 1796138278,
+"reported": 1
 },
 {
 "id": 92,
@@ -1636,5 +1636,23 @@
 "result_pct": 2.4,
 "resolved_ts": 1796123866,
 "reported": 1
+},
+{
+"id": 93,
+"ts": 1796138285,
+"market": "US",
+"symbol": "VRT",
+"name": "Vertiv Holdings, LLC",
+"theme": "전력 인프라",
+"leader": "Bloom Energy Corporation",
+"ref_price": 194.67,
+"target_pct": 2.0,
+"deadline": 1796245200,
+"status": "pending",
+"best_price": 194.67,
+"last_price": null,
+"result_pct": null,
+"resolved_ts": null,
+"reported": 0
 }
 ]
