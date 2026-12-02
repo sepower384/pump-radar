@@ -1672,5 +1672,41 @@
 "result_pct": -3.84,
 "resolved_ts": null,
 "reported": 0
+},
+{
+"id": 95,
+"ts": 1796224666,
+"market": "US",
+"symbol": "PLTR",
+"name": "Palantir Technologies Inc.",
+"theme": "드론·방산",
+"leader": "Unusual Machines, Inc.",
+"ref_price": 183.31,
+"target_pct": 2.0,
+"deadline": 1796331600,
+"status": "pending",
+"best_price": 183.31,
+"last_price": null,
+"result_pct": null,
+"resolved_ts": null,
+"reported": 0
+},
+{
+"id": 96,
+"ts": 1796224666,
+"market": "US",
+"symbol": "ONDS",
+"name": "Ondas Inc",
+"theme": "드론·방산",
+"leader": "Unusual Machines, Inc.",
+"ref_price": 4.355,
+"target_pct": 2.0,
+"deadline": 1796331600,
+"status": "pending",
+"best_price": 4.355,
+"last_price": null,
+"result_pct": null,
+"resolved_ts": null,
+"reported": 0
 }
 ]
