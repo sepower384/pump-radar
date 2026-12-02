@@ -1654,5 +1654,23 @@
 "result_pct": 3.22,
 "resolved_ts": 1796145476,
 "reported": 1
+},
+{
+"id": 94,
+"ts": 1796188666,
+"market": "KR",
+"symbol": "001820",
+"name": "삼화콘덴서",
+"theme": "핵융합에너지",
+"leader": "모비스",
+"ref_price": 88600.0,
+"target_pct": 2.0,
+"deadline": 1796279400,
+"status": "pending",
+"best_price": 88600.0,
+"last_price": null,
+"result_pct": null,
+"resolved_ts": null,
+"reported": 0
 }
 ]
