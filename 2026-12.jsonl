@@ -70,3 +70,4 @@
 {"t": "trend", "ts": 1796195868, "symbol": "MUBUSDT", "base": "MUB", "price": 712.24, "score": 73.0, "rs7": 15.9, "rs30": 2.5, "new": true}
 {"t": "trend", "ts": 1796195868, "symbol": "SKYUSDT", "base": "SKY", "price": 0.05155, "score": 72.4, "rs7": 24.4, "rs30": 1.1, "new": true}
 {"t": "trend", "ts": 1796195868, "symbol": "KORUBUSDT", "base": "KORUB", "price": 7.64, "score": 67.3, "rs7": 47.7, "rs30": -16.0, "new": true}
+{"t": "trend", "ts": 1796203052, "symbol": "INTCBUSDT", "base": "INTCB", "price": 60.5, "score": 69.2, "rs7": 12.6, "rs30": 22.8, "new": true}
