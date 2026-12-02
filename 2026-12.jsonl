@@ -71,3 +71,6 @@
 {"t": "trend", "ts": 1796195868, "symbol": "SKYUSDT", "base": "SKY", "price": 0.05155, "score": 72.4, "rs7": 24.4, "rs30": 1.1, "new": true}
 {"t": "trend", "ts": 1796195868, "symbol": "KORUBUSDT", "base": "KORUB", "price": 7.64, "score": 67.3, "rs7": 47.7, "rs30": -16.0, "new": true}
 {"t": "trend", "ts": 1796203052, "symbol": "INTCBUSDT", "base": "INTCB", "price": 60.5, "score": 69.2, "rs7": 12.6, "rs30": 22.8, "new": true}
+{"t": "trend", "ts": 1796210288, "symbol": "MEMEUSDT", "base": "MEME", "price": 0.000892, "score": 74.9, "rs7": 215.0, "rs30": 172.1, "new": true}
+{"t": "trend", "ts": 1796210288, "symbol": "TQQQBUSDT", "base": "TQQQB", "price": 51.59, "score": 72.4, "rs7": 19.8, "rs30": 5.7, "new": true}
+{"t": "trend", "ts": 1796210288, "symbol": "MARSCOINUSDT", "base": "MARSCOIN", "price": 0.0359, "score": 67.5, "rs7": 31.0, "rs30": -13.1, "new": true}
