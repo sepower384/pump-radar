@@ -1685,9 +1685,9 @@
 "target_pct": 2.0,
 "deadline": 1796331600,
 "status": "pending",
-"best_price": 183.84,
-"last_price": 183.84,
-"result_pct": 0.29,
+"best_price": 184.17,
+"last_price": 182.9,
+"result_pct": -0.22,
 "resolved_ts": null,
 "reported": 0
 },
@@ -1702,12 +1702,12 @@
 "ref_price": 4.355,
 "target_pct": 2.0,
 "deadline": 1796331600,
-"status": "pending",
-"best_price": 4.382,
-"last_price": 4.36,
-"result_pct": 0.11,
-"resolved_ts": null,
-"reported": 0
+"status": "hit",
+"best_price": 4.48,
+"last_price": 4.47,
+"result_pct": 2.87,
+"resolved_ts": 1796311066,
+"reported": 1
 },
 {
 "id": 97,
