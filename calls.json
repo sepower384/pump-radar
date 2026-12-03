@@ -1722,8 +1722,26 @@
 "deadline": 1796365800,
 "status": "pending",
 "best_price": 26800.0,
-"last_price": 25950.0,
-"result_pct": -3.17,
+"last_price": 25850.0,
+"result_pct": -3.54,
+"resolved_ts": null,
+"reported": 0
+},
+{
+"id": 98,
+"ts": 1796275073,
+"market": "KR",
+"symbol": "443670",
+"name": "에스피소프트",
+"theme": "딥페이크(deepfake)",
+"leader": "아이씨티케이",
+"ref_price": 6130.0,
+"target_pct": 2.0,
+"deadline": 1796365800,
+"status": "pending",
+"best_price": 6130.0,
+"last_price": null,
+"result_pct": null,
 "resolved_ts": null,
 "reported": 0
 }
