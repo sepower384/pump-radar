@@ -1666,12 +1666,12 @@
 "ref_price": 88600.0,
 "target_pct": 2.0,
 "deadline": 1796279400,
-"status": "pending",
-"best_price": 88600.0,
-"last_price": 87100.0,
-"result_pct": -1.69,
-"resolved_ts": null,
-"reported": 0
+"status": "hit",
+"best_price": 95000.0,
+"last_price": 92900.0,
+"result_pct": 7.22,
+"resolved_ts": 1796260662,
+"reported": 1
 },
 {
 "id": 95,
@@ -1706,6 +1706,24 @@
 "best_price": 4.382,
 "last_price": 4.36,
 "result_pct": 0.11,
+"resolved_ts": null,
+"reported": 0
+},
+{
+"id": 97,
+"ts": 1796260675,
+"market": "KR",
+"symbol": "347700",
+"name": "스피어",
+"theme": "스페이스X(SpaceX)",
+"leader": "미래에셋벤처투자",
+"ref_price": 26800.0,
+"target_pct": 2.0,
+"deadline": 1796365800,
+"status": "pending",
+"best_price": 26800.0,
+"last_price": null,
+"result_pct": null,
 "resolved_ts": null,
 "reported": 0
 }
