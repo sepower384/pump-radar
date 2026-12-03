@@ -102,3 +102,6 @@
 {"t": "trend", "ts": 1796289459, "symbol": "MUBUSDT", "base": "MUB", "price": 737.5, "score": 87.5, "rs7": 31.4, "rs30": 19.0, "new": true}
 {"t": "trend", "ts": 1796289459, "symbol": "KORUBUSDT", "base": "KORUB", "price": 8.41, "score": 84.0, "rs7": 71.2, "rs30": 4.2, "new": true}
 {"t": "trend", "ts": 1796289459, "symbol": "GOOGLBUSDT", "base": "GOOGLB", "price": 291.26, "score": 74.6, "rs7": 15.0, "rs30": 44.8, "new": true}
+{"t": "pump", "ts": 1796296684, "market": "binance", "symbol": "STRKUSDT", "base": "STRK", "price": 0.0326, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 5.13, "chg2h": 7.81, "chg24h": 22.7, "qvol": 18963444.1298566, "vol_x": 1.0, "off_high": -0.64, "direction": "up", "tag": "검색 급증", "tags": ["검색 급증"], "conf": "낮음", "headline": "Starknet 급등 — 관심 급증", "news": ""}
+{"t": "trend", "ts": 1796296691, "symbol": "INTCBUSDT", "base": "INTCB", "price": 60.51, "score": 85.8, "rs7": 25.8, "rs30": 43.4, "new": true}
+{"t": "trend", "ts": 1796296691, "symbol": "TQQQBUSDT", "base": "TQQQB", "price": 51.51, "score": 83.3, "rs7": 29.2, "rs30": 23.2, "new": true}
