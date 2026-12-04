@@ -14649,7 +14649,7 @@
 "ts": 1793179176.0,
 "price": 0.0115386,
 "note": "원인 미확인",
-"repeats": 10,
+"repeats": 11,
 "res": {
 "h24": {
 "r": -13.26,
@@ -14861,7 +14861,7 @@
 "cur_ts": 1795809600,
 "hi": 14.95,
 "lo": -39.37,
-"checked": 1796390259,
+"checked": 1796397522,
 "done": false
 },
 "coin|bitget|IDOLUSDT|1793229586": {
@@ -14873,7 +14873,7 @@
 "ts": 1793229586.0,
 "price": 0.01399,
 "note": "원인 미확인",
-"repeats": 18,
+"repeats": 19,
 "res": {
 "h24": {
 "r": 1.0,
@@ -14895,7 +14895,7 @@
 "cur_ts": 1795824000,
 "hi": 241.24,
 "lo": -29.88,
-"checked": 1796390259,
+"checked": 1796397522,
 "done": false
 },
 "coin|binance|LITEBUSDT|1793229592": {
@@ -15748,7 +15748,7 @@
 "cur_ts": 1796227200,
 "hi": 194.33,
 "lo": -19.73,
-"checked": 1796390259,
+"checked": 1796397522,
 "done": false
 },
 "stock|US|LOAR|1793632692": {
@@ -19143,7 +19143,7 @@
 "ts": 1794633453.0,
 "price": 293.18,
 "note": "우상향 점수 70.9",
-"repeats": 8,
+"repeats": 9,
 "res": {
 "h24": {
 "r": -0.37,
@@ -23074,13 +23074,18 @@
 "r": -14.26,
 "hi": 0.76,
 "lo": -18.85
+},
+"h72": {
+"r": -19.82,
+"hi": 0.76,
+"lo": -22.63
 }
 },
-"cur": -14.49,
-"cur_ts": 1796223600,
+"cur": -23.03,
+"cur_ts": 1796396400,
 "hi": 0.76,
-"lo": -18.85,
-"checked": 1796224667,
+"lo": -24.68,
+"checked": 1796397522,
 "done": false
 },
 "coin|binance|TRUMPUSDT|1796138272": {
@@ -23098,13 +23103,18 @@
 "r": -7.0,
 "hi": 29.52,
 "lo": -9.22
+},
+"h72": {
+"r": -6.65,
+"hi": 29.52,
+"lo": -13.89
 }
 },
-"cur": -8.87,
-"cur_ts": 1796234400,
+"cur": -7.35,
+"cur_ts": 1796400000,
 "hi": 29.52,
-"lo": -9.22,
-"checked": 1796231864,
+"lo": -13.89,
+"checked": 1796397522,
 "done": false
 },
 "coin|binance|EWYBUSDT|1796138278": {
@@ -23122,13 +23132,18 @@
 "r": 2.49,
 "hi": 3.08,
 "lo": 0.01
+},
+"h72": {
+"r": 1.4,
+"hi": 8.46,
+"lo": -0.45
 }
 },
-"cur": 1.61,
-"cur_ts": 1796234400,
-"hi": 3.08,
-"lo": 0.01,
-"checked": 1796231864,
+"cur": 1.09,
+"cur_ts": 1796400000,
+"hi": 8.46,
+"lo": -0.45,
+"checked": 1796397522,
 "done": false
 },
 "coin|binance|INTCBUSDT|1796145476": {
@@ -23140,7 +23155,7 @@
 "ts": 1796145476.0,
 "price": 62.44,
 "note": "우상향 점수 67.9",
-"repeats": 5,
+"repeats": 6,
 "res": {
 "h24": {
 "r": -3.73,
@@ -23489,6 +23504,126 @@
 "hi": 35.74,
 "lo": -6.99,
 "checked": 1796390259,
+"done": false
+},
+"coin|binance|ALGOUSDT|1796303860": {
+"asset": "coin",
+"kind": "pump",
+"market": "binance",
+"symbol": "ALGOUSDT",
+"name": "ALGO",
+"ts": 1796303860.0,
+"price": 0.1068,
+"note": "뉴스",
+"repeats": 4,
+"res": {
+"h24": {
+"r": -1.22,
+"hi": 2.53,
+"lo": -12.83
+}
+},
+"cur": -6.46,
+"cur_ts": 1796400000,
+"hi": 2.53,
+"lo": -12.83,
+"checked": 1796397522,
+"done": false
+},
+"coin|binance|CKBUSDT|1796303860": {
+"asset": "coin",
+"kind": "pump",
+"market": "binance",
+"symbol": "CKBUSDT",
+"name": "CKB",
+"ts": 1796303860.0,
+"price": 0.000984,
+"note": "원인 미확인",
+"repeats": 2,
+"res": {
+"h24": {
+"r": -2.95,
+"hi": 8.54,
+"lo": -12.7
+}
+},
+"cur": -2.13,
+"cur_ts": 1796400000,
+"hi": 8.54,
+"lo": -12.7,
+"checked": 1796397522,
+"done": false
+},
+"coin|binance|QNTBUSDT|1796311060": {
+"asset": "coin",
+"kind": "pump",
+"market": "binance",
+"symbol": "QNTBUSDT",
+"name": "QNTB",
+"ts": 1796311060.0,
+"price": 50.23,
+"note": "원인 미확인",
+"repeats": 2,
+"res": {
+"h24": {
+"r": 10.45,
+"hi": 15.05,
+"lo": 2.43
+}
+},
+"cur": 13.14,
+"cur_ts": 1796400000,
+"hi": 15.05,
+"lo": 2.43,
+"checked": 1796397522,
+"done": false
+},
+"stock|US|LSCC|1796311075": {
+"asset": "stock",
+"kind": "stock",
+"market": "US",
+"symbol": "LSCC",
+"name": "Lattice Semiconductor Corpor",
+"ts": 1796311075.0,
+"price": 150.17,
+"note": "AI 반도체 대장주",
+"repeats": 1,
+"res": {
+"h24": {
+"r": -4.13,
+"hi": 3.71,
+"lo": -8.1
+}
+},
+"cur": -8.16,
+"cur_ts": 1796418000,
+"hi": 3.71,
+"lo": -9.96,
+"checked": 1796397522,
+"done": false
+},
+"stock|US|ARQQ|1796311075": {
+"asset": "stock",
+"kind": "stock",
+"market": "US",
+"symbol": "ARQQ",
+"name": "Arqit Quantum Inc.",
+"ts": 1796311075.0,
+"price": 24.13,
+"note": "양자컴퓨팅 대장주",
+"repeats": 1,
+"res": {
+"h24": {
+"r": 7.96,
+"hi": 24.37,
+"lo": -10.28
+}
+},
+"cur": 5.84,
+"cur_ts": 1796418000,
+"hi": 24.37,
+"lo": -10.28,
+"checked": 1796397522,
 "done": false
 }
 }
