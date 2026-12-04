@@ -154,3 +154,4 @@
 {"t": "trend", "ts": 1796411869, "symbol": "EWYBUSDT", "base": "EWYB", "price": 148.44, "score": 97.0, "rs7": 32.6, "rs30": 58.9, "new": true}
 {"t": "trend", "ts": 1796411869, "symbol": "TSLABUSDT", "base": "TSLAB", "price": 413.58, "score": 94.7, "rs7": 25.4, "rs30": 75.7, "new": true}
 {"t": "trend", "ts": 1796411869, "symbol": "TQQQBUSDT", "base": "TQQQB", "price": 50.05, "score": 87.5, "rs7": 24.5, "rs30": 31.2, "new": true}
+{"t": "trend", "ts": 1796419061, "symbol": "SPCXBUSDT", "base": "SPCXB", "price": 132.04, "score": 91.6, "rs7": 23.2, "rs30": 63.9, "new": true}
