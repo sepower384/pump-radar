@@ -1720,12 +1720,12 @@
 "ref_price": 26800.0,
 "target_pct": 2.0,
 "deadline": 1796365800,
-"status": "pending",
+"status": "miss",
 "best_price": 26800.0,
-"last_price": 21600.0,
-"result_pct": -19.4,
-"resolved_ts": null,
-"reported": 0
+"last_price": 21500.0,
+"result_pct": -19.78,
+"resolved_ts": 1796368659,
+"reported": 1
 },
 {
 "id": 98,
