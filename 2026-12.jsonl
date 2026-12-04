@@ -155,3 +155,7 @@
 {"t": "trend", "ts": 1796411869, "symbol": "TSLABUSDT", "base": "TSLAB", "price": 413.58, "score": 94.7, "rs7": 25.4, "rs30": 75.7, "new": true}
 {"t": "trend", "ts": 1796411869, "symbol": "TQQQBUSDT", "base": "TQQQB", "price": 50.05, "score": 87.5, "rs7": 24.5, "rs30": 31.2, "new": true}
 {"t": "trend", "ts": 1796419061, "symbol": "SPCXBUSDT", "base": "SPCXB", "price": 132.04, "score": 91.6, "rs7": 23.2, "rs30": 63.9, "new": true}
+{"t": "pump", "ts": 1796426296, "market": "binance", "symbol": "SOXSBUSDT", "base": "SOXSB", "price": 48.29, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 2.53, "chg2h": 3.49, "chg24h": 23.69, "qvol": 18295856.394, "vol_x": 3.9, "off_high": -1.59, "direction": "up", "tag": "ETF", "tags": ["ETF", "거래량 폭증"], "conf": "높음", "headline": "SOXSB 급등 — ETF 재료", "news": "Direxion Semiconductor Bear 3X ETF Tokenized bStocks Price (SOXSB/USD) Today | Live Price, Mark (Binance)"}
+{"t": "trend", "ts": 1796426301, "symbol": "ANTBUSDT", "base": "ANTB", "price": 125.79, "score": 98.4, "rs7": 84.2, "rs30": 81.2, "new": true}
+{"t": "trend", "ts": 1796426301, "symbol": "MUBUSDT", "base": "MUB", "price": 716.69, "score": 97.9, "rs7": 48.3, "rs30": 65.4, "new": true}
+{"t": "trend", "ts": 1796426301, "symbol": "SKHYBUSDT", "base": "SKHYB", "price": 129.54, "score": 97.8, "rs7": 45.6, "rs30": 68.8, "new": true}
