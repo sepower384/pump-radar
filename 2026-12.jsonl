@@ -159,3 +159,4 @@
 {"t": "trend", "ts": 1796426301, "symbol": "ANTBUSDT", "base": "ANTB", "price": 125.79, "score": 98.4, "rs7": 84.2, "rs30": 81.2, "new": true}
 {"t": "trend", "ts": 1796426301, "symbol": "MUBUSDT", "base": "MUB", "price": 716.69, "score": 97.9, "rs7": 48.3, "rs30": 65.4, "new": true}
 {"t": "trend", "ts": 1796426301, "symbol": "SKHYBUSDT", "base": "SKHYB", "price": 129.54, "score": 97.8, "rs7": 45.6, "rs30": 68.8, "new": true}
+{"t": "pump", "ts": 1796433458, "market": "bitget", "symbol": "OUSDT", "base": "O", "price": 0.76071, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 15.05, "chg2h": 32.42, "chg24h": 29.65, "qvol": 980016.4424587, "vol_x": 0.5, "off_high": -2.68, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "o1.exchange 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
