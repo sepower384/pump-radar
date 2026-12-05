@@ -173,3 +173,8 @@
 {"t": "trend", "ts": 1796462266, "symbol": "TSLABUSDT", "base": "TSLAB", "price": 409.03, "score": 95.9, "rs7": 35.4, "rs30": 101.3, "new": true}
 {"t": "trend", "ts": 1796462266, "symbol": "SPCXBUSDT", "base": "SPCXB", "price": 131.37, "score": 95.2, "rs7": 31.2, "rs30": 82.3, "new": true}
 {"t": "pump", "ts": 1796469462, "market": "binance", "symbol": "MEMEUSDT", "base": "MEME", "price": 0.000509, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 13.62, "chg2h": 18.65, "chg24h": 30.51, "qvol": 12801996.581115, "vol_x": 1.4, "off_high": -4.5, "direction": "up", "tag": "뉴스", "tags": ["뉴스", "뉴스"], "conf": "높음", "headline": "Memecoin 급등 — 뉴스 재료", "news": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec (Cointelegraph)"}
+{"t": "pump", "ts": 1796476687, "market": "bitget", "symbol": "UAIUSDT", "base": "UAI", "price": 0.04162, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 1.66, "chg2h": 4.26, "chg24h": 55.3, "qvol": 1949879.3661196, "vol_x": 0.8, "off_high": -11.08, "direction": "up", "tag": "뉴스", "tags": ["뉴스"], "conf": "높음", "headline": "UnifAI Network 급등 — 뉴스 재료", "news": "UnifAI Network Price Jumps 65%: Can UAI Recover Its Fall? (SunCrypto)"}
+{"t": "trend", "ts": 1796476693, "symbol": "ANTBUSDT", "base": "ANTB", "price": 128.69, "score": 98.6, "rs7": 101.5, "rs30": 100.4, "new": true}
+{"t": "trend", "ts": 1796476693, "symbol": "MUBUSDT", "base": "MUB", "price": 710.68, "score": 98.1, "rs7": 58.9, "rs30": 88.9, "new": true}
+{"t": "trend", "ts": 1796476693, "symbol": "SKHYBUSDT", "base": "SKHYB", "price": 129.49, "score": 98.0, "rs7": 56.7, "rs30": 84.4, "new": true}
+{"t": "trend", "ts": 1796476693, "symbol": "KORUBUSDT", "base": "KORUB", "price": 6.94, "score": 95.8, "rs7": 66.8, "rs30": 73.2, "new": true}
