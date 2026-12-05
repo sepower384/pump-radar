@@ -186,3 +186,4 @@
 {"t": "pump", "ts": 1796498289, "market": "bitget", "symbol": "POWERUSDT", "base": "POWER", "price": 0.059887, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 5.46, "chg2h": 9.94, "chg24h": 21.14, "qvol": 1062081.03899223, "vol_x": 2.4, "off_high": -1.22, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "Power Protocol 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
 {"t": "trend", "ts": 1796498295, "symbol": "INTCBUSDT", "base": "INTCB", "price": 57.09, "score": 97.0, "rs7": 37.8, "rs30": 94.6, "new": true}
 {"t": "trend", "ts": 1796498295, "symbol": "GOOGLBUSDT", "base": "GOOGLB", "price": 281.8, "score": 96.2, "rs7": 40.1, "rs30": 76.7, "new": true}
+{"t": "trend", "ts": 1796505460, "symbol": "ALGOUSDT", "base": "ALGO", "price": 0.1328, "score": 94.9, "rs7": 133.5, "rs30": 150.0, "new": true}
