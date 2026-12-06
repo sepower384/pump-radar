@@ -197,3 +197,9 @@
 {"t": "trend", "ts": 1796512682, "symbol": "币安人生USDT", "base": "币安人生", "price": 0.4694, "score": 93.0, "rs7": 52.0, "rs30": 72.1, "new": true}
 {"t": "pump", "ts": 1796519860, "market": "binance", "symbol": "ZKUSDT", "base": "ZK", "price": 0.00631, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 0.0, "chg2h": 7.13, "chg24h": 32.56, "qvol": 8321474.38884, "vol_x": 0.3, "off_high": -4.25, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "ZKsync 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
 {"t": "trend", "ts": 1796519866, "symbol": "RWUSDUSDT", "base": "RWUSD", "price": 1.0, "score": 92.5, "rs7": 36.5, "rs30": 74.2, "new": true}
+{"t": "pump", "ts": 1796527104, "market": "binance", "symbol": "ACTUSDT", "base": "ACT", "price": 0.00998, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 5.05, "chg2h": 4.72, "chg24h": 24.91, "qvol": 4743108.137057, "vol_x": 3.1, "off_high": -0.2, "direction": "up", "tag": "거래량 폭증", "tags": ["거래량 폭증"], "conf": "낮음", "headline": "ACT 급등 — 매수세 몰림", "news": ""}
+{"t": "pump", "ts": 1796527104, "market": "bitget", "symbol": "POWERUSDT", "base": "POWER", "price": 0.075325, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 4.06, "chg2h": 6.54, "chg24h": 61.63, "qvol": 1438709.48003111, "vol_x": 0.7, "off_high": -2.9, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "Power Protocol 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
+{"t": "trend", "ts": 1796527111, "symbol": "KORUBUSDT", "base": "KORUB", "price": 7.3, "score": 94.8, "rs7": 57.3, "rs30": 80.1, "new": true}
+{"t": "trend", "ts": 1796527111, "symbol": "ANTBUSDT", "base": "ANTB", "price": 126.74, "score": 94.8, "rs7": 83.9, "rs30": 85.6, "new": true}
+{"t": "trend", "ts": 1796527111, "symbol": "QQQBUSDT", "base": "QQQB", "price": 651.84, "score": 93.6, "rs7": 34.7, "rs30": 70.5, "new": true}
+{"t": "trend", "ts": 1796527111, "symbol": "UUSDT", "base": "U", "price": 1.0002, "score": 91.1, "rs7": 34.3, "rs30": 71.1, "new": true}
