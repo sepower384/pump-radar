@@ -195,3 +195,5 @@
 {"t": "trend", "ts": 1796512682, "symbol": "SPCXBUSDT", "base": "SPCXB", "price": 131.97, "score": 96.6, "rs7": 37.6, "rs30": 84.3, "new": true}
 {"t": "trend", "ts": 1796512682, "symbol": "CKBUSDT", "base": "CKB", "price": 0.001872, "score": 93.5, "rs7": 231.7, "rs30": 202.9, "new": true}
 {"t": "trend", "ts": 1796512682, "symbol": "币安人生USDT", "base": "币安人生", "price": 0.4694, "score": 93.0, "rs7": 52.0, "rs30": 72.1, "new": true}
+{"t": "pump", "ts": 1796519860, "market": "binance", "symbol": "ZKUSDT", "base": "ZK", "price": 0.00631, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 0.0, "chg2h": 7.13, "chg24h": 32.56, "qvol": 8321474.38884, "vol_x": 0.3, "off_high": -4.25, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "ZKsync 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
+{"t": "trend", "ts": 1796519866, "symbol": "RWUSDUSDT", "base": "RWUSD", "price": 1.0, "score": 92.5, "rs7": 36.5, "rs30": 74.2, "new": true}
