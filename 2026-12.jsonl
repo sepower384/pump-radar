@@ -287,3 +287,6 @@
 {"t": "trend", "ts": 1796678268, "symbol": "ESPUSDT", "base": "ESP", "price": 0.11157, "score": 93.0, "rs7": 84.3, "rs30": 132.7, "new": true}
 {"t": "trend", "ts": 1796678268, "symbol": "XLMUSDT", "base": "XLM", "price": 0.1243, "score": 86.7, "rs7": 25.4, "rs30": 31.7, "new": true}
 {"t": "trend", "ts": 1796678268, "symbol": "币安人生USDT", "base": "币安人生", "price": 0.4816, "score": 86.6, "rs7": 30.0, "rs30": 53.2, "new": true}
+{"t": "trend", "ts": 1796685501, "symbol": "GOOGLBUSDT", "base": "GOOGLB", "price": 288.5, "score": 86.2, "rs7": 21.3, "rs30": 60.5, "new": true}
+{"t": "trend", "ts": 1796685501, "symbol": "PEPEUSDT", "base": "PEPE", "price": 3.65e-06, "score": 84.1, "rs7": 26.2, "rs30": 18.2, "new": true}
+{"t": "trend", "ts": 1796685501, "symbol": "UUSDT", "base": "U", "price": 1.0003, "score": 83.8, "rs7": 24.2, "rs30": 58.1, "new": true}
