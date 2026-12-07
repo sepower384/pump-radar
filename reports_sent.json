@@ -148,5 +148,15 @@
    "status": "ok",
    "message_id": 1579
   }
+ },
+ "W-2026-49": {
+  "at": 1796606356,
+  "file": "급등탐정_주간리포트_2026-49.pdf",
+  "ups": 108,
+  "scored": 93,
+  "telegram": {
+   "status": "ok",
+   "message_id": 1714
+  }
  }
 }

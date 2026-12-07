@@ -1744,5 +1744,23 @@
 "result_pct": 7.01,
 "resolved_ts": 1796289459,
 "reported": 1
+},
+{
+"id": 99,
+"ts": 1796606309,
+"market": "KR",
+"symbol": "356680",
+"name": "엑스게이트",
+"theme": "양자암호/양자컴퓨팅",
+"leader": "한국정보인증",
+"ref_price": 34100.0,
+"target_pct": 2.0,
+"deadline": 1796711400,
+"status": "pending",
+"best_price": 34100.0,
+"last_price": null,
+"result_pct": null,
+"resolved_ts": null,
+"reported": 0
 }
 ]
