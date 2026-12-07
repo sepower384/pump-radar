@@ -276,3 +276,4 @@
 {"t": "trend", "ts": 1796642273, "symbol": "GOOGLBUSDT", "base": "GOOGLB", "price": 288.19, "score": 90.5, "rs7": 28.3, "rs30": 61.0, "new": true}
 {"t": "trend", "ts": 1796642273, "symbol": "UUSDT", "base": "U", "price": 1.0005, "score": 86.0, "rs7": 24.6, "rs30": 58.9, "new": true}
 {"t": "trend", "ts": 1796642273, "symbol": "QQQBUSDT", "base": "QQQB", "price": 651.68, "score": 86.0, "rs7": 23.7, "rs30": 57.7, "new": true}
+{"t": "pump", "ts": 1796649464, "market": "binance", "symbol": "ERAUSDT", "base": "ERA", "price": 0.0519, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 4.23, "chg2h": 1.17, "chg24h": 21.83, "qvol": 8255175.84013, "vol_x": 1.6, "off_high": -4.43, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "ERA 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
