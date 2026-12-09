@@ -369,3 +369,6 @@
 {"t": "pump", "ts": 1796836661, "market": "bitget", "symbol": "SKYAIUSDT", "base": "SKYAI", "price": 0.04718, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 8.96, "chg2h": 15.05, "chg24h": 30.58, "qvol": 1555795.7307696, "vol_x": 2.1, "off_high": -2.8, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "SkyAI 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
 {"t": "trend", "ts": 1796836667, "symbol": "PEPEUSDT", "base": "PEPE", "price": 3.67e-06, "score": 77.1, "rs7": 25.2, "rs30": 6.0, "new": true}
 {"t": "trend", "ts": 1796836667, "symbol": "ALLOUSDT", "base": "ALLO", "price": 0.1682, "score": 69.2, "rs7": 64.5, "rs30": 67.9, "new": true}
+{"t": "pump", "ts": 1796843896, "market": "binance", "symbol": "NILUSDT", "base": "NIL", "price": 0.04443, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 5.02, "chg2h": 11.21, "chg24h": 20.24, "qvol": 3954365.7724, "vol_x": 1.1, "off_high": -2.41, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "Nillion 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
+{"t": "trend", "ts": 1796843902, "symbol": "EDENUSDT", "base": "EDEN", "price": 0.1102, "score": 80.4, "rs7": 213.7, "rs30": 265.1, "new": true}
+{"t": "trend", "ts": 1796843902, "symbol": "SOXSBUSDT", "base": "SOXSB", "price": 52.04, "score": 70.3, "rs7": 44.9, "rs30": 45.9, "new": true}
