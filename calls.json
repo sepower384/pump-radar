@@ -1762,5 +1762,23 @@
 "result_pct": -4.4,
 "resolved_ts": 1796714291,
 "reported": 1
+},
+{
+"id": 100,
+"ts": 1796786279,
+"market": "KR",
+"symbol": "437730",
+"name": "삼현",
+"theme": "로봇(산업용/협동로봇 등)",
+"leader": "이랜시스",
+"ref_price": 68100.0,
+"target_pct": 2.0,
+"deadline": 1796884200,
+"status": "pending",
+"best_price": 68100.0,
+"last_price": null,
+"result_pct": null,
+"resolved_ts": null,
+"reported": 0
 }
 ]
