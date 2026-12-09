@@ -16484,7 +16484,7 @@
 "cur_ts": 1796414400,
 "hi": 42.19,
 "lo": -21.22,
-"checked": 1796851075,
+"checked": 1796858272,
 "done": false
 },
 "stock|KR|089590|1793841469": {
@@ -16752,7 +16752,7 @@
 "cur_ts": 1796457600,
 "hi": 126.2,
 "lo": -85.42,
-"checked": 1796851075,
+"checked": 1796858272,
 "done": false
 },
 "coin|binance|FOGOUSDT|1793884661": {
@@ -17566,7 +17566,7 @@
 "cur_ts": 1796817600,
 "hi": 15.07,
 "lo": -37.05,
-"checked": 1796851075,
+"checked": 1796858272,
 "done": false
 },
 "coin|binance|ARBUSDT|1794223090": {
@@ -24009,7 +24009,7 @@
 "ts": 1796303860.0,
 "price": 0.000984,
 "note": "원인 미확인",
-"repeats": 10,
+"repeats": 11,
 "res": {
 "h24": {
 "r": -2.95,
@@ -24386,7 +24386,7 @@
 "ts": 1796541467.0,
 "price": 0.001501,
 "note": "거래량 폭증",
-"repeats": 1,
+"repeats": 2,
 "res": {
 "h24": {
 "r": -5.86,
@@ -24653,13 +24653,18 @@
 "r": 0.58,
 "hi": 11.11,
 "lo": -2.63
+},
+"h72": {
+"r": -16.96,
+"hi": 20.47,
+"lo": -16.96
 }
 },
-"cur": 1.17,
-"cur_ts": 1796688000,
-"hi": 11.11,
-"lo": -2.63,
-"checked": 1796685504,
+"cur": -19.01,
+"cur_ts": 1796860800,
+"hi": 20.47,
+"lo": -20.18,
+"checked": 1796858272,
 "done": false
 },
 "stock|KR|170790|1796606309": {
@@ -25020,6 +25025,54 @@
 "hi": -1.27,
 "lo": -9.62,
 "checked": 1796822286,
+"done": false
+},
+"coin|binance|ENAUSDT|1796764680": {
+"asset": "coin",
+"kind": "pump",
+"market": "binance",
+"symbol": "ENAUSDT",
+"name": "ENA",
+"ts": 1796764680.0,
+"price": 0.1107,
+"note": "뉴스",
+"repeats": 1,
+"res": {
+"h24": {
+"r": -10.75,
+"hi": 1.81,
+"lo": -12.56
+}
+},
+"cur": -9.76,
+"cur_ts": 1796860800,
+"hi": 1.81,
+"lo": -12.56,
+"checked": 1796858272,
+"done": false
+},
+"stock|US|GSIT|1796764711": {
+"asset": "stock",
+"kind": "stock",
+"market": "US",
+"symbol": "GSIT",
+"name": "GSI Technology, Inc.",
+"ts": 1796764711.0,
+"price": 3.21,
+"note": "AI 반도체 대장주",
+"repeats": 1,
+"res": {
+"h24": {
+"r": -1.25,
+"hi": 7.43,
+"lo": -4.21
+}
+},
+"cur": -1.25,
+"cur_ts": 1796850000,
+"hi": 7.43,
+"lo": -4.21,
+"checked": 1796858272,
 "done": false
 }
 }
