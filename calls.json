@@ -1776,8 +1776,8 @@
 "deadline": 1796884200,
 "status": "pending",
 "best_price": 68100.0,
-"last_price": null,
-"result_pct": null,
+"last_price": 67100.0,
+"result_pct": -1.47,
 "resolved_ts": null,
 "reported": 0
 }
