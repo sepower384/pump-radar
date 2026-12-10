@@ -395,3 +395,7 @@
 {"t": "trend", "ts": 1796887097, "symbol": "AAVEUSDT", "base": "AAVE", "price": 93.74, "score": 67.4, "rs7": 19.0, "rs30": 15.0, "new": true}
 {"t": "trend", "ts": 1796894259, "symbol": "EDENUSDT", "base": "EDEN", "price": 0.13799, "score": 95.8, "rs7": 286.2, "rs30": 351.1, "new": true}
 {"t": "trend", "ts": 1796894259, "symbol": "ALLOUSDT", "base": "ALLO", "price": 0.1409, "score": 70.0, "rs7": 27.1, "rs30": 48.9, "new": true}
+{"t": "pump", "ts": 1796901493, "market": "binance", "symbol": "UMAUSDT", "base": "UMA", "price": 0.3, "chg5m": 0.0, "chg15m": 0.0, "chg1h": -6.25, "chg2h": 27.66, "chg24h": 57.9, "qvol": 4586860.6371, "vol_x": 0.5, "off_high": -10.98, "direction": "up", "tag": "뉴스", "tags": ["뉴스"], "conf": "높음", "headline": "UMA 급등 — 뉴스 재료", "news": "Why UMA Just Jumped 15.35% in 60 Minutes (Coinfomania)"}
+{"t": "pump", "ts": 1796901493, "market": "bitget", "symbol": "STRNUSDT", "base": "STRN", "price": 0.122413, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 6.15, "chg2h": 4.34, "chg24h": 1430.16, "qvol": 16121496.65899328, "vol_x": 0.5, "off_high": -10.94, "direction": "up", "tag": "뉴스", "tags": ["뉴스", "거래소 상장"], "conf": "높음", "headline": "Saturn 급등 — 뉴스 재료", "news": "Saturn (STRN) 가격, 차트, 시가총액 | 코인마켓캡 (CoinMarketCap)"}
+{"t": "trend", "ts": 1796901499, "symbol": "SOMIUSDT", "base": "SOMI", "price": 0.1462, "score": 83.2, "rs7": 40.8, "rs30": 36.4, "new": true}
+{"t": "trend", "ts": 1796901499, "symbol": "NMRUSDT", "base": "NMR", "price": 7.7, "score": 74.5, "rs7": 24.0, "rs30": 30.9, "new": true}
