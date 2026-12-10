@@ -1852,5 +1852,23 @@
 "result_pct": -0.01,
 "resolved_ts": null,
 "reported": 0
+},
+{
+"id": 105,
+"ts": 1796865471,
+"market": "KR",
+"symbol": "025770",
+"name": "한국정보통신",
+"theme": "전자결제(전자화폐)",
+"leader": "카페24",
+"ref_price": 9660.0,
+"target_pct": 2.0,
+"deadline": 1796970600,
+"status": "pending",
+"best_price": 9660.0,
+"last_price": null,
+"result_pct": null,
+"resolved_ts": null,
+"reported": 0
 }
 ]

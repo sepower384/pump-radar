@@ -16484,7 +16484,7 @@
 "cur_ts": 1796414400,
 "hi": 42.19,
 "lo": -21.22,
-"checked": 1796858272,
+"checked": 1796865471,
 "done": false
 },
 "stock|KR|089590|1793841469": {
@@ -16752,7 +16752,7 @@
 "cur_ts": 1796457600,
 "hi": 126.2,
 "lo": -85.42,
-"checked": 1796858272,
+"checked": 1796865471,
 "done": false
 },
 "coin|binance|FOGOUSDT|1793884661": {
@@ -17566,7 +17566,7 @@
 "cur_ts": 1796817600,
 "hi": 15.07,
 "lo": -37.05,
-"checked": 1796858272,
+"checked": 1796865471,
 "done": false
 },
 "coin|binance|ARBUSDT|1794223090": {
@@ -24772,7 +24772,7 @@
 "ts": 1796678268.0,
 "price": 0.1243,
 "note": "우상향 점수 86.7",
-"repeats": 4,
+"repeats": 5,
 "res": {
 "h24": {
 "r": -1.93,
@@ -24868,7 +24868,7 @@
 "ts": 1796699880.0,
 "price": 22100.0,
 "note": "전자결제(전자화폐) 대장주",
-"repeats": 1,
+"repeats": 2,
 "res": {
 "h24": {
 "r": 0.0,
@@ -25073,6 +25073,30 @@
 "hi": 7.43,
 "lo": -4.21,
 "checked": 1796858272,
+"done": false
+},
+"coin|binance|SAGAUSDT|1796771892": {
+"asset": "coin",
+"kind": "pump",
+"market": "binance",
+"symbol": "SAGAUSDT",
+"name": "SAGA",
+"ts": 1796771892.0,
+"price": 0.01479,
+"note": "원인 미확인",
+"repeats": 1,
+"res": {
+"h24": {
+"r": -14.54,
+"hi": -4.87,
+"lo": -17.51
+}
+},
+"cur": -15.01,
+"cur_ts": 1796868000,
+"hi": -4.87,
+"lo": -17.51,
+"checked": 1796865471,
 "done": false
 }
 }
