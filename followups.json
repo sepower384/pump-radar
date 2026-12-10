@@ -14722,7 +14722,7 @@
 "ts": 1793193583.0,
 "price": 0.02637,
 "note": "원인 미확인",
-"repeats": 9,
+"repeats": 10,
 "res": {
 "h24": {
 "r": -7.89,
@@ -16484,7 +16484,7 @@
 "cur_ts": 1796414400,
 "hi": 42.19,
 "lo": -21.22,
-"checked": 1796915881,
+"checked": 1796923109,
 "done": false
 },
 "stock|KR|089590|1793841469": {
@@ -16752,7 +16752,7 @@
 "cur_ts": 1796457600,
 "hi": 126.2,
 "lo": -85.42,
-"checked": 1796915881,
+"checked": 1796923109,
 "done": false
 },
 "coin|binance|FOGOUSDT|1793884661": {
@@ -17566,7 +17566,7 @@
 "cur_ts": 1796817600,
 "hi": 15.07,
 "lo": -37.05,
-"checked": 1796915881,
+"checked": 1796923109,
 "done": false
 },
 "coin|binance|ARBUSDT|1794223090": {
@@ -18566,7 +18566,7 @@
 "ts": 1794417469.0,
 "price": 4.55,
 "note": "ETF",
-"repeats": 7,
+"repeats": 8,
 "res": {
 "h24": {
 "r": -10.11,
@@ -24074,7 +24074,7 @@
 "ts": 1796303860.0,
 "price": 0.000984,
 "note": "원인 미확인",
-"repeats": 11,
+"repeats": 12,
 "res": {
 "h24": {
 "r": -2.95,
@@ -24221,13 +24221,18 @@
 "r": -11.5,
 "hi": 1.89,
 "lo": -16.88
+},
+"h168": {
+"r": -19.07,
+"hi": 1.89,
+"lo": -22.73
 }
 },
-"cur": -10.59,
-"cur_ts": 1796587200,
+"cur": -19.03,
+"cur_ts": 1796925600,
 "hi": 1.89,
-"lo": -16.88,
-"checked": 1796584700,
+"lo": -22.73,
+"checked": 1796923109,
 "done": false
 },
 "stock|KR|065350|1796347137": {
@@ -25357,7 +25362,7 @@
 "ts": 1796822279.0,
 "price": 0.00514,
 "note": "거래소 상장",
-"repeats": 4,
+"repeats": 5,
 "res": {
 "h24": {
 "r": -20.74,
@@ -25442,6 +25447,150 @@
 "hi": -2.23,
 "lo": -9.24,
 "checked": 1796915881,
+"done": false
+},
+"stock|US|AVAV|1796829485": {
+"asset": "stock",
+"kind": "stock",
+"market": "US",
+"symbol": "AVAV",
+"name": "AeroVironment, Inc.",
+"ts": 1796829485.0,
+"price": 136.0,
+"note": "드론·방산 대장주",
+"repeats": 1,
+"res": {
+"h24": {
+"r": 2.98,
+"hi": 4.63,
+"lo": -10.99
+}
+},
+"cur": 3.53,
+"cur_ts": 1796936400,
+"hi": 8.53,
+"lo": -10.99,
+"checked": 1796923109,
+"done": false
+},
+"stock|US|KRMN|1796829485": {
+"asset": "stock",
+"kind": "stock",
+"market": "US",
+"symbol": "KRMN",
+"name": "Karman Holdings Inc.",
+"ts": 1796829485.0,
+"price": 35.12,
+"note": "드론·방산 관찰 콜",
+"repeats": 1,
+"res": {
+"h24": {
+"r": -2.96,
+"hi": 0.23,
+"lo": -8.88
+}
+},
+"cur": 2.25,
+"cur_ts": 1796936400,
+"hi": 4.0,
+"lo": -8.88,
+"checked": 1796923109,
+"done": false
+},
+"stock|US|LMT|1796829485": {
+"asset": "stock",
+"kind": "stock",
+"market": "US",
+"symbol": "LMT",
+"name": "Lockheed Martin Corporation",
+"ts": 1796829485.0,
+"price": 624.59,
+"note": "드론·방산 관찰 콜",
+"repeats": 1,
+"res": {
+"h24": {
+"r": -0.45,
+"hi": 0.38,
+"lo": -1.6
+}
+},
+"cur": -0.6,
+"cur_ts": 1796936400,
+"hi": 0.38,
+"lo": -1.6,
+"checked": 1796923109,
+"done": false
+},
+"stock|US|COIN|1796829485": {
+"asset": "stock",
+"kind": "stock",
+"market": "US",
+"symbol": "COIN",
+"name": "Coinbase Global, Inc.",
+"ts": 1796829485.0,
+"price": 110.79,
+"note": "크립토 관련주 관찰 콜",
+"repeats": 1,
+"res": {
+"h24": {
+"r": -3.07,
+"hi": 0.84,
+"lo": -6.7
+}
+},
+"cur": -9.6,
+"cur_ts": 1796936400,
+"hi": 0.84,
+"lo": -9.91,
+"checked": 1796923109,
+"done": false
+},
+"stock|US|MSTR|1796829485": {
+"asset": "stock",
+"kind": "stock",
+"market": "US",
+"symbol": "MSTR",
+"name": "Strategy Inc",
+"ts": 1796829485.0,
+"price": 70.105,
+"note": "크립토 관련주 관찰 콜",
+"repeats": 1,
+"res": {
+"h24": {
+"r": -0.01,
+"hi": 1.42,
+"lo": -3.54
+}
+},
+"cur": -7.51,
+"cur_ts": 1796936400,
+"hi": 1.42,
+"lo": -7.98,
+"checked": 1796923109,
+"done": false
+},
+"coin|binance|BANANAS31USDT|1796836661": {
+"asset": "coin",
+"kind": "pump",
+"market": "binance",
+"symbol": "BANANAS31USDT",
+"name": "BANANAS31",
+"ts": 1796836661.0,
+"price": 0.005388,
+"note": "거래량 폭증",
+"repeats": 1,
+"res": {
+"h24": {
+"r": -4.34,
+"hi": 2.43,
+"lo": -9.89
+}
+},
+"cur": -4.49,
+"cur_ts": 1796925600,
+"hi": 2.43,
+"lo": -9.89,
+"checked": 1796923109,
 "done": false
 }
 }
