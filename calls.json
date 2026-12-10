@@ -1810,12 +1810,12 @@
 "ref_price": 624.59,
 "target_pct": 2.0,
 "deadline": 1796936400,
-"status": "pending",
+"status": "miss",
 "best_price": 624.99,
-"last_price": 621.6,
-"result_pct": -0.48,
-"resolved_ts": null,
-"reported": 0
+"last_price": 618.35,
+"result_pct": -1.0,
+"resolved_ts": 1796937460,
+"reported": 1
 },
 {
 "id": 103,
@@ -1828,12 +1828,12 @@
 "ref_price": 110.79,
 "target_pct": 2.0,
 "deadline": 1796936400,
-"status": "pending",
+"status": "miss",
 "best_price": 110.79,
-"last_price": 99.63,
-"result_pct": -10.07,
-"resolved_ts": null,
-"reported": 0
+"last_price": 100.59,
+"result_pct": -9.21,
+"resolved_ts": 1796937460,
+"reported": 1
 },
 {
 "id": 104,
@@ -1846,12 +1846,12 @@
 "ref_price": 70.105,
 "target_pct": 2.0,
 "deadline": 1796936400,
-"status": "pending",
+"status": "miss",
 "best_price": 70.105,
-"last_price": 64.07,
-"result_pct": -8.61,
-"resolved_ts": null,
-"reported": 0
+"last_price": 64.33,
+"result_pct": -8.24,
+"resolved_ts": 1796937460,
+"reported": 1
 },
 {
 "id": 105,
@@ -1902,8 +1902,8 @@
 "deadline": 1797022800,
 "status": "pending",
 "best_price": 58.92,
-"last_price": 56.61,
-"result_pct": -3.92,
+"last_price": 56.67,
+"result_pct": -3.82,
 "resolved_ts": null,
 "reported": 0
 },
@@ -1920,8 +1920,8 @@
 "deadline": 1797022800,
 "status": "pending",
 "best_price": 26.7,
-"last_price": 24.495,
-"result_pct": -8.26,
+"last_price": 24.93,
+"result_pct": -6.63,
 "resolved_ts": null,
 "reported": 0
 }
