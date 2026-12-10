@@ -16484,7 +16484,7 @@
 "cur_ts": 1796414400,
 "hi": 42.19,
 "lo": -21.22,
-"checked": 1796872742,
+"checked": 1796879872,
 "done": false
 },
 "stock|KR|089590|1793841469": {
@@ -16752,7 +16752,7 @@
 "cur_ts": 1796457600,
 "hi": 126.2,
 "lo": -85.42,
-"checked": 1796872742,
+"checked": 1796879872,
 "done": false
 },
 "coin|binance|FOGOUSDT|1793884661": {
@@ -17566,7 +17566,7 @@
 "cur_ts": 1796817600,
 "hi": 15.07,
 "lo": -37.05,
-"checked": 1796872742,
+"checked": 1796879872,
 "done": false
 },
 "coin|binance|ARBUSDT|1794223090": {
