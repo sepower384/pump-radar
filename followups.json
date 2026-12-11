@@ -10155,7 +10155,7 @@
 "ts": 1791458257.0,
 "price": 0.0761,
 "note": "역프",
-"repeats": 29,
+"repeats": 30,
 "res": {
 "h24": {
 "r": -18.79,
@@ -11905,7 +11905,7 @@
 "ts": 1792127858.0,
 "price": 0.14071,
 "note": "우상향 점수 91.5",
-"repeats": 35,
+"repeats": 36,
 "res": {
 "h24": {
 "r": -11.0,
@@ -14303,7 +14303,7 @@
 "ts": 1793114361.0,
 "price": 0.6796,
 "note": "거래량 폭증",
-"repeats": 36,
+"repeats": 37,
 "res": {
 "h24": {
 "r": 104.65,
@@ -16484,7 +16484,7 @@
 "cur_ts": 1796414400,
 "hi": 42.19,
 "lo": -21.22,
-"checked": 1796995080,
+"checked": 1797002303,
 "done": false
 },
 "stock|KR|089590|1793841469": {
@@ -16752,7 +16752,7 @@
 "cur_ts": 1796457600,
 "hi": 126.2,
 "lo": -85.42,
-"checked": 1796995080,
+"checked": 1797002303,
 "done": false
 },
 "coin|binance|FOGOUSDT|1793884661": {
@@ -17566,7 +17566,7 @@
 "cur_ts": 1796817600,
 "hi": 15.07,
 "lo": -37.05,
-"checked": 1796995080,
+"checked": 1797002303,
 "done": false
 },
 "coin|binance|ARBUSDT|1794223090": {
@@ -18415,11 +18415,11 @@
 "lo": -59.84
 }
 },
-"cur": -82.69,
-"cur_ts": 1796601600,
+"cur": -68.99,
+"cur_ts": 1796990400,
 "hi": 120.88,
 "lo": -89.28,
-"checked": 1796606309,
+"checked": 1797002303,
 "done": false
 },
 "coin|binance|OPGUSDT|1794410295": {
@@ -18447,14 +18447,19 @@
 "r": -10.63,
 "hi": 7.05,
 "lo": -17.03
+},
+"h720": {
+"r": -17.09,
+"hi": 22.83,
+"lo": -31.96
 }
 },
-"cur": -20.42,
-"cur_ts": 1796608800,
+"cur": -16.76,
+"cur_ts": 1797004800,
 "hi": 22.83,
 "lo": -31.96,
-"checked": 1796606309,
-"done": false
+"checked": 1797002303,
+"done": true
 },
 "coin|binance|SOXLBUSDT|1794417469": {
 "asset": "coin",
@@ -23157,7 +23162,7 @@
 "ts": 1796059180.0,
 "price": 0.6699,
 "note": "원인 미확인",
-"repeats": 5,
+"repeats": 6,
 "res": {
 "h24": {
 "r": 23.76,
@@ -25917,6 +25922,54 @@
 "hi": 3.33,
 "lo": -27.33,
 "checked": 1796995080,
+"done": false
+},
+"coin|binance|APEUSDT|1796915869": {
+"asset": "coin",
+"kind": "pump",
+"market": "binance",
+"symbol": "APEUSDT",
+"name": "APE",
+"ts": 1796915869.0,
+"price": 0.0552,
+"note": "뉴스",
+"repeats": 1,
+"res": {
+"h24": {
+"r": -11.78,
+"hi": -0.91,
+"lo": -12.68
+}
+},
+"cur": -10.69,
+"cur_ts": 1797004800,
+"hi": -0.91,
+"lo": -12.68,
+"checked": 1797002303,
+"done": false
+},
+"stock|US|PL|1796915881": {
+"asset": "stock",
+"kind": "stock",
+"market": "US",
+"symbol": "PL",
+"name": "Planet Labs PBC",
+"ts": 1796915881.0,
+"price": 12.825,
+"note": "우주항공 대장주",
+"repeats": 1,
+"res": {
+"h24": {
+"r": -3.63,
+"hi": 1.6,
+"lo": -7.76
+}
+},
+"cur": -13.01,
+"cur_ts": 1797022800,
+"hi": 1.6,
+"lo": -18.48,
+"checked": 1797002303,
 "done": false
 }
 }
