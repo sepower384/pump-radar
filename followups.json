@@ -16752,7 +16752,7 @@
 "cur_ts": 1796457600,
 "hi": 126.2,
 "lo": -85.42,
-"checked": 1797016670,
+"checked": 1797023896,
 "done": false
 },
 "coin|binance|FOGOUSDT|1793884661": {
@@ -17566,7 +17566,7 @@
 "cur_ts": 1796817600,
 "hi": 15.07,
 "lo": -37.05,
-"checked": 1797016670,
+"checked": 1797023896,
 "done": false
 },
 "coin|binance|ARBUSDT|1794223090": {
@@ -18419,7 +18419,7 @@
 "cur_ts": 1797004800,
 "hi": 120.88,
 "lo": -89.28,
-"checked": 1797016670,
+"checked": 1797023896,
 "done": false
 },
 "coin|binance|OPGUSDT|1794410295": {
@@ -18626,7 +18626,7 @@
 "ts": 1794417469.0,
 "price": 4.55,
 "note": "ETF",
-"repeats": 9,
+"repeats": 10,
 "res": {
 "h24": {
 "r": -10.11,
@@ -18720,14 +18720,19 @@
 "r": -22.45,
 "hi": -1.07,
 "lo": -25.04
+},
+"h720": {
+"r": -34.01,
+"hi": -1.07,
+"lo": -39.37
 }
 },
-"cur": -23.42,
-"cur_ts": 1796608800,
+"cur": -33.45,
+"cur_ts": 1797026400,
 "hi": -1.07,
 "lo": -39.37,
-"checked": 1796606309,
-"done": false
+"checked": 1797023896,
+"done": true
 },
 "coin|binance|AVGOBUSDT|1794439092": {
 "asset": "coin",
@@ -25297,13 +25302,18 @@
 "r": -10.75,
 "hi": 1.81,
 "lo": -12.56
+},
+"h72": {
+"r": -13.55,
+"hi": 1.81,
+"lo": -16.71
 }
 },
-"cur": -9.76,
-"cur_ts": 1796860800,
+"cur": -13.01,
+"cur_ts": 1797026400,
 "hi": 1.81,
-"lo": -12.56,
-"checked": 1796858272,
+"lo": -16.71,
+"checked": 1797023896,
 "done": false
 },
 "stock|US|GSIT|1796764711": {
@@ -26024,6 +26034,30 @@
 "hi": 5.77,
 "lo": -31.94,
 "checked": 1797016670,
+"done": false
+},
+"stock|US|VKTX|1796930272": {
+"asset": "stock",
+"kind": "stock",
+"market": "US",
+"symbol": "VKTX",
+"name": "Viking Therapeutics, Inc.",
+"ts": 1796930272.0,
+"price": 39.765,
+"note": "비만치료제 대장주",
+"repeats": 1,
+"res": {
+"h24": {
+"r": 1.57,
+"hi": 3.94,
+"lo": -14.02
+}
+},
+"cur": -4.06,
+"cur_ts": 1797022800,
+"hi": 4.73,
+"lo": -14.02,
+"checked": 1797023896,
 "done": false
 }
 }
