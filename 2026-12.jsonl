@@ -437,3 +437,6 @@
 {"t": "trend", "ts": 1796973525, "symbol": "NMRUSDT", "base": "NMR", "price": 7.84, "score": 85.6, "rs7": 23.9, "rs30": 37.0, "new": true}
 {"t": "trend", "ts": 1796973525, "symbol": "SNXXBUSDT", "base": "SNXXB", "price": 13.97, "score": 77.1, "rs7": 483.0, "rs30": 521.7, "new": true}
 {"t": "trend", "ts": 1796973525, "symbol": "SHELLUSDT", "base": "SHELL", "price": 0.03348, "score": 75.3, "rs7": 38.1, "rs30": 163.7, "new": true}
+{"t": "pump", "ts": 1796980686, "market": "binance", "symbol": "MINIMAXBUSDT", "base": "MINIMAXB", "price": 31.62, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 10.06, "chg2h": 12.89, "chg24h": 32.63, "qvol": 1370525.1336, "vol_x": 2.6, "off_high": -0.57, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "MINIMAXB 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
+{"t": "trend", "ts": 1796980691, "symbol": "ATUSDT", "base": "AT", "price": 0.1424, "score": 80.2, "rs7": 195.0, "rs30": 148.3, "new": true}
+{"t": "trend", "ts": 1796980691, "symbol": "PEPEUSDT", "base": "PEPE", "price": 3.6e-06, "score": 74.0, "rs7": 22.6, "rs30": 15.4, "new": true}
