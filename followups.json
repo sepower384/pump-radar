@@ -16752,7 +16752,7 @@
 "cur_ts": 1796457600,
 "hi": 126.2,
 "lo": -85.42,
-"checked": 1797009471,
+"checked": 1797016670,
 "done": false
 },
 "coin|binance|FOGOUSDT|1793884661": {
@@ -17566,7 +17566,7 @@
 "cur_ts": 1796817600,
 "hi": 15.07,
 "lo": -37.05,
-"checked": 1797009471,
+"checked": 1797016670,
 "done": false
 },
 "coin|binance|ARBUSDT|1794223090": {
@@ -18419,7 +18419,7 @@
 "cur_ts": 1797004800,
 "hi": 120.88,
 "lo": -89.28,
-"checked": 1797009471,
+"checked": 1797016670,
 "done": false
 },
 "coin|binance|OPGUSDT|1794410295": {
@@ -18681,14 +18681,19 @@
 "r": -7.69,
 "hi": 6.86,
 "lo": -11.55
+},
+"h720": {
+"r": -16.53,
+"hi": 22.2,
+"lo": -18.78
 }
 },
-"cur": -5.65,
-"cur_ts": 1796608800,
+"cur": -16.7,
+"cur_ts": 1797019200,
 "hi": 22.2,
 "lo": -18.78,
-"checked": 1796606309,
-"done": false
+"checked": 1797016670,
+"done": true
 },
 "coin|binance|CRWVBUSDT|1794431856": {
 "asset": "coin",
@@ -21079,7 +21084,7 @@
 "ts": 1795267203.0,
 "price": 0.03703,
 "note": "원인 미확인",
-"repeats": 7,
+"repeats": 8,
 "res": {
 "h24": {
 "r": 1.11,
@@ -24822,7 +24827,7 @@
 "ts": 1796599065.0,
 "price": 0.000342,
 "note": "거래량 폭증",
-"repeats": 2,
+"repeats": 3,
 "res": {
 "h24": {
 "r": 0.58,
@@ -25995,6 +26000,30 @@
 "hi": 1.6,
 "lo": -18.48,
 "checked": 1797002303,
+"done": false
+},
+"coin|binance|SYNUSDT|1796923100": {
+"asset": "coin",
+"kind": "pump",
+"market": "binance",
+"symbol": "SYNUSDT",
+"name": "SYN",
+"ts": 1796923100.0,
+"price": 0.08127,
+"note": "원인 미확인",
+"repeats": 1,
+"res": {
+"h24": {
+"r": -13.07,
+"hi": 5.77,
+"lo": -31.94
+}
+},
+"cur": -13.82,
+"cur_ts": 1797019200,
+"hi": 5.77,
+"lo": -31.94,
+"checked": 1797016670,
 "done": false
 }
 }
