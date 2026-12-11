@@ -14722,7 +14722,7 @@
 "ts": 1793193583.0,
 "price": 0.02637,
 "note": "원인 미확인",
-"repeats": 12,
+"repeats": 13,
 "res": {
 "h24": {
 "r": -7.89,
@@ -16484,7 +16484,7 @@
 "cur_ts": 1796414400,
 "hi": 42.19,
 "lo": -21.22,
-"checked": 1796966300,
+"checked": 1796973527,
 "done": false
 },
 "stock|KR|089590|1793841469": {
@@ -16752,7 +16752,7 @@
 "cur_ts": 1796457600,
 "hi": 126.2,
 "lo": -85.42,
-"checked": 1796966300,
+"checked": 1796973527,
 "done": false
 },
 "coin|binance|FOGOUSDT|1793884661": {
@@ -17566,7 +17566,7 @@
 "cur_ts": 1796817600,
 "hi": 15.07,
 "lo": -37.05,
-"checked": 1796966300,
+"checked": 1796973527,
 "done": false
 },
 "coin|binance|ARBUSDT|1794223090": {
@@ -18596,7 +18596,7 @@
 "ts": 1794417469.0,
 "price": 4.55,
 "note": "ETF",
-"repeats": 8,
+"repeats": 9,
 "res": {
 "h24": {
 "r": -10.11,
@@ -22812,7 +22812,7 @@
 "ts": 1795958477.0,
 "price": 0.00073942,
 "note": "검색 급증",
-"repeats": 1,
+"repeats": 2,
 "res": {
 "h24": {
 "r": -29.47,
@@ -23798,7 +23798,7 @@
 "ts": 1796231855.0,
 "price": 0.0585,
 "note": "원인 미확인",
-"repeats": 1,
+"repeats": 2,
 "res": {
 "h24": {
 "r": -10.26,
@@ -24439,7 +24439,7 @@
 "ts": 1796498289.0,
 "price": 0.059887,
 "note": "원인 미확인",
-"repeats": 6,
+"repeats": 7,
 "res": {
 "h24": {
 "r": 189.7,
@@ -25112,13 +25112,18 @@
 "r": -1.93,
 "hi": 2.67,
 "lo": -2.75
+},
+"h72": {
+"r": -15.86,
+"hi": 2.67,
+"lo": -17.51
 }
 },
-"cur": -2.34,
-"cur_ts": 1796806800,
+"cur": -15.86,
+"cur_ts": 1796972400,
 "hi": 2.67,
-"lo": -2.75,
-"checked": 1796807870,
+"lo": -17.51,
+"checked": 1796973527,
 "done": false
 },
 "coin|bitget|ZETAUSDT|1796721475": {
@@ -25154,7 +25159,7 @@
 "ts": 1796728667.0,
 "price": 8.08,
 "note": "뉴스",
-"repeats": 4,
+"repeats": 5,
 "res": {
 "h24": {
 "r": -9.28,
@@ -25791,6 +25796,78 @@
 "hi": 6.21,
 "lo": -14.69,
 "checked": 1796966300,
+"done": false
+},
+"coin|binance|NOMUSDT|1796887091": {
+"asset": "coin",
+"kind": "pump",
+"market": "binance",
+"symbol": "NOMUSDT",
+"name": "NOM",
+"ts": 1796887091.0,
+"price": 0.001262,
+"note": "거래량 폭증",
+"repeats": 1,
+"res": {
+"h24": {
+"r": -25.2,
+"hi": -8.16,
+"lo": -25.83
+}
+},
+"cur": -25.28,
+"cur_ts": 1796976000,
+"hi": -8.16,
+"lo": -26.23,
+"checked": 1796973527,
+"done": false
+},
+"coin|binance|COINBUSDT|1796887097": {
+"asset": "coin",
+"kind": "trend",
+"market": "binance",
+"symbol": "COINBUSDT",
+"name": "COINB",
+"ts": 1796887097.0,
+"price": 104.26,
+"note": "우상향 점수 74.2",
+"repeats": 1,
+"res": {
+"h24": {
+"r": -4.76,
+"hi": 2.51,
+"lo": -5.75
+}
+},
+"cur": -5.09,
+"cur_ts": 1796976000,
+"hi": 2.51,
+"lo": -5.75,
+"checked": 1796973527,
+"done": false
+},
+"coin|binance|AAVEUSDT|1796887097": {
+"asset": "coin",
+"kind": "trend",
+"market": "binance",
+"symbol": "AAVEUSDT",
+"name": "AAVE",
+"ts": 1796887097.0,
+"price": 93.74,
+"note": "우상향 점수 67.4",
+"repeats": 1,
+"res": {
+"h24": {
+"r": -5.43,
+"hi": 2.03,
+"lo": -6.34
+}
+},
+"cur": -5.73,
+"cur_ts": 1796976000,
+"hi": 2.03,
+"lo": -6.34,
+"checked": 1796973527,
 "done": false
 }
 }
