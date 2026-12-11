@@ -1924,5 +1924,23 @@
 "result_pct": -6.63,
 "resolved_ts": null,
 "reported": 0
+},
+{
+"id": 109,
+"ts": 1796951903,
+"market": "KR",
+"symbol": "108490",
+"name": "로보티즈",
+"theme": "로봇(산업용/협동로봇 등)",
+"leader": "한국피아이엠",
+"ref_price": 293500.0,
+"target_pct": 2.0,
+"deadline": 1797229800,
+"status": "pending",
+"best_price": 293500.0,
+"last_price": null,
+"result_pct": null,
+"resolved_ts": null,
+"reported": 0
 }
 ]
