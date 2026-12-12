@@ -471,3 +471,6 @@
 {"t": "trend", "ts": 1797045466, "symbol": "PORTALUSDT", "base": "PORTAL", "price": 0.01919, "score": 77.8, "rs7": 110.6, "rs30": 140.5, "new": true}
 {"t": "trend", "ts": 1797045466, "symbol": "EDENUSDT", "base": "EDEN", "price": 0.08179, "score": 72.1, "rs7": 132.2, "rs30": 174.2, "new": true}
 {"t": "trend", "ts": 1797045466, "symbol": "SHELLUSDT", "base": "SHELL", "price": 0.02907, "score": 68.3, "rs7": 22.1, "rs30": 132.6, "new": true}
+{"t": "pump", "ts": 1797052688, "market": "binance", "symbol": "PORTOUSDT", "base": "PORTO", "price": 0.278, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 8.53, "chg2h": 8.11, "chg24h": 23.56, "qvol": 1380778.93737, "vol_x": 1.8, "off_high": -6.67, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "PORTO 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
+{"t": "trend", "ts": 1797052693, "symbol": "INITUSDT", "base": "INIT", "price": 0.14408, "score": 86.5, "rs7": 23.0, "rs30": 70.9, "new": true}
+{"t": "trend", "ts": 1797052693, "symbol": "SENTUSDT", "base": "SENT", "price": 0.02582, "score": 76.8, "rs7": 14.8, "rs30": 148.8, "new": true}
