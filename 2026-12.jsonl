@@ -490,3 +490,5 @@
 {"t": "trend", "ts": 1797095900, "symbol": "SHELLUSDT", "base": "SHELL", "price": 0.03249, "score": 74.4, "rs7": 45.4, "rs30": 149.4, "new": true}
 {"t": "trend", "ts": 1797095900, "symbol": "EDENUSDT", "base": "EDEN", "price": 0.09445, "score": 70.1, "rs7": 163.7, "rs30": 201.0, "new": true}
 {"t": "trend", "ts": 1797095900, "symbol": "PORTOUSDT", "base": "PORTO", "price": 0.428, "score": 67.6, "rs7": 60.3, "rs30": 83.6, "new": true}
+{"t": "pump", "ts": 1797103057, "market": "bitget", "symbol": "POWERUSDT", "base": "POWER", "price": 0.121845, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 4.12, "chg2h": 5.19, "chg24h": 25.89, "qvol": 837402.60196568, "vol_x": 1.8, "off_high": -5.06, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "Power Protocol 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
+{"t": "trend", "ts": 1797103063, "symbol": "GIGGLEUSDT", "base": "GIGGLE", "price": 20.25, "score": 65.7, "rs7": 25.8, "rs30": 12.8, "new": true}
