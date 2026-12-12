@@ -17566,7 +17566,7 @@
 "cur_ts": 1796817600,
 "hi": 15.07,
 "lo": -37.05,
-"checked": 1797081467,
+"checked": 1797088664,
 "done": false
 },
 "coin|binance|ARBUSDT|1794223090": {
@@ -18419,7 +18419,7 @@
 "cur_ts": 1797004800,
 "hi": 120.88,
 "lo": -89.28,
-"checked": 1797081467,
+"checked": 1797088664,
 "done": false
 },
 "coin|binance|OPGUSDT|1794410295": {
@@ -18843,7 +18843,7 @@
 "cur_ts": 1797048000,
 "hi": 23.28,
 "lo": -35.53,
-"checked": 1797081467,
+"checked": 1797088664,
 "done": false
 },
 "stock|KR|452190|1794460662": {
@@ -18949,14 +18949,19 @@
 "r": -26.8,
 "hi": 5.75,
 "lo": -27.05
+},
+"h720": {
+"r": -31.93,
+"hi": 5.75,
+"lo": -42.1
 }
 },
-"cur": -24.27,
-"cur_ts": 1796418000,
+"cur": -31.93,
+"cur_ts": 1797022800,
 "hi": 5.75,
 "lo": -42.1,
-"checked": 1796606309,
-"done": false
+"checked": 1797088664,
+"done": true
 },
 "coin|binance|BARDUSDT|1794503869": {
 "asset": "coin",
@@ -25588,13 +25593,18 @@
 "r": -20.74,
 "hi": 5.06,
 "lo": -26.65
+},
+"h72": {
+"r": -34.57,
+"hi": 5.06,
+"lo": -36.52
 }
 },
-"cur": -22.14,
-"cur_ts": 1796918400,
+"cur": -34.82,
+"cur_ts": 1797091200,
 "hi": 5.06,
-"lo": -26.65,
-"checked": 1796915881,
+"lo": -36.52,
+"checked": 1797088664,
 "done": false
 },
 "coin|binance|ALLOUSDT|1796829465": {
@@ -25894,7 +25904,7 @@
 "ts": 1796872731.0,
 "price": 5.242e-05,
 "note": "우상향 점수 70.8",
-"repeats": 1,
+"repeats": 2,
 "res": {
 "h24": {
 "r": 4.9,
@@ -26267,6 +26277,30 @@
 "hi": 12.77,
 "lo": -22.49,
 "checked": 1797067075,
+"done": false
+},
+"coin|binance|PREDICTUSDT|1796995073": {
+"asset": "coin",
+"kind": "pump",
+"market": "binance",
+"symbol": "PREDICTUSDT",
+"name": "PREDICT",
+"ts": 1796995073.0,
+"price": 0.8329,
+"note": "뉴스",
+"repeats": 2,
+"res": {
+"h24": {
+"r": -2.31,
+"hi": 14.06,
+"lo": -17.95
+}
+},
+"cur": 2.59,
+"cur_ts": 1797091200,
+"hi": 14.06,
+"lo": -17.95,
+"checked": 1797088664,
 "done": false
 }
 }
