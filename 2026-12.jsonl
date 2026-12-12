@@ -486,3 +486,7 @@
 {"t": "trend", "ts": 1797081465, "symbol": "ALLOUSDT", "base": "ALLO", "price": 0.1311, "score": 72.7, "rs7": 30.5, "rs30": 28.9, "new": true}
 {"t": "pump", "ts": 1797088658, "market": "binance", "symbol": "GIGGLEUSDT", "base": "GIGGLE", "price": 20.74, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 1.17, "chg2h": 5.93, "chg24h": 23.75, "qvol": 13928712.62261, "vol_x": 0.9, "off_high": -3.45, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "Giggle Fund 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
 {"t": "trend", "ts": 1797088663, "symbol": "WINUSDT", "base": "WIN", "price": 6.175e-05, "score": 93.0, "rs7": 40.5, "rs30": 45.5, "new": true}
+{"t": "trend", "ts": 1797095900, "symbol": "INITUSDT", "base": "INIT", "price": 0.14989, "score": 90.5, "rs7": 28.6, "rs30": 95.1, "new": true}
+{"t": "trend", "ts": 1797095900, "symbol": "SHELLUSDT", "base": "SHELL", "price": 0.03249, "score": 74.4, "rs7": 45.4, "rs30": 149.4, "new": true}
+{"t": "trend", "ts": 1797095900, "symbol": "EDENUSDT", "base": "EDEN", "price": 0.09445, "score": 70.1, "rs7": 163.7, "rs30": 201.0, "new": true}
+{"t": "trend", "ts": 1797095900, "symbol": "PORTOUSDT", "base": "PORTO", "price": 0.428, "score": 67.6, "rs7": 60.3, "rs30": 83.6, "new": true}
