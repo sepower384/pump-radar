@@ -465,3 +465,9 @@
 {"t": "trend", "ts": 1797031070, "symbol": "ATUSDT", "base": "AT", "price": 0.1564, "score": 84.2, "rs7": 251.6, "rs30": 175.6, "new": true}
 {"t": "trend", "ts": 1797038258, "symbol": "MARSCOINUSDT", "base": "MARSCOIN", "price": 0.0401, "score": 88.8, "rs7": 32.1, "rs30": 53.6, "new": true}
 {"t": "trend", "ts": 1797038258, "symbol": "ALLOUSDT", "base": "ALLO", "price": 0.1278, "score": 67.3, "rs7": 18.9, "rs30": 34.7, "new": true}
+{"t": "pump", "ts": 1797045461, "market": "bitget", "symbol": "BTWUSDT", "base": "BTW", "price": 5.01546, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 10.68, "chg2h": 11.04, "chg24h": 61.17, "qvol": 15983777.64987524, "vol_x": 1.1, "off_high": -1.21, "direction": "up", "tag": "뉴스", "tags": ["뉴스", "검색 급증"], "conf": "높음", "headline": "Bitway 급등 — 뉴스 재료", "news": "Bitway (BTW) vs Other Emerging Cryptocurrencies: Which One Should You Choose? (OneBullEx)"}
+{"t": "pump", "ts": 1797045461, "market": "bitget", "symbol": "RIVERUSDT", "base": "RIVER", "price": 0.9566, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 3.26, "chg2h": 0.78, "chg24h": 48.52, "qvol": 3719244.212497, "vol_x": 0.9, "off_high": -2.07, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "River 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
+{"t": "trend", "ts": 1797045466, "symbol": "WOOUSDT", "base": "WOO", "price": 0.01248, "score": 86.3, "rs7": 68.5, "rs30": 84.1, "new": true}
+{"t": "trend", "ts": 1797045466, "symbol": "PORTALUSDT", "base": "PORTAL", "price": 0.01919, "score": 77.8, "rs7": 110.6, "rs30": 140.5, "new": true}
+{"t": "trend", "ts": 1797045466, "symbol": "EDENUSDT", "base": "EDEN", "price": 0.08179, "score": 72.1, "rs7": 132.2, "rs30": 174.2, "new": true}
+{"t": "trend", "ts": 1797045466, "symbol": "SHELLUSDT", "base": "SHELL", "price": 0.02907, "score": 68.3, "rs7": 22.1, "rs30": 132.6, "new": true}
