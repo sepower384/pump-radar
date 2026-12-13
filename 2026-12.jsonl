@@ -510,3 +510,4 @@
 {"t": "pump", "ts": 1797153488, "market": "bitget", "symbol": "PWTUSDT", "base": "PWT", "price": 0.09837, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 3.92, "chg2h": 9.41, "chg24h": 27.83, "qvol": 9704751.48737185, "vol_x": 2.7, "off_high": -14.28, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "PWT 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
 {"t": "trend", "ts": 1797153493, "symbol": "GIGGLEUSDT", "base": "GIGGLE", "price": 19.7, "score": 67.2, "rs7": 19.1, "rs30": 9.0, "new": true}
 {"t": "trend", "ts": 1797153493, "symbol": "LTCUSDT", "base": "LTC", "price": 40.54, "score": 65.7, "rs7": 14.5, "rs30": 17.5, "new": true}
+{"t": "trend", "ts": 1797160660, "symbol": "PORTALUSDT", "base": "PORTAL", "price": 0.01622, "score": 75.9, "rs7": 63.4, "rs30": 87.3, "new": true}
