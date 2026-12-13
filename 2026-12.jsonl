@@ -507,3 +507,6 @@
 {"t": "trend", "ts": 1797146263, "symbol": "SHELLUSDT", "base": "SHELL", "price": 0.03381, "score": 76.8, "rs7": 46.7, "rs30": 147.6, "new": true}
 {"t": "trend", "ts": 1797146263, "symbol": "PORTOUSDT", "base": "PORTO", "price": 0.427, "score": 74.2, "rs7": 56.5, "rs30": 75.0, "new": true}
 {"t": "trend", "ts": 1797146263, "symbol": "EDENUSDT", "base": "EDEN", "price": 0.09877, "score": 67.8, "rs7": 163.4, "rs30": 204.2, "new": true}
+{"t": "pump", "ts": 1797153488, "market": "bitget", "symbol": "PWTUSDT", "base": "PWT", "price": 0.09837, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 3.92, "chg2h": 9.41, "chg24h": 27.83, "qvol": 9704751.48737185, "vol_x": 2.7, "off_high": -14.28, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "PWT 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
+{"t": "trend", "ts": 1797153493, "symbol": "GIGGLEUSDT", "base": "GIGGLE", "price": 19.7, "score": 67.2, "rs7": 19.1, "rs30": 9.0, "new": true}
+{"t": "trend", "ts": 1797153493, "symbol": "LTCUSDT", "base": "LTC", "price": 40.54, "score": 65.7, "rs7": 14.5, "rs30": 17.5, "new": true}
