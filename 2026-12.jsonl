@@ -499,3 +499,5 @@
 {"t": "pump", "ts": 1797124702, "market": "bitget", "symbol": "POWERUSDT", "base": "POWER", "price": 0.115182, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 3.78, "chg2h": 4.73, "chg24h": 24.2, "qvol": 815723.43855781, "vol_x": 0.5, "off_high": -10.25, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "Power Protocol 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
 {"t": "trend", "ts": 1797124708, "symbol": "ATUSDT", "base": "AT", "price": 0.1474, "score": 85.1, "rs7": 239.7, "rs30": 126.9, "new": true}
 {"t": "trend", "ts": 1797124708, "symbol": "ALLOUSDT", "base": "ALLO", "price": 0.139, "score": 77.8, "rs7": 42.3, "rs30": 31.4, "new": true}
+{"t": "pump", "ts": 1797131857, "market": "bitget", "symbol": "STRNUSDT", "base": "STRN", "price": 0.090375, "chg5m": 0.0, "chg15m": 0.0, "chg1h": -0.35, "chg2h": 6.63, "chg24h": 23.52, "qvol": 3718038.53167904, "vol_x": 1.9, "off_high": -2.62, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "Saturn 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
+{"t": "trend", "ts": 1797131863, "symbol": "JOEUSDT", "base": "JOE", "price": 0.0221, "score": 83.8, "rs7": 35.5, "rs30": 23.3, "new": true}
