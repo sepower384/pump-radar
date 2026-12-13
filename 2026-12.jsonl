@@ -521,3 +521,5 @@
 {"t": "trend", "ts": 1797196659, "symbol": "SHELLUSDT", "base": "SHELL", "price": 0.03659, "score": 84.4, "rs7": 57.2, "rs30": 59.7, "new": true}
 {"t": "trend", "ts": 1797196659, "symbol": "INITUSDT", "base": "INIT", "price": 0.17682, "score": 77.9, "rs7": 54.6, "rs30": 114.4, "new": true}
 {"t": "trend", "ts": 1797196659, "symbol": "EDENUSDT", "base": "EDEN", "price": 0.12946, "score": 71.9, "rs7": 258.0, "rs30": 295.3, "new": true}
+{"t": "trend", "ts": 1797203886, "symbol": "PORTALUSDT", "base": "PORTAL", "price": 0.01416, "score": 67.4, "rs7": 41.7, "rs30": 58.9, "new": true}
+{"t": "trend", "ts": 1797203886, "symbol": "LTCUSDT", "base": "LTC", "price": 40.01, "score": 65.9, "rs7": 12.1, "rs30": 15.5, "new": true}
