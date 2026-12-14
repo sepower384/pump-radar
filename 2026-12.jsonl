@@ -556,3 +556,6 @@
 {"t": "pump", "ts": 1797283063, "market": "binance", "symbol": "EDENUSDT", "base": "EDEN", "price": 0.16923, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 2.43, "chg2h": 6.23, "chg24h": 30.73, "qvol": 45265597.583183, "vol_x": 0.5, "off_high": -4.38, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "OpenEden 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
 {"t": "trend", "ts": 1797283069, "symbol": "SNXXBUSDT", "base": "SNXXB", "price": 15.03, "score": 75.3, "rs7": 521.4, "rs30": 528.1, "new": true}
 {"t": "trend", "ts": 1797283069, "symbol": "SAPIENUSDT", "base": "SAPIEN", "price": 0.03795, "score": 72.4, "rs7": 33.2, "rs30": 38.3, "new": true}
+{"t": "pump", "ts": 1797290258, "market": "bitget", "symbol": "OUSDT", "base": "O", "price": 1.04601, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 0.02, "chg2h": 4.02, "chg24h": 82.24, "qvol": 2614582.7041728, "vol_x": 0.9, "off_high": -4.47, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "o1.exchange 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
+{"t": "trend", "ts": 1797290264, "symbol": "SHELLUSDT", "base": "SHELL", "price": 0.03732, "score": 89.4, "rs7": 73.9, "rs30": 74.5, "new": true}
+{"t": "trend", "ts": 1797290264, "symbol": "EDENUSDT", "base": "EDEN", "price": 0.17608, "score": 80.2, "rs7": 365.8, "rs30": 476.8, "new": true}
