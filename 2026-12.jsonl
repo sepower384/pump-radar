@@ -553,3 +553,6 @@
 {"t": "trend", "ts": 1797268667, "symbol": "SPCXBUSDT", "base": "SPCXB", "price": 146.44, "score": 77.8, "rs7": 15.9, "rs30": 49.1, "new": true}
 {"t": "trend", "ts": 1797275907, "symbol": "JOEUSDT", "base": "JOE", "price": 0.0275, "score": 96.8, "rs7": 75.2, "rs30": 77.2, "new": true}
 {"t": "trend", "ts": 1797275907, "symbol": "MUUBUSDT", "base": "MUUB", "price": 14.3, "score": 80.8, "rs7": 29.5, "rs30": 21.4, "new": true}
+{"t": "pump", "ts": 1797283063, "market": "binance", "symbol": "EDENUSDT", "base": "EDEN", "price": 0.16923, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 2.43, "chg2h": 6.23, "chg24h": 30.73, "qvol": 45265597.583183, "vol_x": 0.5, "off_high": -4.38, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "OpenEden 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
+{"t": "trend", "ts": 1797283069, "symbol": "SNXXBUSDT", "base": "SNXXB", "price": 15.03, "score": 75.3, "rs7": 521.4, "rs30": 528.1, "new": true}
+{"t": "trend", "ts": 1797283069, "symbol": "SAPIENUSDT", "base": "SAPIEN", "price": 0.03795, "score": 72.4, "rs7": 33.2, "rs30": 38.3, "new": true}
