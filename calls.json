@@ -1942,5 +1942,23 @@
 "result_pct": 3.24,
 "resolved_ts": 1797203886,
 "reported": 1
+},
+{
+"id": 110,
+"ts": 1797261473,
+"market": "US",
+"symbol": "AVGO",
+"name": "Broadcom Inc.",
+"theme": "AI 반도체",
+"leader": "SEALSQ Corp",
+"ref_price": 361.055,
+"target_pct": 2.0,
+"deadline": 1797368400,
+"status": "pending",
+"best_price": 361.055,
+"last_price": null,
+"result_pct": null,
+"resolved_ts": null,
+"reported": 0
 }
 ]
