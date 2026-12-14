@@ -551,3 +551,5 @@
 {"t": "pump", "ts": 1797268661, "market": "binance", "symbol": "TOWNSUSDT", "base": "TOWNS", "price": 0.000829, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 15.62, "chg2h": 24.29, "chg24h": 31.8, "qvol": 1900234.588622, "vol_x": 2.6, "off_high": -2.59, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "TOWNS 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
 {"t": "pump", "ts": 1797268661, "market": "bitget", "symbol": "BRUSDT", "base": "BR", "price": 0.3363, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 6.69, "chg2h": 12.74, "chg24h": 23.28, "qvol": 1855217.188058, "vol_x": 1.0, "off_high": -0.68, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "Bedrock 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
 {"t": "trend", "ts": 1797268667, "symbol": "SPCXBUSDT", "base": "SPCXB", "price": 146.44, "score": 77.8, "rs7": 15.9, "rs30": 49.1, "new": true}
+{"t": "trend", "ts": 1797275907, "symbol": "JOEUSDT", "base": "JOE", "price": 0.0275, "score": 96.8, "rs7": 75.2, "rs30": 77.2, "new": true}
+{"t": "trend", "ts": 1797275907, "symbol": "MUUBUSDT", "base": "MUUB", "price": 14.3, "score": 80.8, "rs7": 29.5, "rs30": 21.4, "new": true}
