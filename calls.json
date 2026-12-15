@@ -1960,5 +1960,23 @@
 "result_pct": -3.58,
 "resolved_ts": null,
 "reported": 0
+},
+{
+"id": 111,
+"ts": 1797297472,
+"market": "KR",
+"symbol": "052400",
+"name": "코나아이",
+"theme": "지역화폐",
+"leader": "웹케시",
+"ref_price": 29550.0,
+"target_pct": 2.0,
+"deadline": 1797402600,
+"status": "pending",
+"best_price": 29550.0,
+"last_price": null,
+"result_pct": null,
+"resolved_ts": null,
+"reported": 0
 }
 ]

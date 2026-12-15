@@ -17566,7 +17566,7 @@
 "cur_ts": 1796817600,
 "hi": 15.07,
 "lo": -37.05,
-"checked": 1797290266,
+"checked": 1797297472,
 "done": false
 },
 "coin|binance|ARBUSDT|1794223090": {
@@ -18419,7 +18419,7 @@
 "cur_ts": 1797004800,
 "hi": 120.88,
 "lo": -89.28,
-"checked": 1797290266,
+"checked": 1797297472,
 "done": false
 },
 "coin|binance|OPGUSDT|1794410295": {
@@ -18843,7 +18843,7 @@
 "cur_ts": 1797048000,
 "hi": 23.28,
 "lo": -35.53,
-"checked": 1797290266,
+"checked": 1797297472,
 "done": false
 },
 "stock|KR|452190|1794460662": {
@@ -26846,6 +26846,30 @@
 "hi": 3.21,
 "lo": -9.13,
 "checked": 1797211076,
+"done": false
+},
+"coin|binance|ARKUSDT|1797211064": {
+"asset": "coin",
+"kind": "trend",
+"market": "binance",
+"symbol": "ARKUSDT",
+"name": "ARK",
+"ts": 1797211064.0,
+"price": 0.1195,
+"note": "우상향 점수 67.3",
+"repeats": 1,
+"res": {
+"h24": {
+"r": -11.72,
+"hi": -0.42,
+"lo": -12.22
+}
+},
+"cur": -10.88,
+"cur_ts": 1797300000,
+"hi": -0.42,
+"lo": -12.22,
+"checked": 1797297472,
 "done": false
 }
 }
