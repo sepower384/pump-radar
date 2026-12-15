@@ -1990,11 +1990,11 @@
 "ref_price": 37950.0,
 "target_pct": 2.0,
 "deadline": 1797402600,
-"status": "pending",
-"best_price": 38450.0,
-"last_price": 38450.0,
-"result_pct": 1.32,
-"resolved_ts": null,
-"reported": 0
+"status": "hit",
+"best_price": 38800.0,
+"last_price": 38800.0,
+"result_pct": 2.24,
+"resolved_ts": 1797319059,
+"reported": 1
 }
 ]
