@@ -596,3 +596,6 @@
 {"t": "pump", "ts": 1797362257, "market": "binance", "symbol": "DODOUSDT", "base": "DODO", "price": 0.04248, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 3.18, "chg2h": 6.44, "chg24h": 21.51, "qvol": 3114116.011954, "vol_x": 0.3, "off_high": -2.21, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "DODO 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
 {"t": "trend", "ts": 1797362263, "symbol": "DODOUSDT", "base": "DODO", "price": 0.04248, "score": 66.1, "rs7": 25.2, "rs30": 95.7, "new": true}
 {"t": "trend", "ts": 1797369462, "symbol": "CFGUSDT", "base": "CFG", "price": 0.0576, "score": 71.2, "rs7": 24.5, "rs30": 15.7, "new": true}
+{"t": "pump", "ts": 1797376656, "market": "binance", "symbol": "LUMIAUSDT", "base": "LUMIA", "price": 0.0445, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 3.01, "chg2h": 5.45, "chg24h": 23.27, "qvol": 4514588.516863, "vol_x": 0.6, "off_high": 0.0, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "Lumia 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
+{"t": "trend", "ts": 1797376662, "symbol": "ANTBUSDT", "base": "ANTB", "price": 131.46, "score": 80.8, "rs7": 22.0, "rs30": 89.8, "new": true}
+{"t": "trend", "ts": 1797376662, "symbol": "TRXUSDT", "base": "TRX", "price": 0.2801, "score": 65.8, "rs7": 9.9, "rs30": 33.8, "new": true}
