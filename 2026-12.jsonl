@@ -578,3 +578,5 @@
 {"t": "trend", "ts": 1797326311, "symbol": "SAPIENUSDT", "base": "SAPIEN", "price": 0.04204, "score": 85.0, "rs7": 61.8, "rs30": 62.7, "new": true}
 {"t": "trend", "ts": 1797326311, "symbol": "MUUBUSDT", "base": "MUUB", "price": 13.6, "score": 77.3, "rs7": 19.7, "rs30": 21.5, "new": true}
 {"t": "trend", "ts": 1797326311, "symbol": "ANTBUSDT", "base": "ANTB", "price": 125.79, "score": 68.6, "rs7": 15.5, "rs30": 82.2, "new": true}
+{"t": "pump", "ts": 1797333458, "market": "binance", "symbol": "MEMEUSDT", "base": "MEME", "price": 0.00039, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 0.52, "chg2h": 7.73, "chg24h": 20.37, "qvol": 9436750.873605, "vol_x": 0.6, "off_high": -14.29, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "Memecoin 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
+{"t": "trend", "ts": 1797333469, "symbol": "MIRAUSDT", "base": "MIRA", "price": 0.03219, "score": 65.4, "rs7": 32.4, "rs30": 51.0, "new": true}
