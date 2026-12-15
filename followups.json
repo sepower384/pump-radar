@@ -17566,7 +17566,7 @@
 "cur_ts": 1796817600,
 "hi": 15.07,
 "lo": -37.05,
-"checked": 1797347874,
+"checked": 1797355101,
 "done": false
 },
 "coin|binance|ARBUSDT|1794223090": {
@@ -18319,7 +18319,7 @@
 "ts": 1794374272.0,
 "price": 144.9,
 "note": "우상향 점수 66.4",
-"repeats": 22,
+"repeats": 23,
 "res": {
 "h24": {
 "r": -3.72,
@@ -18419,7 +18419,7 @@
 "cur_ts": 1797004800,
 "hi": 120.88,
 "lo": -89.28,
-"checked": 1797347874,
+"checked": 1797355101,
 "done": false
 },
 "coin|binance|OPGUSDT|1794410295": {
@@ -18431,7 +18431,7 @@
 "ts": 1794410295.0,
 "price": 0.1533,
 "note": "우상향 점수 81.7",
-"repeats": 12,
+"repeats": 13,
 "res": {
 "h24": {
 "r": -8.09,
@@ -18843,7 +18843,7 @@
 "cur_ts": 1797048000,
 "hi": 23.28,
 "lo": -35.53,
-"checked": 1797347874,
+"checked": 1797355101,
 "done": false
 },
 "stock|KR|452190|1794460662": {
@@ -19011,7 +19011,7 @@
 "ts": 1794532659.0,
 "price": 818.6,
 "note": "우상향 점수 76.5",
-"repeats": 18,
+"repeats": 19,
 "res": {
 "h24": {
 "r": -6.91,
@@ -19807,14 +19807,19 @@
 "r": -20.07,
 "hi": 3.57,
 "lo": -24.8
+},
+"h720": {
+"r": -73.69,
+"hi": 3.57,
+"lo": -74.82
 }
 },
-"cur": -64.81,
-"cur_ts": 1797213600,
+"cur": -74.64,
+"cur_ts": 1797357600,
 "hi": 3.57,
-"lo": -64.81,
-"checked": 1797211076,
-"done": false
+"lo": -76.05,
+"checked": 1797355101,
+"done": true
 },
 "coin|binance|FFUSDT|1794763214": {
 "asset": "coin",
@@ -22681,7 +22686,7 @@
 "ts": 1795800015.0,
 "price": 1.365,
 "note": "AI 반도체 대장주",
-"repeats": 8,
+"repeats": 9,
 "res": {
 "h24": {
 "r": 0.37,
@@ -22953,7 +22958,7 @@
 "ts": 1795915207.0,
 "price": 43.98,
 "note": "우상향 점수 65.0",
-"repeats": 5,
+"repeats": 6,
 "res": {
 "h24": {
 "r": -0.7,
@@ -27042,6 +27047,54 @@
 "hi": 1.42,
 "lo": -3.6,
 "checked": 1797347874,
+"done": false
+},
+"coin|binance|TOWNSUSDT|1797268661": {
+"asset": "coin",
+"kind": "pump",
+"market": "binance",
+"symbol": "TOWNSUSDT",
+"name": "TOWNS",
+"ts": 1797268661.0,
+"price": 0.000829,
+"note": "원인 미확인",
+"repeats": 1,
+"res": {
+"h24": {
+"r": -15.08,
+"hi": -7.0,
+"lo": -24.49
+}
+},
+"cur": -15.08,
+"cur_ts": 1797357600,
+"hi": -7.0,
+"lo": -24.49,
+"checked": 1797355101,
+"done": false
+},
+"coin|bitget|BRUSDT|1797268661": {
+"asset": "coin",
+"kind": "pump",
+"market": "bitget",
+"symbol": "BRUSDT",
+"name": "BR",
+"ts": 1797268661.0,
+"price": 0.3363,
+"note": "원인 미확인",
+"repeats": 2,
+"res": {
+"h24": {
+"r": 1.52,
+"hi": 24.23,
+"lo": -9.96
+}
+},
+"cur": 1.52,
+"cur_ts": 1797354000,
+"hi": 24.23,
+"lo": -9.96,
+"checked": 1797355101,
 "done": false
 }
 }
