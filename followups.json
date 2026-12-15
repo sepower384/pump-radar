@@ -15687,7 +15687,7 @@
 "ts": 1793625455.0,
 "price": 0.00899,
 "note": "거래량 폭증",
-"repeats": 4,
+"repeats": 5,
 "res": {
 "h24": {
 "r": -17.58,
@@ -17566,7 +17566,7 @@
 "cur_ts": 1796817600,
 "hi": 15.07,
 "lo": -37.05,
-"checked": 1797340667,
+"checked": 1797347874,
 "done": false
 },
 "coin|binance|ARBUSDT|1794223090": {
@@ -18419,7 +18419,7 @@
 "cur_ts": 1797004800,
 "hi": 120.88,
 "lo": -89.28,
-"checked": 1797340667,
+"checked": 1797347874,
 "done": false
 },
 "coin|binance|OPGUSDT|1794410295": {
@@ -18843,7 +18843,7 @@
 "cur_ts": 1797048000,
 "hi": 23.28,
 "lo": -35.53,
-"checked": 1797340667,
+"checked": 1797347874,
 "done": false
 },
 "stock|KR|452190|1794460662": {
@@ -22851,7 +22851,7 @@
 "ts": 1795879204.0,
 "price": 1.20795,
 "note": "검색 급증",
-"repeats": 8,
+"repeats": 9,
 "res": {
 "h24": {
 "r": -36.59,
@@ -26933,7 +26933,7 @@
 "ts": 1797211064.0,
 "price": 0.1195,
 "note": "우상향 점수 67.3",
-"repeats": 1,
+"repeats": 3,
 "res": {
 "h24": {
 "r": -11.72,
@@ -26994,6 +26994,54 @@
 "hi": -12.33,
 "lo": -19.1,
 "checked": 1797326312,
+"done": false
+},
+"coin|bitget|AIAUSDT|1797254297": {
+"asset": "coin",
+"kind": "pump",
+"market": "bitget",
+"symbol": "AIAUSDT",
+"name": "AIA",
+"ts": 1797254297.0,
+"price": 0.039148,
+"note": "뉴스",
+"repeats": 2,
+"res": {
+"h24": {
+"r": 19.17,
+"hi": 21.47,
+"lo": -7.44
+}
+},
+"cur": 7.49,
+"cur_ts": 1797346800,
+"hi": 21.47,
+"lo": -7.44,
+"checked": 1797347874,
+"done": false
+},
+"stock|US|AVGO|1797261473": {
+"asset": "stock",
+"kind": "stock",
+"market": "US",
+"symbol": "AVGO",
+"name": "Broadcom Inc.",
+"ts": 1797261473.0,
+"price": 361.055,
+"note": "AI 반도체 관찰 콜",
+"repeats": 1,
+"res": {
+"h24": {
+"r": -3.58,
+"hi": 1.42,
+"lo": -3.6
+}
+},
+"cur": -2.92,
+"cur_ts": 1797368400,
+"hi": 1.42,
+"lo": -3.6,
+"checked": 1797347874,
 "done": false
 }
 }
