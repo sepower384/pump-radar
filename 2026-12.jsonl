@@ -627,3 +627,9 @@
 {"t": "trend", "ts": 1797441476, "symbol": "TRXUSDT", "base": "TRX", "price": 0.279, "score": 78.4, "rs7": 19.4, "rs30": 38.1, "new": true}
 {"t": "trend", "ts": 1797441476, "symbol": "MUBARAKUSDT", "base": "MUBARAK", "price": 0.02611, "score": 71.9, "rs7": 14.8, "rs30": 38.6, "new": true}
 {"t": "trend", "ts": 1797448665, "symbol": "ENAUSDT", "base": "ENA", "price": 0.1007, "score": 71.2, "rs7": 16.7, "rs30": 30.8, "new": true}
+{"t": "pump", "ts": 1797455859, "market": "binance", "symbol": "MOVRUSDT", "base": "MOVR", "price": 0.255, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 57.76, "chg2h": 61.78, "chg24h": 50.0, "qvol": 1323960.152812, "vol_x": 8.2, "off_high": -5.22, "direction": "up", "tag": "거래량 폭증", "tags": ["거래량 폭증"], "conf": "낮음", "headline": "MOVR 급등 — 매수세 몰림", "news": ""}
+{"t": "trend", "ts": 1797455865, "symbol": "MUBUSDT", "base": "MUB", "price": 805.03, "score": 90.4, "rs7": 24.8, "rs30": 64.0, "new": true}
+{"t": "trend", "ts": 1797455865, "symbol": "LTCUSDT", "base": "LTC", "price": 40.19, "score": 88.1, "rs7": 28.9, "rs30": 32.7, "new": true}
+{"t": "trend", "ts": 1797455865, "symbol": "SPCXBUSDT", "base": "SPCXB", "price": 147.36, "score": 88.1, "rs7": 22.1, "rs30": 58.4, "new": true}
+{"t": "trend", "ts": 1797455865, "symbol": "CFXUSDT", "base": "CFX", "price": 0.03208, "score": 80.5, "rs7": 28.2, "rs30": 39.6, "new": true}
+{"t": "trend", "ts": 1797455865, "symbol": "OPGUSDT", "base": "OPG", "price": 0.1375, "score": 75.0, "rs7": 16.7, "rs30": 50.8, "new": true}
