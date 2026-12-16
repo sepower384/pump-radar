@@ -626,3 +626,4 @@
 {"t": "pump", "ts": 1797441470, "market": "binance", "symbol": "PORTOUSDT", "base": "PORTO", "price": 0.377, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 23.28, "chg2h": 26.6, "chg24h": 30.9, "qvol": 1227836.27025, "vol_x": 8.2, "off_high": -2.08, "direction": "up", "tag": "뉴스", "tags": ["뉴스", "뉴스", "거래량 폭증"], "conf": "높음", "headline": "PORTO 급등 — 뉴스 재료", "news": "[코인 매집 ON] SHELL·PORTO 매수세 확대 관측...WAVES·MANTRA 투매 압력 증가 (토큰포스트)"}
 {"t": "trend", "ts": 1797441476, "symbol": "TRXUSDT", "base": "TRX", "price": 0.279, "score": 78.4, "rs7": 19.4, "rs30": 38.1, "new": true}
 {"t": "trend", "ts": 1797441476, "symbol": "MUBARAKUSDT", "base": "MUBARAK", "price": 0.02611, "score": 71.9, "rs7": 14.8, "rs30": 38.6, "new": true}
+{"t": "trend", "ts": 1797448665, "symbol": "ENAUSDT", "base": "ENA", "price": 0.1007, "score": 71.2, "rs7": 16.7, "rs30": 30.8, "new": true}
