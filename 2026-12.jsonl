@@ -614,3 +614,7 @@
 {"t": "trend", "ts": 1797405466, "symbol": "MUBUSDT", "base": "MUB", "price": 767.32, "score": 88.4, "rs7": 27.9, "rs30": 52.5, "new": true}
 {"t": "trend", "ts": 1797405466, "symbol": "OPGUSDT", "base": "OPG", "price": 0.1543, "score": 83.6, "rs7": 17.2, "rs30": 64.7, "new": true}
 {"t": "trend", "ts": 1797405466, "symbol": "CFXUSDT", "base": "CFX", "price": 0.03147, "score": 73.1, "rs7": 23.2, "rs30": 35.0, "new": true}
+{"t": "pump", "ts": 1797412695, "market": "binance", "symbol": "BARDUSDT", "base": "BARD", "price": 0.0886, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 4.98, "chg2h": 28.22, "chg24h": 29.34, "qvol": 3737789.82891, "vol_x": 2.7, "off_high": -12.19, "direction": "up", "tag": "국내 매수세", "tags": ["국내 매수세"], "conf": "낮음", "headline": "Lombard 급등 — 한국에서 먼저 매수", "news": ""}
+{"t": "pump", "ts": 1797412695, "market": "binance", "symbol": "REDUSDT", "base": "RED", "price": 0.0885, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 18.63, "chg2h": 18.79, "chg24h": 30.34, "qvol": 1899435.20183, "vol_x": 12.1, "off_high": -1.34, "direction": "up", "tag": "뉴스", "tags": ["뉴스", "뉴스", "거래량 폭증"], "conf": "높음", "headline": "RedStone 급등 — 뉴스 재료", "news": "RedStone, Securitize test post-quantum signatures for data from BlackRock’s BUIDL and other tok (TheBlock)"}
+{"t": "trend", "ts": 1797412701, "symbol": "BARDUSDT", "base": "BARD", "price": 0.0884, "score": 78.3, "rs7": 74.5, "rs30": 37.7, "new": true}
+{"t": "trend", "ts": 1797412701, "symbol": "DODOUSDT", "base": "DODO", "price": 0.04093, "score": 78.2, "rs7": 24.8, "rs30": 83.1, "new": true}
