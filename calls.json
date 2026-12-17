@@ -2032,5 +2032,23 @@
 "result_pct": 1.53,
 "resolved_ts": null,
 "reported": 0
+},
+{
+"id": 115,
+"ts": 1797477490,
+"market": "KR",
+"symbol": "018260",
+"name": "삼성에스디에스",
+"theme": "클라우드 컴퓨팅",
+"leader": "안랩",
+"ref_price": 287000.0,
+"target_pct": 2.0,
+"deadline": 1797575400,
+"status": "pending",
+"best_price": 287000.0,
+"last_price": null,
+"result_pct": null,
+"resolved_ts": null,
+"reported": 0
 }
 ]
