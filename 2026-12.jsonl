@@ -656,3 +656,5 @@
 {"t": "trend", "ts": 1797499083, "symbol": "CFXUSDT", "base": "CFX", "price": 0.03212, "score": 79.8, "rs7": 21.8, "rs30": 36.6, "new": true}
 {"t": "trend", "ts": 1797499083, "symbol": "SPCXBUSDT", "base": "SPCXB", "price": 149.63, "score": 79.3, "rs7": 15.6, "rs30": 52.4, "new": true}
 {"t": "trend", "ts": 1797499083, "symbol": "LTCUSDT", "base": "LTC", "price": 40.16, "score": 78.9, "rs7": 21.4, "rs30": 29.2, "new": true}
+{"t": "pump", "ts": 1797506258, "market": "bitget", "symbol": "BRUSDT", "base": "BR", "price": 0.3794, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 1.94, "chg2h": 4.01, "chg24h": 24.11, "qvol": 1749886.833119, "vol_x": 1.7, "off_high": -1.86, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "Bedrock 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
+{"t": "trend", "ts": 1797506265, "symbol": "SNXXBUSDT", "base": "SNXXB", "price": 18.25, "score": 69.6, "rs7": 12.7, "rs30": 738.5, "new": true}

@@ -18419,7 +18419,7 @@
 "cur_ts": 1797004800,
 "hi": 120.88,
 "lo": -89.28,
-"checked": 1797499084,
+"checked": 1797506267,
 "done": false
 },
 "coin|binance|OPGUSDT|1794410295": {
@@ -18626,7 +18626,7 @@
 "ts": 1794417469.0,
 "price": 4.55,
 "note": "ETF",
-"repeats": 12,
+"repeats": 13,
 "res": {
 "h24": {
 "r": -10.11,
@@ -18843,7 +18843,7 @@
 "cur_ts": 1797048000,
 "hi": 23.28,
 "lo": -35.53,
-"checked": 1797499084,
+"checked": 1797506267,
 "done": false
 },
 "stock|KR|452190|1794460662": {
@@ -20008,7 +20008,7 @@
 "cur_ts": 1797436800,
 "hi": 104.48,
 "lo": -18.46,
-"checked": 1797499084,
+"checked": 1797506267,
 "done": false
 },
 "stock|US|POWL|1794849612": {
@@ -27322,7 +27322,7 @@
 "ts": 1797268661.0,
 "price": 0.3363,
 "note": "원인 미확인",
-"repeats": 2,
+"repeats": 3,
 "res": {
 "h24": {
 "r": 1.52,
@@ -27599,6 +27599,30 @@
 "hi": 9.35,
 "lo": -21.14,
 "checked": 1797484678,
+"done": false
+},
+"coin|binance|REDUSDT|1797412695": {
+"asset": "coin",
+"kind": "pump",
+"market": "binance",
+"symbol": "REDUSDT",
+"name": "RED",
+"ts": 1797412695.0,
+"price": 0.0885,
+"note": "뉴스",
+"repeats": 1,
+"res": {
+"h24": {
+"r": -11.8,
+"hi": -7.8,
+"lo": -18.64
+}
+},
+"cur": -11.45,
+"cur_ts": 1797508800,
+"hi": -7.8,
+"lo": -18.64,
+"checked": 1797506267,
 "done": false
 }
 }
