@@ -651,3 +651,8 @@
 {"t": "stock", "ts": 1797484678, "market": "KR", "theme": "보안주(정보)", "leader": {"symbol": "136540", "name": "윈스테크넷", "chg": 28.21, "price": 24000.0, "trade_value": 1281.9, "mcap": 2947.0}, "catalyst": ["[장중수급포착] 윈스테크넷, 외국인/기관 동시 순매수… 주가 +4.54%", "윈스테크넷 주가 22% 급등…앤트로픽 AI 보안 권한 확보, 의미는?"], "peers": [{"symbol": "053800", "name": "안랩", "chg": 22.04, "verdict": "following", "blocker": "이미 충분히 따라감"}, {"symbol": "0091L0", "name": "엔키화이트햇", "chg": 20.71, "verdict": "lagging", "blocker": "거래량·장중 동조 근거 부족"}], "calls": []}
 {"t": "trend", "ts": 1797491894, "symbol": "ENAUSDT", "base": "ENA", "price": 0.1078, "score": 73.1, "rs7": 15.5, "rs30": 31.6, "new": true}
 {"t": "trend", "ts": 1797491894, "symbol": "TRUMPUSDT", "base": "TRUMP", "price": 0.837, "score": 69.4, "rs7": 16.2, "rs30": 23.5, "new": true}
+{"t": "pump", "ts": 1797499078, "market": "binance", "symbol": "MOVRUSDT", "base": "MOVR", "price": 0.213, "chg5m": 0.0, "chg15m": 0.0, "chg1h": -4.05, "chg2h": 27.54, "chg24h": 29.09, "qvol": 3591079.257889, "vol_x": 1.0, "off_high": -14.11, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "MOVR 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
+{"t": "trend", "ts": 1797499083, "symbol": "MUBUSDT", "base": "MUB", "price": 826.79, "score": 88.2, "rs7": 21.7, "rs30": 72.0, "new": true}
+{"t": "trend", "ts": 1797499083, "symbol": "CFXUSDT", "base": "CFX", "price": 0.03212, "score": 79.8, "rs7": 21.8, "rs30": 36.6, "new": true}
+{"t": "trend", "ts": 1797499083, "symbol": "SPCXBUSDT", "base": "SPCXB", "price": 149.63, "score": 79.3, "rs7": 15.6, "rs30": 52.4, "new": true}
+{"t": "trend", "ts": 1797499083, "symbol": "LTCUSDT", "base": "LTC", "price": 40.16, "score": 78.9, "rs7": 21.4, "rs30": 29.2, "new": true}
