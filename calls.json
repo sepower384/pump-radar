@@ -2026,12 +2026,12 @@
 "ref_price": 755.523,
 "target_pct": 2.0,
 "deadline": 1797541200,
-"status": "pending",
-"best_price": 767.07,
-"last_price": 767.07,
-"result_pct": 1.53,
-"resolved_ts": null,
-"reported": 0
+"status": "hit",
+"best_price": 813.5,
+"last_price": 812.45,
+"result_pct": 7.67,
+"resolved_ts": 1797520709,
+"reported": 1
 },
 {
 "id": 115,
@@ -2050,5 +2050,23 @@
 "result_pct": 2.26,
 "resolved_ts": 1797506265,
 "reported": 1
+},
+{
+"id": 116,
+"ts": 1797520718,
+"market": "US",
+"symbol": "NVTS",
+"name": "Navitas Semiconductor Corpor",
+"theme": "AI 반도체",
+"leader": "Wolfspeed, Inc.",
+"ref_price": 7.73,
+"target_pct": 2.0,
+"deadline": 1797627600,
+"status": "pending",
+"best_price": 7.73,
+"last_price": null,
+"result_pct": null,
+"resolved_ts": null,
+"reported": 0
 }
 ]
