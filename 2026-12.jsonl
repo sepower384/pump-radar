@@ -649,3 +649,5 @@
 {"t": "trend", "ts": 1797484667, "symbol": "PARTIUSDT", "base": "PARTI", "price": 0.033, "score": 86.9, "rs7": 23.1, "rs30": 37.4, "new": true}
 {"t": "trend", "ts": 1797484667, "symbol": "NOTUSDT", "base": "NOT", "price": 0.000481, "score": 78.1, "rs7": 116.2, "rs30": 121.4, "new": true}
 {"t": "stock", "ts": 1797484678, "market": "KR", "theme": "보안주(정보)", "leader": {"symbol": "136540", "name": "윈스테크넷", "chg": 28.21, "price": 24000.0, "trade_value": 1281.9, "mcap": 2947.0}, "catalyst": ["[장중수급포착] 윈스테크넷, 외국인/기관 동시 순매수… 주가 +4.54%", "윈스테크넷 주가 22% 급등…앤트로픽 AI 보안 권한 확보, 의미는?"], "peers": [{"symbol": "053800", "name": "안랩", "chg": 22.04, "verdict": "following", "blocker": "이미 충분히 따라감"}, {"symbol": "0091L0", "name": "엔키화이트햇", "chg": 20.71, "verdict": "lagging", "blocker": "거래량·장중 동조 근거 부족"}], "calls": []}
+{"t": "trend", "ts": 1797491894, "symbol": "ENAUSDT", "base": "ENA", "price": 0.1078, "score": 73.1, "rs7": 15.5, "rs30": 31.6, "new": true}
+{"t": "trend", "ts": 1797491894, "symbol": "TRUMPUSDT", "base": "TRUMP", "price": 0.837, "score": 69.4, "rs7": 16.2, "rs30": 23.5, "new": true}
