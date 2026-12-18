@@ -2063,9 +2063,9 @@
 "target_pct": 2.0,
 "deadline": 1797627600,
 "status": "pending",
-"best_price": 7.73,
-"last_price": 7.66,
-"result_pct": -0.91,
+"best_price": 7.74,
+"last_price": 7.71,
+"result_pct": -0.26,
 "resolved_ts": null,
 "reported": 0
 },
@@ -2102,6 +2102,24 @@
 "best_price": 70100.0,
 "last_price": 68200.0,
 "result_pct": -2.71,
+"resolved_ts": null,
+"reported": 0
+},
+{
+"id": 119,
+"ts": 1797607068,
+"market": "US",
+"symbol": "IONQ",
+"name": "IonQ, Inc.",
+"theme": "양자컴퓨팅",
+"leader": "Arqit Quantum Inc.",
+"ref_price": 35.736,
+"target_pct": 2.0,
+"deadline": 1797886800,
+"status": "pending",
+"best_price": 35.736,
+"last_price": null,
+"result_pct": null,
 "resolved_ts": null,
 "reported": 0
 }
