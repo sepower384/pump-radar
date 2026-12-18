@@ -2068,5 +2068,41 @@
 "result_pct": -0.91,
 "resolved_ts": null,
 "reported": 0
+},
+{
+"id": 117,
+"ts": 1797563896,
+"market": "KR",
+"symbol": "298380",
+"name": "에이비엘바이오",
+"theme": "면역항암제",
+"leader": "넥스아이",
+"ref_price": 53200.0,
+"target_pct": 2.0,
+"deadline": 1797834600,
+"status": "pending",
+"best_price": 53200.0,
+"last_price": null,
+"result_pct": null,
+"resolved_ts": null,
+"reported": 0
+},
+{
+"id": 118,
+"ts": 1797563896,
+"market": "KR",
+"symbol": "141080",
+"name": "리가켐바이오",
+"theme": "면역항암제",
+"leader": "넥스아이",
+"ref_price": 70100.0,
+"target_pct": 2.0,
+"deadline": 1797834600,
+"status": "pending",
+"best_price": 70100.0,
+"last_price": null,
+"result_pct": null,
+"resolved_ts": null,
+"reported": 0
 }
 ]
