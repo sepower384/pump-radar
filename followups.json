@@ -11905,7 +11905,7 @@
 "ts": 1792127858.0,
 "price": 0.14071,
 "note": "우상향 점수 91.5",
-"repeats": 47,
+"repeats": 48,
 "res": {
 "h24": {
 "r": -11.0,
@@ -14649,7 +14649,7 @@
 "ts": 1793179176.0,
 "price": 0.0115386,
 "note": "원인 미확인",
-"repeats": 13,
+"repeats": 14,
 "res": {
 "h24": {
 "r": -13.26,
@@ -18843,7 +18843,7 @@
 "cur_ts": 1797048000,
 "hi": 23.28,
 "lo": -35.53,
-"checked": 1797607069,
+"checked": 1797614277,
 "done": false
 },
 "stock|KR|452190|1794460662": {
@@ -20008,7 +20008,7 @@
 "cur_ts": 1797436800,
 "hi": 104.48,
 "lo": -18.46,
-"checked": 1797607069,
+"checked": 1797614277,
 "done": false
 },
 "stock|US|POWL|1794849612": {
@@ -20332,7 +20332,7 @@
 "ts": 1794936020.0,
 "price": 0.1456,
 "note": "원인 미확인",
-"repeats": 24,
+"repeats": 25,
 "res": {
 "h24": {
 "r": 82.42,
@@ -20660,14 +20660,19 @@
 "r": -31.52,
 "hi": -5.94,
 "lo": -38.61
+},
+"h720": {
+"r": -29.13,
+"hi": -5.94,
+"lo": -50.08
 }
 },
-"cur": -43.07,
-"cur_ts": 1797213600,
+"cur": -21.86,
+"cur_ts": 1797616800,
 "hi": -5.94,
 "lo": -50.08,
-"checked": 1797211076,
-"done": false
+"checked": 1797614277,
+"done": true
 },
 "coin|bitget|SOONUSDT|1795029576": {
 "asset": "coin",
@@ -23364,7 +23369,7 @@
 "ts": 1796044833.0,
 "price": 97.69,
 "note": "우상향 점수 68.7",
-"repeats": 19,
+"repeats": 20,
 "res": {
 "h24": {
 "r": 7.64,
@@ -27984,6 +27989,102 @@
 "hi": 16.27,
 "lo": 6.98,
 "checked": 1797578301,
+"done": false
+},
+"coin|binance|WLDUSDT|1797520704": {
+"asset": "coin",
+"kind": "pump",
+"market": "binance",
+"symbol": "WLDUSDT",
+"name": "WLD",
+"ts": 1797520704.0,
+"price": 0.2246,
+"note": "뉴스",
+"repeats": 1,
+"res": {
+"h24": {
+"r": -0.67,
+"hi": 6.37,
+"lo": -2.76
+}
+},
+"cur": -0.45,
+"cur_ts": 1797616800,
+"hi": 6.37,
+"lo": -2.76,
+"checked": 1797614277,
+"done": false
+},
+"coin|binance|EGLDUSDT|1797520704": {
+"asset": "coin",
+"kind": "pump",
+"market": "binance",
+"symbol": "EGLDUSDT",
+"name": "EGLD",
+"ts": 1797520704.0,
+"price": 2.311,
+"note": "뉴스",
+"repeats": 3,
+"res": {
+"h24": {
+"r": 7.4,
+"hi": 23.41,
+"lo": -4.2
+}
+},
+"cur": 6.06,
+"cur_ts": 1797616800,
+"hi": 23.41,
+"lo": -4.2,
+"checked": 1797614277,
+"done": false
+},
+"stock|US|WOLF|1797520718": {
+"asset": "stock",
+"kind": "stock",
+"market": "US",
+"symbol": "WOLF",
+"name": "Wolfspeed, Inc.",
+"ts": 1797520718.0,
+"price": 28.205,
+"note": "AI 반도체 대장주",
+"repeats": 1,
+"res": {
+"h24": {
+"r": 4.88,
+"hi": 5.89,
+"lo": -7.25
+}
+},
+"cur": 12.16,
+"cur_ts": 1797627600,
+"hi": 12.89,
+"lo": -7.25,
+"checked": 1797614277,
+"done": false
+},
+"stock|US|NVTS|1797520718": {
+"asset": "stock",
+"kind": "stock",
+"market": "US",
+"symbol": "NVTS",
+"name": "Navitas Semiconductor Corpor",
+"ts": 1797520718.0,
+"price": 7.73,
+"note": "AI 반도체 관찰 콜",
+"repeats": 1,
+"res": {
+"h24": {
+"r": -0.91,
+"hi": 1.55,
+"lo": -3.3
+}
+},
+"cur": 4.33,
+"cur_ts": 1797627600,
+"hi": 4.79,
+"lo": -4.53,
+"checked": 1797614277,
 "done": false
 }
 }
