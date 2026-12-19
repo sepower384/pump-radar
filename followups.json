@@ -20008,7 +20008,7 @@
 "cur_ts": 1797436800,
 "hi": 104.48,
 "lo": -18.46,
-"checked": 1797686271,
+"checked": 1797693463,
 "done": false
 },
 "stock|US|POWL|1794849612": {
@@ -20705,7 +20705,7 @@
 "cur_ts": 1797624000,
 "hi": 1.59,
 "lo": -35.06,
-"checked": 1797686271,
+"checked": 1797693463,
 "done": false
 },
 "coin|binance|SENTUSDT|1795043977": {
@@ -20973,7 +20973,7 @@
 "cur_ts": 1797681600,
 "hi": 51.92,
 "lo": -48.46,
-"checked": 1797686271,
+"checked": 1797693463,
 "done": false
 },
 "coin|binance|YBUSDT|1795101558": {
@@ -28357,6 +28357,30 @@
 "hi": 1.57,
 "lo": -4.14,
 "checked": 1797650308,
+"done": false
+},
+"coin|binance|PUMPUSDT|1797607060": {
+"asset": "coin",
+"kind": "trend",
+"market": "binance",
+"symbol": "PUMPUSDT",
+"name": "PUMP",
+"ts": 1797607060.0,
+"price": 0.002617,
+"note": "우상향 점수 78.7",
+"repeats": 2,
+"res": {
+"h24": {
+"r": 9.4,
+"hi": 11.16,
+"lo": 0.31
+}
+},
+"cur": 8.71,
+"cur_ts": 1797696000,
+"hi": 11.16,
+"lo": 0.31,
+"checked": 1797693463,
 "done": false
 }
 }
