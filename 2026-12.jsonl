@@ -738,3 +738,7 @@
 {"t": "trend", "ts": 1797686269, "symbol": "MORPHOUSDT", "base": "MORPHO", "price": 1.667, "score": 91.1, "rs7": 31.9, "rs30": 34.3, "new": true}
 {"t": "trend", "ts": 1797700660, "symbol": "PUMPUSDT", "base": "PUMP", "price": 0.002885, "score": 91.4, "rs7": 24.8, "rs30": 43.5, "new": true}
 {"t": "trend", "ts": 1797700660, "symbol": "SOXLBUSDT", "base": "SOXLB", "price": 44.93, "score": 84.9, "rs7": 31.9, "rs30": 33.8, "new": true}
+{"t": "pump", "ts": 1797707889, "market": "bitget", "symbol": "SKYAIUSDT", "base": "SKYAI", "price": 0.07418, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 2.31, "chg2h": 4.22, "chg24h": 38.81, "qvol": 3946239.4588246, "vol_x": 1.3, "off_high": -0.62, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "SkyAI 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
+{"t": "trend", "ts": 1797707894, "symbol": "ANTBUSDT", "base": "ANTB", "price": 153.83, "score": 96.1, "rs7": 29.6, "rs30": 116.1, "new": true}
+{"t": "trend", "ts": 1797707894, "symbol": "WLDUSDT", "base": "WLD", "price": 0.2597, "score": 86.8, "rs7": 31.1, "rs30": 35.4, "new": true}
+{"t": "trend", "ts": 1797707894, "symbol": "PEPEUSDT", "base": "PEPE", "price": 4.15e-06, "score": 84.4, "rs7": 19.0, "rs30": 47.7, "new": true}

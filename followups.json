@@ -13338,7 +13338,7 @@
 "ts": 1792739966.0,
 "price": 4.61e-06,
 "note": "우상향 점수 65.2",
-"repeats": 21,
+"repeats": 22,
 "res": {
 "h24": {
 "r": -3.25,
@@ -20008,7 +20008,7 @@
 "cur_ts": 1797436800,
 "hi": 104.48,
 "lo": -18.46,
-"checked": 1797700661,
+"checked": 1797707895,
 "done": false
 },
 "stock|US|POWL|1794849612": {
@@ -20705,7 +20705,7 @@
 "cur_ts": 1797624000,
 "hi": 1.59,
 "lo": -35.06,
-"checked": 1797700661,
+"checked": 1797707895,
 "done": false
 },
 "coin|binance|SENTUSDT|1795043977": {
@@ -20973,7 +20973,7 @@
 "cur_ts": 1797681600,
 "hi": 51.92,
 "lo": -48.46,
-"checked": 1797700661,
+"checked": 1797707895,
 "done": false
 },
 "coin|binance|YBUSDT|1795101558": {
@@ -21369,7 +21369,7 @@
 "ts": 1795267203.0,
 "price": 0.03703,
 "note": "원인 미확인",
-"repeats": 12,
+"repeats": 13,
 "res": {
 "h24": {
 "r": 1.11,
@@ -23409,7 +23409,7 @@
 "ts": 1796044833.0,
 "price": 97.69,
 "note": "우상향 점수 68.7",
-"repeats": 21,
+"repeats": 22,
 "res": {
 "h24": {
 "r": 7.64,
@@ -28095,7 +28095,7 @@
 "ts": 1797520704.0,
 "price": 0.2246,
 "note": "뉴스",
-"repeats": 2,
+"repeats": 3,
 "res": {
 "h24": {
 "r": -0.67,
@@ -28420,6 +28420,78 @@
 "hi": 3.15,
 "lo": -10.45,
 "checked": 1797700661,
+"done": false
+},
+"coin|bitget|ARXUSDT|1797614265": {
+"asset": "coin",
+"kind": "pump",
+"market": "bitget",
+"symbol": "ARXUSDT",
+"name": "ARX",
+"ts": 1797614265.0,
+"price": 0.20467,
+"note": "원인 미확인",
+"repeats": 1,
+"res": {
+"h24": {
+"r": -4.12,
+"hi": 5.11,
+"lo": -5.23
+}
+},
+"cur": -4.8,
+"cur_ts": 1797706800,
+"hi": 5.11,
+"lo": -5.35,
+"checked": 1797707895,
+"done": false
+},
+"coin|binance|ZILUSDT|1797614271": {
+"asset": "coin",
+"kind": "trend",
+"market": "binance",
+"symbol": "ZILUSDT",
+"name": "ZIL",
+"ts": 1797614271.0,
+"price": 0.000938,
+"note": "우상향 점수 83.0",
+"repeats": 1,
+"res": {
+"h24": {
+"r": -5.01,
+"hi": 2.24,
+"lo": -7.68
+}
+},
+"cur": -2.99,
+"cur_ts": 1797710400,
+"hi": 2.24,
+"lo": -7.68,
+"checked": 1797707895,
+"done": false
+},
+"stock|US|YSS|1797621472": {
+"asset": "stock",
+"kind": "stock",
+"market": "US",
+"symbol": "YSS",
+"name": "York Space Systems Inc.",
+"ts": 1797621472.0,
+"price": 3.54,
+"note": "드론·방산 대장주",
+"repeats": 1,
+"res": {
+"h24": {
+"r": 16.38,
+"hi": 17.23,
+"lo": -16.95
+}
+},
+"cur": 16.38,
+"cur_ts": 1797627600,
+"hi": 17.23,
+"lo": -16.95,
+"checked": 1797707895,
 "done": false
 }
 }
