@@ -744,3 +744,5 @@
 {"t": "trend", "ts": 1797707894, "symbol": "PEPEUSDT", "base": "PEPE", "price": 4.15e-06, "score": 84.4, "rs7": 19.0, "rs30": 47.7, "new": true}
 {"t": "pump", "ts": 1797715065, "market": "binance", "symbol": "BARDUSDT", "base": "BARD", "price": 0.094, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 1.84, "chg2h": 15.91, "chg24h": 23.36, "qvol": 4931413.21775, "vol_x": 0.8, "off_high": -3.98, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "Lombard 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
 {"t": "trend", "ts": 1797715070, "symbol": "INITUSDT", "base": "INIT", "price": 0.32001, "score": 86.0, "rs7": 116.6, "rs30": 323.6, "new": true}
+{"t": "pump", "ts": 1797722259, "market": "binance", "symbol": "GNOUSDT", "base": "GNO", "price": 83.11, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 4.86, "chg2h": 3.37, "chg24h": 23.49, "qvol": 1346507.28551, "vol_x": 1.0, "off_high": -10.03, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "Gnosis 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
+{"t": "trend", "ts": 1797722265, "symbol": "TAOUSDT", "base": "TAO", "price": 178.7, "score": 85.3, "rs7": 22.3, "rs30": 25.3, "new": true}
