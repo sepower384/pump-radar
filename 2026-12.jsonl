@@ -736,3 +736,5 @@
 {"t": "pump", "ts": 1797686263, "market": "bitget", "symbol": "VELOUSDT", "base": "VELO", "price": 0.001852, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 3.41, "chg2h": 1.42, "chg24h": 21.6, "qvol": 1007577.502592, "vol_x": 2.0, "off_high": -0.7, "direction": "up", "tag": "뉴스", "tags": ["뉴스"], "conf": "높음", "headline": "Velo 급등 — 뉴스 재료", "news": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security (TheBlock)"}
 {"t": "trend", "ts": 1797686269, "symbol": "ENAUSDT", "base": "ENA", "price": 0.1249, "score": 96.9, "rs7": 28.3, "rs30": 54.9, "new": true}
 {"t": "trend", "ts": 1797686269, "symbol": "MORPHOUSDT", "base": "MORPHO", "price": 1.667, "score": 91.1, "rs7": 31.9, "rs30": 34.3, "new": true}
+{"t": "trend", "ts": 1797700660, "symbol": "PUMPUSDT", "base": "PUMP", "price": 0.002885, "score": 91.4, "rs7": 24.8, "rs30": 43.5, "new": true}
+{"t": "trend", "ts": 1797700660, "symbol": "SOXLBUSDT", "base": "SOXLB", "price": 44.93, "score": 84.9, "rs7": 31.9, "rs30": 33.8, "new": true}
