@@ -742,3 +742,5 @@
 {"t": "trend", "ts": 1797707894, "symbol": "ANTBUSDT", "base": "ANTB", "price": 153.83, "score": 96.1, "rs7": 29.6, "rs30": 116.1, "new": true}
 {"t": "trend", "ts": 1797707894, "symbol": "WLDUSDT", "base": "WLD", "price": 0.2597, "score": 86.8, "rs7": 31.1, "rs30": 35.4, "new": true}
 {"t": "trend", "ts": 1797707894, "symbol": "PEPEUSDT", "base": "PEPE", "price": 4.15e-06, "score": 84.4, "rs7": 19.0, "rs30": 47.7, "new": true}
+{"t": "pump", "ts": 1797715065, "market": "binance", "symbol": "BARDUSDT", "base": "BARD", "price": 0.094, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 1.84, "chg2h": 15.91, "chg24h": 23.36, "qvol": 4931413.21775, "vol_x": 0.8, "off_high": -3.98, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "Lombard 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
+{"t": "trend", "ts": 1797715070, "symbol": "INITUSDT", "base": "INIT", "price": 0.32001, "score": 86.0, "rs7": 116.6, "rs30": 323.6, "new": true}
