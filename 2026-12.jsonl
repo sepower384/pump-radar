@@ -714,3 +714,4 @@
 {"t": "trend", "ts": 1797628696, "symbol": "ALLOUSDT", "base": "ALLO", "price": 0.1663, "score": 95.7, "rs7": 36.0, "rs30": 58.6, "new": true}
 {"t": "trend", "ts": 1797628696, "symbol": "MONUSDT", "base": "MON", "price": 0.008807, "score": 85.9, "rs7": 39.6, "rs30": 24.0, "new": true}
 {"t": "trend", "ts": 1797628696, "symbol": "EGLDUSDT", "base": "EGLD", "price": 2.487, "score": 83.1, "rs7": 30.5, "rs30": 34.3, "new": true}
+{"t": "trend", "ts": 1797643062, "symbol": "ENAUSDT", "base": "ENA", "price": 0.1207, "score": 89.3, "rs7": 18.9, "rs30": 48.9, "new": true}
