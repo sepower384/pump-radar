@@ -747,3 +747,6 @@
 {"t": "pump", "ts": 1797722259, "market": "binance", "symbol": "GNOUSDT", "base": "GNO", "price": 83.11, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 4.86, "chg2h": 3.37, "chg24h": 23.49, "qvol": 1346507.28551, "vol_x": 1.0, "off_high": -10.03, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "Gnosis 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
 {"t": "trend", "ts": 1797722265, "symbol": "TAOUSDT", "base": "TAO", "price": 178.7, "score": 85.3, "rs7": 22.3, "rs30": 25.3, "new": true}
 {"t": "trend", "ts": 1797729459, "symbol": "ALLOUSDT", "base": "ALLO", "price": 0.1768, "score": 97.9, "rs7": 29.0, "rs30": 68.8, "new": true}
+{"t": "trend", "ts": 1797736692, "symbol": "ENAUSDT", "base": "ENA", "price": 0.1293, "score": 97.5, "rs7": 37.2, "rs30": 63.4, "new": true}
+{"t": "trend", "ts": 1797736692, "symbol": "MORPHOUSDT", "base": "MORPHO", "price": 1.723, "score": 94.6, "rs7": 39.0, "rs30": 41.6, "new": true}
+{"t": "trend", "ts": 1797736692, "symbol": "AEROUSDT", "base": "AERO", "price": 0.4125, "score": 86.2, "rs7": 23.8, "rs30": 30.9, "new": true}
