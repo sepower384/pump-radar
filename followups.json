@@ -20008,7 +20008,7 @@
 "cur_ts": 1797436800,
 "hi": 104.48,
 "lo": -18.46,
-"checked": 1797772663,
+"checked": 1797779860,
 "done": false
 },
 "stock|US|POWL|1794849612": {
@@ -20705,7 +20705,7 @@
 "cur_ts": 1797624000,
 "hi": 1.59,
 "lo": -35.06,
-"checked": 1797772663,
+"checked": 1797779860,
 "done": false
 },
 "coin|binance|SENTUSDT|1795043977": {
@@ -20973,7 +20973,7 @@
 "cur_ts": 1797681600,
 "hi": 51.92,
 "lo": -48.46,
-"checked": 1797772663,
+"checked": 1797779860,
 "done": false
 },
 "coin|binance|YBUSDT|1795101558": {
@@ -21274,14 +21274,19 @@
 "r": -16.12,
 "hi": 3.48,
 "lo": -20.94
+},
+"h720": {
+"r": -35.99,
+"hi": 3.48,
+"lo": -50.7
 }
 },
-"cur": -35.25,
-"cur_ts": 1797213600,
+"cur": -35.79,
+"cur_ts": 1797782400,
 "hi": 3.48,
 "lo": -50.7,
-"checked": 1797211076,
-"done": false
+"checked": 1797779860,
+"done": true
 },
 "coin|binance|AIGENSYNUSDT|1795216789": {
 "asset": "coin",
@@ -28668,6 +28673,30 @@
 "hi": 4.48,
 "lo": -5.29,
 "checked": 1797772663,
+"done": false
+},
+"coin|binance|MORPHOUSDT|1797686269": {
+"asset": "coin",
+"kind": "trend",
+"market": "binance",
+"symbol": "MORPHOUSDT",
+"name": "MORPHO",
+"ts": 1797686269.0,
+"price": 1.667,
+"note": "우상향 점수 91.1",
+"repeats": 2,
+"res": {
+"h24": {
+"r": 5.1,
+"hi": 8.4,
+"lo": 0.66
+}
+},
+"cur": 5.04,
+"cur_ts": 1797782400,
+"hi": 8.4,
+"lo": 0.66,
+"checked": 1797779860,
 "done": false
 }
 }
