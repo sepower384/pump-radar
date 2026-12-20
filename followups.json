@@ -12134,7 +12134,7 @@
 "ts": 1792401451.0,
 "price": 0.03105,
 "note": "원인 미확인",
-"repeats": 10,
+"repeats": 11,
 "res": {
 "h24": {
 "r": -7.47,
@@ -20008,7 +20008,7 @@
 "cur_ts": 1797436800,
 "hi": 104.48,
 "lo": -18.46,
-"checked": 1797765482,
+"checked": 1797772663,
 "done": false
 },
 "stock|US|POWL|1794849612": {
@@ -20705,7 +20705,7 @@
 "cur_ts": 1797624000,
 "hi": 1.59,
 "lo": -35.06,
-"checked": 1797765482,
+"checked": 1797772663,
 "done": false
 },
 "coin|binance|SENTUSDT|1795043977": {
@@ -20973,7 +20973,7 @@
 "cur_ts": 1797681600,
 "hi": 51.92,
 "lo": -48.46,
-"checked": 1797765482,
+"checked": 1797772663,
 "done": false
 },
 "coin|binance|YBUSDT|1795101558": {
@@ -28644,6 +28644,30 @@
 "hi": 2.07,
 "lo": -2.74,
 "checked": 1797758318,
+"done": false
+},
+"coin|bitget|VELOUSDT|1797686263": {
+"asset": "coin",
+"kind": "pump",
+"market": "bitget",
+"symbol": "VELOUSDT",
+"name": "VELO",
+"ts": 1797686263.0,
+"price": 0.001852,
+"note": "뉴스",
+"repeats": 1,
+"res": {
+"h24": {
+"r": -5.29,
+"hi": 4.48,
+"lo": -5.29
+}
+},
+"cur": -5.29,
+"cur_ts": 1797771600,
+"hi": 4.48,
+"lo": -5.29,
+"checked": 1797772663,
 "done": false
 }
 }
