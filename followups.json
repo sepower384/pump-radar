@@ -11905,7 +11905,7 @@
 "ts": 1792127858.0,
 "price": 0.14071,
 "note": "우상향 점수 91.5",
-"repeats": 51,
+"repeats": 52,
 "res": {
 "h24": {
 "r": -11.0,
@@ -20008,7 +20008,7 @@
 "cur_ts": 1797436800,
 "hi": 104.48,
 "lo": -18.46,
-"checked": 1797751081,
+"checked": 1797758318,
 "done": false
 },
 "stock|US|POWL|1794849612": {
@@ -20705,7 +20705,7 @@
 "cur_ts": 1797624000,
 "hi": 1.59,
 "lo": -35.06,
-"checked": 1797751081,
+"checked": 1797758318,
 "done": false
 },
 "coin|binance|SENTUSDT|1795043977": {
@@ -20973,7 +20973,7 @@
 "cur_ts": 1797681600,
 "hi": 51.92,
 "lo": -48.46,
-"checked": 1797751081,
+"checked": 1797758318,
 "done": false
 },
 "coin|binance|YBUSDT|1795101558": {
@@ -21394,7 +21394,7 @@
 "ts": 1795267203.0,
 "price": 0.03703,
 "note": "원인 미확인",
-"repeats": 13,
+"repeats": 14,
 "res": {
 "h24": {
 "r": 1.11,
@@ -28175,7 +28175,7 @@
 "ts": 1797520704.0,
 "price": 0.2246,
 "note": "뉴스",
-"repeats": 3,
+"repeats": 4,
 "res": {
 "h24": {
 "r": -0.67,
@@ -28620,6 +28620,30 @@
 "hi": -1.03,
 "lo": -5.96,
 "checked": 1797751081,
+"done": false
+},
+"coin|binance|TAOUSDT|1797671861": {
+"asset": "coin",
+"kind": "trend",
+"market": "binance",
+"symbol": "TAOUSDT",
+"name": "TAO",
+"ts": 1797671861.0,
+"price": 179.1,
+"note": "우상향 점수 85.4",
+"repeats": 2,
+"res": {
+"h24": {
+"r": -2.29,
+"hi": 2.07,
+"lo": -2.74
+}
+},
+"cur": -2.46,
+"cur_ts": 1797760800,
+"hi": 2.07,
+"lo": -2.74,
+"checked": 1797758318,
 "done": false
 }
 }
