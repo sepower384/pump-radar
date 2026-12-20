@@ -20008,7 +20008,7 @@
 "cur_ts": 1797436800,
 "hi": 104.48,
 "lo": -18.46,
-"checked": 1797743870,
+"checked": 1797751081,
 "done": false
 },
 "stock|US|POWL|1794849612": {
@@ -20705,7 +20705,7 @@
 "cur_ts": 1797624000,
 "hi": 1.59,
 "lo": -35.06,
-"checked": 1797743870,
+"checked": 1797751081,
 "done": false
 },
 "coin|binance|SENTUSDT|1795043977": {
@@ -20973,7 +20973,7 @@
 "cur_ts": 1797681600,
 "hi": 51.92,
 "lo": -48.46,
-"checked": 1797743870,
+"checked": 1797751081,
 "done": false
 },
 "coin|binance|YBUSDT|1795101558": {
@@ -28123,13 +28123,18 @@
 "r": 1.25,
 "hi": 1.25,
 "lo": -22.92
+},
+"h72": {
+"r": 5.0,
+"hi": 14.79,
+"lo": -22.92
 }
 },
-"cur": 4.37,
+"cur": 5.0,
 "cur_ts": 1797575400,
 "hi": 14.79,
 "lo": -22.92,
-"checked": 1797571080,
+"checked": 1797751081,
 "done": false
 },
 "stock|US|ICHR|1797463108": {
@@ -28194,7 +28199,7 @@
 "ts": 1797520704.0,
 "price": 2.311,
 "note": "뉴스",
-"repeats": 4,
+"repeats": 6,
 "res": {
 "h24": {
 "r": 7.4,
@@ -28591,6 +28596,30 @@
 "hi": 6.27,
 "lo": -17.35,
 "checked": 1797743870,
+"done": false
+},
+"coin|binance|VIRTUALUSDT|1797657484": {
+"asset": "coin",
+"kind": "pump",
+"market": "binance",
+"symbol": "VIRTUALUSDT",
+"name": "VIRTUAL",
+"ts": 1797657484.0,
+"price": 0.3308,
+"note": "검색 급증",
+"repeats": 1,
+"res": {
+"h24": {
+"r": -3.87,
+"hi": -1.03,
+"lo": -5.96
+}
+},
+"cur": -3.63,
+"cur_ts": 1797753600,
+"hi": -1.03,
+"lo": -5.96,
+"checked": 1797751081,
 "done": false
 }
 }
