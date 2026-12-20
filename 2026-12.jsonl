@@ -750,3 +750,7 @@
 {"t": "trend", "ts": 1797736692, "symbol": "ENAUSDT", "base": "ENA", "price": 0.1293, "score": 97.5, "rs7": 37.2, "rs30": 63.4, "new": true}
 {"t": "trend", "ts": 1797736692, "symbol": "MORPHOUSDT", "base": "MORPHO", "price": 1.723, "score": 94.6, "rs7": 39.0, "rs30": 41.6, "new": true}
 {"t": "trend", "ts": 1797736692, "symbol": "AEROUSDT", "base": "AERO", "price": 0.4125, "score": 86.2, "rs7": 23.8, "rs30": 30.9, "new": true}
+{"t": "pump", "ts": 1797743864, "market": "binance", "symbol": "RESOLVUSDT", "base": "RESOLV", "price": 0.01214, "chg5m": 0.0, "chg15m": 0.0, "chg1h": -6.18, "chg2h": 34.74, "chg24h": 25.93, "qvol": 5527753.425727, "vol_x": 1.5, "off_high": -11.13, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "RESOLV 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
+{"t": "pump", "ts": 1797743864, "market": "bitget", "symbol": "MTXUSDT", "base": "MTX", "price": 0.2799, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 9.46, "chg2h": 23.41, "chg24h": 34.57, "qvol": 6100141.819361, "vol_x": 1.6, "off_high": -4.86, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "Matrix 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
+{"t": "trend", "ts": 1797743869, "symbol": "PUMPUSDT", "base": "PUMP", "price": 0.002879, "score": 92.9, "rs7": 21.6, "rs30": 53.2, "new": true}
+{"t": "trend", "ts": 1797743869, "symbol": "SOXLBUSDT", "base": "SOXLB", "price": 44.51, "score": 88.9, "rs7": 32.0, "rs30": 44.9, "new": true}
