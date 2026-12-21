@@ -2134,11 +2134,11 @@
 "ref_price": 22450.0,
 "target_pct": 2.0,
 "deadline": 1797921000,
-"status": "pending",
-"best_price": 22850.0,
-"last_price": 22850.0,
-"result_pct": 1.78,
-"resolved_ts": null,
-"reported": 0
+"status": "hit",
+"best_price": 23000.0,
+"last_price": 23000.0,
+"result_pct": 2.45,
+"resolved_ts": 1797844713,
+"reported": 1
 }
 ]
