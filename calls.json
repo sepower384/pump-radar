@@ -2140,5 +2140,41 @@
 "result_pct": 2.45,
 "resolved_ts": 1797844713,
 "reported": 1
+},
+{
+"id": 121,
+"ts": 1797866282,
+"market": "US",
+"symbol": "RKLB",
+"name": "Rocket Lab Corporation",
+"theme": "우주항공",
+"leader": "AST SpaceMobile, Inc.",
+"ref_price": 62.67,
+"target_pct": 2.0,
+"deadline": 1797973200,
+"status": "pending",
+"best_price": 62.67,
+"last_price": null,
+"result_pct": null,
+"resolved_ts": null,
+"reported": 0
+},
+{
+"id": 122,
+"ts": 1797866282,
+"market": "US",
+"symbol": "PL",
+"name": "Planet Labs PBC",
+"theme": "우주항공",
+"leader": "AST SpaceMobile, Inc.",
+"ref_price": 13.79,
+"target_pct": 2.0,
+"deadline": 1797973200,
+"status": "pending",
+"best_price": 13.79,
+"last_price": null,
+"result_pct": null,
+"resolved_ts": null,
+"reported": 0
 }
 ]
