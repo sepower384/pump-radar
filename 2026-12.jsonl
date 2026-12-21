@@ -802,3 +802,5 @@
 {"t": "trend", "ts": 1797880668, "symbol": "SOXLBUSDT", "base": "SOXLB", "price": 42.35, "score": 90.3, "rs7": 33.9, "rs30": 71.7, "new": true}
 {"t": "trend", "ts": 1797880668, "symbol": "PUMPUSDT", "base": "PUMP", "price": 0.002608, "score": 78.4, "rs7": 14.4, "rs30": 48.8, "new": true}
 {"t": "stock", "ts": 1797887904, "market": "US", "theme": "드론·방산", "leader": {"symbol": "LYNX", "name": "Lyntris Inc.", "chg": 15.67, "price": 17.49, "trade_value": 27717644.79, "mcap": 2027954688.0}, "catalyst": ["Lyntris (NYSE:LYNX) - Stock Analysis", "Lyntris (LYNX) Stock Jumps 10.6% Today"], "peers": [{"symbol": "HAWK", "name": "HawkEye 360, Inc.", "chg": 12.69, "verdict": "overheated", "blocker": "이미 과열"}, {"symbol": "PLTR", "name": "Palantir Technologies Inc.", "chg": 1.36, "verdict": "lagging", "blocker": "대장주와 장중 흐름이 따로 놂"}], "calls": []}
+{"t": "trend", "ts": 1797895106, "symbol": "WLDUSDT", "base": "WLD", "price": 0.2369, "score": 82.0, "rs7": 22.0, "rs30": 37.4, "new": true}
+{"t": "trend", "ts": 1797895106, "symbol": "NVDABUSDT", "base": "NVDAB", "price": 142.28, "score": 78.1, "rs7": 16.6, "rs30": 44.4, "new": true}
