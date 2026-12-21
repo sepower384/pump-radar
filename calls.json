@@ -2100,8 +2100,8 @@
 "deadline": 1797834600,
 "status": "pending",
 "best_price": 70200.0,
-"last_price": 67100.0,
-"result_pct": -4.28,
+"last_price": 68300.0,
+"result_pct": -2.57,
 "resolved_ts": null,
 "reported": 0
 },
@@ -2122,5 +2122,23 @@
 "result_pct": 2.75,
 "resolved_ts": 1797628696,
 "reported": 1
+},
+{
+"id": 120,
+"ts": 1797830270,
+"market": "KR",
+"symbol": "458870",
+"name": "씨어스",
+"theme": "원격진료/비대면진료(U-Healthcare)",
+"leader": "마크로젠",
+"ref_price": 22450.0,
+"target_pct": 2.0,
+"deadline": 1797921000,
+"status": "pending",
+"best_price": 22450.0,
+"last_price": null,
+"result_pct": null,
+"resolved_ts": null,
+"reported": 0
 }
 ]
