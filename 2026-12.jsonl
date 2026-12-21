@@ -789,3 +789,5 @@
 {"t": "pump", "ts": 1797851864, "market": "binance", "symbol": "HOMEUSDT", "base": "HOME", "price": 0.00528, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 16.81, "chg2h": 74.83, "chg24h": 70.87, "qvol": 9968874.2828, "vol_x": 1.9, "off_high": -2.58, "direction": "up", "tag": "검색 급증", "tags": ["검색 급증"], "conf": "낮음", "headline": "HOME 급등 — 관심 급증", "news": ""}
 {"t": "trend", "ts": 1797851869, "symbol": "INITUSDT", "base": "INIT", "price": 0.31311, "score": 86.2, "rs7": 119.3, "rs30": 353.1, "new": true}
 {"t": "trend", "ts": 1797851869, "symbol": "WLDUSDT", "base": "WLD", "price": 0.237, "score": 80.7, "rs7": 19.2, "rs30": 37.8, "new": true}
+{"t": "pump", "ts": 1797859061, "market": "binance", "symbol": "KATUSDT", "base": "KAT", "price": 0.00263, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 10.04, "chg2h": 21.2, "chg24h": 21.76, "qvol": 2136371.01192, "vol_x": 4.6, "off_high": -0.75, "direction": "up", "tag": "국내 매수세", "tags": ["국내 매수세", "거래량 폭증"], "conf": "낮음", "headline": "KAT 급등 — 한국에서 먼저 매수", "news": ""}
+{"t": "trend", "ts": 1797859067, "symbol": "HOMEUSDT", "base": "HOME", "price": 0.0077, "score": 76.3, "rs7": 142.6, "rs30": 158.4, "new": true}
