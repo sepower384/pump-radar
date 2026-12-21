@@ -2098,12 +2098,12 @@
 "ref_price": 70100.0,
 "target_pct": 2.0,
 "deadline": 1797834600,
-"status": "pending",
+"status": "miss",
 "best_price": 70200.0,
-"last_price": 68300.0,
-"result_pct": -2.57,
-"resolved_ts": null,
-"reported": 0
+"last_price": 67900.0,
+"result_pct": -3.14,
+"resolved_ts": 1797837458,
+"reported": 1
 },
 {
 "id": 119,
@@ -2135,9 +2135,9 @@
 "target_pct": 2.0,
 "deadline": 1797921000,
 "status": "pending",
-"best_price": 22450.0,
-"last_price": null,
-"result_pct": null,
+"best_price": 22850.0,
+"last_price": 22850.0,
+"result_pct": 1.78,
 "resolved_ts": null,
 "reported": 0
 }
