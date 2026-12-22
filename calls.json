@@ -2152,12 +2152,12 @@
 "ref_price": 62.67,
 "target_pct": 2.0,
 "deadline": 1797973200,
-"status": "pending",
+"status": "miss",
 "best_price": 62.67,
-"last_price": 57.1,
-"result_pct": -8.89,
-"resolved_ts": null,
-"reported": 0
+"last_price": 56.24,
+"result_pct": -10.26,
+"resolved_ts": 1797974268,
+"reported": 1
 },
 {
 "id": 122,
