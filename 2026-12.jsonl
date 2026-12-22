@@ -818,3 +818,6 @@
 {"t": "trend", "ts": 1797916672, "symbol": "INITUSDT", "base": "INIT", "price": 0.22911, "score": 69.0, "rs7": 35.4, "rs30": 257.4, "new": true}
 {"t": "trend", "ts": 1797916672, "symbol": "PEPEUSDT", "base": "PEPE", "price": 3.91e-06, "score": 68.2, "rs7": 11.1, "rs30": 53.2, "new": true}
 {"t": "stock", "ts": 1797916681, "market": "KR", "theme": "핀테크(FinTech)", "leader": {"symbol": "054920", "name": "한컴위드", "chg": 25.86, "price": 8080.0, "trade_value": 2265.1, "mcap": 2280.0}, "catalyst": ["한컴위드 주가 23% 급등…양자내성암호 특허 주목, 보안 매출 비중은 2%", "한컴위드, PQC 웹 구간 암호화 '한컴 엑스에프웹' 핵심 기술 특허 등록"], "peers": [{"symbol": "034730", "name": "SK", "chg": -4.17, "verdict": "lagging", "blocker": "흐름 이탈(하락)"}, {"symbol": "035420", "name": "NAVER", "chg": -0.13, "verdict": "lagging", "blocker": "대장주보다 덩치가 너무 큼"}], "calls": []}
+{"t": "trend", "ts": 1797923893, "symbol": "ALLOUSDT", "base": "ALLO", "price": 0.1697, "score": 82.7, "rs7": 15.1, "rs30": 83.4, "new": true}
+{"t": "trend", "ts": 1797923893, "symbol": "SOXLBUSDT", "base": "SOXLB", "price": 39.83, "score": 82.4, "rs7": 23.0, "rs30": 59.0, "new": true}
+{"t": "trend", "ts": 1797923893, "symbol": "ENAUSDT", "base": "ENA", "price": 0.1177, "score": 82.2, "rs7": 16.2, "rs30": 56.5, "new": true}
