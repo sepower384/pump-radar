@@ -20008,7 +20008,7 @@
 "cur_ts": 1797436800,
 "hi": 104.48,
 "lo": -18.46,
-"checked": 1797974271,
+"checked": 1797981517,
 "done": false
 },
 "stock|US|POWL|1794849612": {
@@ -20705,7 +20705,7 @@
 "cur_ts": 1797624000,
 "hi": 1.59,
 "lo": -35.06,
-"checked": 1797974271,
+"checked": 1797981517,
 "done": false
 },
 "coin|binance|SENTUSDT|1795043977": {
@@ -20973,7 +20973,7 @@
 "cur_ts": 1797681600,
 "hi": 51.92,
 "lo": -48.46,
-"checked": 1797974271,
+"checked": 1797981517,
 "done": false
 },
 "coin|binance|YBUSDT|1795101558": {
@@ -28939,13 +28939,18 @@
 "r": -18.79,
 "hi": 1.71,
 "lo": -20.11
+},
+"h72": {
+"r": -16.54,
+"hi": 1.71,
+"lo": -21.78
 }
 },
-"cur": -19.18,
-"cur_ts": 1797811200,
+"cur": -17.04,
+"cur_ts": 1797984000,
 "hi": 1.71,
-"lo": -20.11,
-"checked": 1797808659,
+"lo": -21.78,
+"checked": 1797981517,
 "done": false
 },
 "coin|binance|AEROUSDT|1797736692": {
@@ -29138,6 +29143,30 @@
 "hi": 2.47,
 "lo": -11.84,
 "checked": 1797967074,
+"done": false
+},
+"stock|US|LYNX|1797887904": {
+"asset": "stock",
+"kind": "stock",
+"market": "US",
+"symbol": "LYNX",
+"name": "Lyntris Inc.",
+"ts": 1797887904.0,
+"price": 17.49,
+"note": "드론·방산 대장주",
+"repeats": 1,
+"res": {
+"h24": {
+"r": -5.2,
+"hi": 3.54,
+"lo": -6.32
+}
+},
+"cur": -5.2,
+"cur_ts": 1797973200,
+"hi": 3.54,
+"lo": -6.32,
+"checked": 1797981517,
 "done": false
 }
 }
