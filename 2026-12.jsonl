@@ -850,3 +850,5 @@
 {"t": "pump", "ts": 1798053466, "market": "binance", "symbol": "TLMUSDT", "base": "TLM", "price": 0.000822, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 7.6, "chg2h": 8.31, "chg24h": 23.24, "qvol": 2407572.91402, "vol_x": 2.6, "off_high": -2.03, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "TLM 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
 {"t": "trend", "ts": 1798053472, "symbol": "HOMEUSDT", "base": "HOME", "price": 0.00798, "score": 87.0, "rs7": 154.5, "rs30": 140.1, "new": true}
 {"t": "trend", "ts": 1798053472, "symbol": "STRKUSDT", "base": "STRK", "price": 0.05537, "score": 81.0, "rs7": 31.4, "rs30": 127.0, "new": true}
+{"t": "pump", "ts": 1798060663, "market": "bitget", "symbol": "QUSDT", "base": "Q", "price": 0.034409, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 2.86, "chg2h": 12.08, "chg24h": 46.45, "qvol": 920695.37582066, "vol_x": 2.3, "off_high": -2.62, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "Quack AI 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
+{"t": "trend", "ts": 1798060672, "symbol": "DIAUSDT", "base": "DIA", "price": 0.1955, "score": 66.6, "rs7": 85.0, "rs30": 112.0, "new": true}
