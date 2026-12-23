@@ -841,3 +841,5 @@
 {"t": "trend", "ts": 1797995866, "symbol": "WLDUSDT", "base": "WLD", "price": 0.2432, "score": 73.4, "rs7": 21.9, "rs30": 33.4, "new": true}
 {"t": "trend", "ts": 1798003078, "symbol": "HOMEUSDT", "base": "HOME", "price": 0.00698, "score": 83.6, "rs7": 117.1, "rs30": 119.1, "new": true}
 {"t": "trend", "ts": 1798003078, "symbol": "STRKUSDT", "base": "STRK", "price": 0.0541, "score": 79.3, "rs7": 23.8, "rs30": 118.3, "new": true}
+{"t": "pump", "ts": 1798010305, "market": "binance", "symbol": "DIAUSDT", "base": "DIA", "price": 0.3455, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 244.15, "chg2h": 245.51, "chg24h": 249.34, "qvol": 4572750.30019, "vol_x": 12.2, "off_high": -5.91, "direction": "up", "tag": "거래소 상장", "tags": ["거래소 상장", "거래소 상장", "검색 급증", "거래량 폭증"], "conf": "높음", "headline": "DIA 급등 — 거래소 상장 재료", "news": "업비트, DIA(디아)·GEN(젠레이어)·DNA(네오소울) 상장 (디지털애셋)"}
+{"t": "trend", "ts": 1798010311, "symbol": "DIAUSDT", "base": "DIA", "price": 0.3386, "score": 71.3, "rs7": 220.3, "rs30": 267.6, "new": true}
