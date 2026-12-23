@@ -18397,7 +18397,7 @@
 "ts": 1794410288.0,
 "price": 2.49,
 "note": "거래소 상장",
-"repeats": 13,
+"repeats": 14,
 "res": {
 "h24": {
 "r": -35.27,
@@ -20705,7 +20705,7 @@
 "cur_ts": 1797624000,
 "hi": 1.59,
 "lo": -35.06,
-"checked": 1798039117,
+"checked": 1798046266,
 "done": false
 },
 "coin|binance|SENTUSDT|1795043977": {
@@ -20973,7 +20973,7 @@
 "cur_ts": 1797681600,
 "hi": 51.92,
 "lo": -48.46,
-"checked": 1798039117,
+"checked": 1798046266,
 "done": false
 },
 "coin|binance|YBUSDT|1795101558": {
@@ -21703,14 +21703,19 @@
 "r": -2.74,
 "hi": -0.25,
 "lo": -27.52
+},
+"h720": {
+"r": -21.85,
+"hi": 9.36,
+"lo": -29.43
 }
 },
-"cur": -9.75,
-"cur_ts": 1797818400,
+"cur": -22.8,
+"cur_ts": 1798048800,
 "hi": 9.36,
 "lo": -29.43,
-"checked": 1797815901,
-"done": false
+"checked": 1798046266,
+"done": true
 },
 "coin|binance|NVDABUSDT|1795447209": {
 "asset": "coin",
@@ -21737,14 +21742,19 @@
 "r": -10.99,
 "hi": 1.03,
 "lo": -15.49
+},
+"h720": {
+"r": -18.66,
+"hi": 1.03,
+"lo": -29.97
 }
 },
-"cur": -16.52,
-"cur_ts": 1797818400,
+"cur": -18.66,
+"cur_ts": 1798048800,
 "hi": 1.03,
 "lo": -29.97,
-"checked": 1797815901,
-"done": false
+"checked": 1798046266,
+"done": true
 },
 "coin|bitget|CYSUSDT|1795454408": {
 "asset": "coin",
@@ -29395,6 +29405,30 @@
 "hi": 14.1,
 "lo": -8.34,
 "checked": 1798003086,
+"done": false
+},
+"coin|binance|BANKUSDT|1797959866": {
+"asset": "coin",
+"kind": "pump",
+"market": "binance",
+"symbol": "BANKUSDT",
+"name": "BANK",
+"ts": 1797959866.0,
+"price": 0.0136,
+"note": "원인 미확인",
+"repeats": 1,
+"res": {
+"h24": {
+"r": -6.62,
+"hi": 16.91,
+"lo": -9.56
+}
+},
+"cur": -6.62,
+"cur_ts": 1798048800,
+"hi": 16.91,
+"lo": -9.56,
+"checked": 1798046266,
 "done": false
 }
 }
