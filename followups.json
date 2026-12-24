@@ -20705,7 +20705,7 @@
 "cur_ts": 1797624000,
 "hi": 1.59,
 "lo": -35.06,
-"checked": 1798096659,
+"checked": 1798103887,
 "done": false
 },
 "coin|binance|SENTUSDT|1795043977": {
@@ -20973,7 +20973,7 @@
 "cur_ts": 1797681600,
 "hi": 51.92,
 "lo": -48.46,
-"checked": 1798096659,
+"checked": 1798103887,
 "done": false
 },
 "coin|binance|YBUSDT|1795101558": {
@@ -24481,7 +24481,7 @@
 "ts": 1796296684.0,
 "price": 0.0326,
 "note": "검색 급증",
-"repeats": 11,
+"repeats": 12,
 "res": {
 "h24": {
 "r": 2.76,
@@ -26215,7 +26215,7 @@
 "ts": 1796829465.0,
 "price": 0.0041,
 "note": "원인 미확인",
-"repeats": 10,
+"repeats": 11,
 "res": {
 "h24": {
 "r": -14.15,
@@ -28170,7 +28170,7 @@
 "cur_ts": 1797908400,
 "hi": 1.57,
 "lo": -65.49,
-"checked": 1798096659,
+"checked": 1798103887,
 "done": false
 },
 "coin|bitget|GRVTUSDT|1797463101": {
@@ -28855,7 +28855,7 @@
 "ts": 1797614271.0,
 "price": 0.000938,
 "note": "우상향 점수 83.0",
-"repeats": 1,
+"repeats": 2,
 "res": {
 "h24": {
 "r": -5.01,
@@ -29458,7 +29458,7 @@
 "ts": 1797916667.0,
 "price": 0.01705,
 "note": "원인 미확인",
-"repeats": 2,
+"repeats": 3,
 "res": {
 "h24": {
 "r": -14.02,
@@ -29591,6 +29591,30 @@
 "hi": 7.31,
 "lo": -7.62,
 "checked": 1798075073,
+"done": false
+},
+"coin|binance|DIAUSDT|1798010305": {
+"asset": "coin",
+"kind": "pump",
+"market": "binance",
+"symbol": "DIAUSDT",
+"name": "DIA",
+"ts": 1798010305.0,
+"price": 0.3455,
+"note": "거래소 상장",
+"repeats": 5,
+"res": {
+"h24": {
+"r": -39.88,
+"hi": -14.62,
+"lo": -53.4
+}
+},
+"cur": -42.58,
+"cur_ts": 1798106400,
+"hi": -14.62,
+"lo": -53.4,
+"checked": 1798103887,
 "done": false
 }
 }
