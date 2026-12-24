@@ -861,3 +861,5 @@
 {"t": "trend", "ts": 1798103887, "symbol": "ZILUSDT", "base": "ZIL", "price": 0.001132, "score": 81.9, "rs7": 47.3, "rs30": 70.5, "new": true}
 {"t": "trend", "ts": 1798103887, "symbol": "STRKUSDT", "base": "STRK", "price": 0.05726, "score": 81.2, "rs7": 32.9, "rs30": 138.6, "new": true}
 {"t": "trend", "ts": 1798103887, "symbol": "DIAUSDT", "base": "DIA", "price": 0.1985, "score": 68.5, "rs7": 83.1, "rs30": 112.3, "new": true}
+{"t": "pump", "ts": 1798111061, "market": "binance", "symbol": "ZILUSDT", "base": "ZIL", "price": 0.001345, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 15.15, "chg2h": 18.82, "chg24h": 44.78, "qvol": 5575286.439499, "vol_x": 4.9, "off_high": -4.68, "direction": "up", "tag": "검색 급증", "tags": ["검색 급증", "거래량 폭증"], "conf": "낮음", "headline": "Zilliqa 급등 — 관심 급증", "news": ""}
+{"t": "trend", "ts": 1798111066, "symbol": "WLDUSDT", "base": "WLD", "price": 0.2682, "score": 65.4, "rs7": 24.4, "rs30": 44.9, "new": true}
