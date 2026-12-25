@@ -876,3 +876,5 @@
 {"t": "pump", "ts": 1798183063, "market": "binance", "symbol": "SUPERUSDT", "base": "SUPER", "price": 0.1173, "chg5m": 0.0, "chg15m": 0.0, "chg1h": -2.9, "chg2h": 26.95, "chg24h": 34.52, "qvol": 4593707.338, "vol_x": 1.6, "off_high": -7.57, "direction": "up", "tag": "테마 순환매", "tags": ["테마 순환매"], "conf": "보통", "headline": "SuperVerse 급등 — 같은 분야 동반 상승", "news": ""}
 {"t": "pump", "ts": 1798183063, "market": "binance", "symbol": "CATIUSDT", "base": "CATI", "price": 0.04691, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 3.12, "chg2h": 5.61, "chg24h": 24.86, "qvol": 1496584.494043, "vol_x": 2.7, "off_high": -1.01, "direction": "up", "tag": "테마 순환매", "tags": ["테마 순환매"], "conf": "보통", "headline": "Catizen 급등 — 같은 분야 동반 상승", "news": ""}
 {"t": "trend", "ts": 1798197461, "symbol": "CATIUSDT", "base": "CATI", "price": 0.04964, "score": 86.8, "rs7": 24.5, "rs30": 78.1, "new": true}
+{"t": "trend", "ts": 1798204660, "symbol": "HOMEUSDT", "base": "HOME", "price": 0.00869, "score": 91.8, "rs7": 156.1, "rs30": 145.1, "new": true}
+{"t": "trend", "ts": 1798204660, "symbol": "STRKUSDT", "base": "STRK", "price": 0.0627, "score": 83.8, "rs7": 37.5, "rs30": 146.4, "new": true}
