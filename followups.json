@@ -20973,7 +20973,7 @@
 "cur_ts": 1797681600,
 "hi": 51.92,
 "lo": -48.46,
-"checked": 1798226264,
+"checked": 1798233460,
 "done": false
 },
 "coin|binance|YBUSDT|1795101558": {
@@ -28220,7 +28220,7 @@
 "cur_ts": 1797908400,
 "hi": 1.57,
 "lo": -65.49,
-"checked": 1798226264,
+"checked": 1798233460,
 "done": false
 },
 "coin|bitget|GRVTUSDT|1797463101": {
@@ -28725,7 +28725,7 @@
 "cur_ts": 1797908400,
 "hi": 8.79,
 "lo": -28.62,
-"checked": 1798226264,
+"checked": 1798233460,
 "done": false
 },
 "stock|KR|498150|1797556683": {
@@ -29020,13 +29020,18 @@
 "r": 16.38,
 "hi": 17.23,
 "lo": -16.95
+},
+"h168": {
+"r": 16.95,
+"hi": 27.4,
+"lo": -16.95
 }
 },
-"cur": 25.71,
-"cur_ts": 1797886800,
+"cur": 16.95,
+"cur_ts": 1798146000,
 "hi": 27.4,
 "lo": -16.95,
-"checked": 1797887904,
+"checked": 1798233460,
 "done": false
 },
 "coin|binance|IQUSDT|1797650301": {
@@ -29934,6 +29939,30 @@
 "hi": 2.45,
 "lo": -17.48,
 "checked": 1798219095,
+"done": false
+},
+"coin|binance|GALAUSDT|1798139894": {
+"asset": "coin",
+"kind": "pump",
+"market": "binance",
+"symbol": "GALAUSDT",
+"name": "GALA",
+"ts": 1798139894.0,
+"price": 0.001014,
+"note": "뉴스",
+"repeats": 1,
+"res": {
+"h24": {
+"r": -11.64,
+"hi": 4.54,
+"lo": -11.93
+}
+},
+"cur": -11.93,
+"cur_ts": 1798236000,
+"hi": 4.54,
+"lo": -12.72,
+"checked": 1798233460,
 "done": false
 }
 }
