@@ -20705,7 +20705,7 @@
 "cur_ts": 1797624000,
 "hi": 1.59,
 "lo": -35.06,
-"checked": 1798183066,
+"checked": 1798190291,
 "done": false
 },
 "coin|binance|SENTUSDT|1795043977": {
@@ -20973,7 +20973,7 @@
 "cur_ts": 1797681600,
 "hi": 51.92,
 "lo": -48.46,
-"checked": 1798183066,
+"checked": 1798190291,
 "done": false
 },
 "coin|binance|YBUSDT|1795101558": {
@@ -28210,7 +28210,7 @@
 "cur_ts": 1797908400,
 "hi": 1.57,
 "lo": -65.49,
-"checked": 1798183066,
+"checked": 1798190291,
 "done": false
 },
 "coin|bitget|GRVTUSDT|1797463101": {
@@ -28715,7 +28715,7 @@
 "cur_ts": 1797908400,
 "hi": 8.79,
 "lo": -28.62,
-"checked": 1798183066,
+"checked": 1798190291,
 "done": false
 },
 "stock|KR|498150|1797556683": {
@@ -29827,6 +29827,30 @@
 "hi": 4.21,
 "lo": -7.0,
 "checked": 1798161491,
+"done": false
+},
+"coin|bitget|STRATOUSDT|1798103881": {
+"asset": "coin",
+"kind": "pump",
+"market": "bitget",
+"symbol": "STRATOUSDT",
+"name": "STRATO",
+"ts": 1798103881.0,
+"price": 1.24665,
+"note": "뉴스",
+"repeats": 2,
+"res": {
+"h24": {
+"r": 3.29,
+"hi": 76.3,
+"lo": -9.9
+}
+},
+"cur": 3.29,
+"cur_ts": 1798189200,
+"hi": 76.3,
+"lo": -9.9,
+"checked": 1798190291,
 "done": false
 }
 }
