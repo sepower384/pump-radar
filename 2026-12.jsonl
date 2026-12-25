@@ -878,3 +878,4 @@
 {"t": "trend", "ts": 1798197461, "symbol": "CATIUSDT", "base": "CATI", "price": 0.04964, "score": 86.8, "rs7": 24.5, "rs30": 78.1, "new": true}
 {"t": "trend", "ts": 1798204660, "symbol": "HOMEUSDT", "base": "HOME", "price": 0.00869, "score": 91.8, "rs7": 156.1, "rs30": 145.1, "new": true}
 {"t": "trend", "ts": 1798204660, "symbol": "STRKUSDT", "base": "STRK", "price": 0.0627, "score": 83.8, "rs7": 37.5, "rs30": 146.4, "new": true}
+{"t": "pump", "ts": 1798211862, "market": "binance", "symbol": "CATIUSDT", "base": "CATI", "price": 0.06, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 5.56, "chg2h": 11.79, "chg24h": 39.96, "qvol": 7737441.02168, "vol_x": 1.2, "off_high": -5.57, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "Catizen 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
