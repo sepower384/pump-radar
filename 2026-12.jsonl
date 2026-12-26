@@ -896,3 +896,5 @@
 {"t": "pump", "ts": 1798298262, "market": "bitget", "symbol": "SKYAIUSDT", "base": "SKYAI", "price": 0.1066, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 3.69, "chg2h": -0.62, "chg24h": 22.8, "qvol": 6037612.4710017, "vol_x": 0.5, "off_high": -2.08, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "SkyAI 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
 {"t": "trend", "ts": 1798298267, "symbol": "HOMEUSDT", "base": "HOME", "price": 0.00781, "score": 82.1, "rs7": 135.1, "rs30": 125.0, "new": true}
 {"t": "trend", "ts": 1798298267, "symbol": "STRKUSDT", "base": "STRK", "price": 0.06052, "score": 79.5, "rs7": 26.8, "rs30": 141.8, "new": true}
+{"t": "pump", "ts": 1798312665, "market": "binance", "symbol": "DYMUSDT", "base": "DYM", "price": 0.0104, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 6.68, "chg2h": 13.94, "chg24h": 32.15, "qvol": 4286486.51651, "vol_x": 0.3, "off_high": -4.51, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "DYM 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
+{"t": "trend", "ts": 1798312670, "symbol": "COWUSDT", "base": "COW", "price": 0.1147, "score": 65.0, "rs7": 13.5, "rs30": 41.4, "new": true}
