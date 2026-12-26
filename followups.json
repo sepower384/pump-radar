@@ -20973,7 +20973,7 @@
 "cur_ts": 1797681600,
 "hi": 51.92,
 "lo": -48.46,
-"checked": 1798269462,
+"checked": 1798276714,
 "done": false
 },
 "coin|binance|YBUSDT|1795101558": {
@@ -22623,7 +22623,7 @@
 "ts": 1795684789.0,
 "price": 0.006133,
 "note": "우상향 점수 65.3",
-"repeats": 3,
+"repeats": 4,
 "res": {
 "h24": {
 "r": -10.58,
@@ -28250,7 +28250,7 @@
 "cur_ts": 1797908400,
 "hi": 1.57,
 "lo": -65.49,
-"checked": 1798269462,
+"checked": 1798276714,
 "done": false
 },
 "coin|bitget|GRVTUSDT|1797463101": {
@@ -28755,7 +28755,7 @@
 "cur_ts": 1797908400,
 "hi": 8.79,
 "lo": -28.62,
-"checked": 1798269462,
+"checked": 1798276714,
 "done": false
 },
 "stock|KR|498150|1797556683": {
@@ -29152,13 +29152,18 @@
 "r": -7.54,
 "hi": 2.07,
 "lo": -8.93
+},
+"h168": {
+"r": -3.74,
+"hi": 2.07,
+"lo": -11.95
 }
 },
-"cur": -7.43,
-"cur_ts": 1797933600,
+"cur": -3.41,
+"cur_ts": 1798279200,
 "hi": 2.07,
-"lo": -8.93,
-"checked": 1797931061,
+"lo": -11.95,
+"checked": 1798276714,
 "done": false
 },
 "coin|bitget|VELOUSDT|1797686263": {
@@ -29843,13 +29848,18 @@
 "r": -39.88,
 "hi": -14.62,
 "lo": -53.4
+},
+"h72": {
+"r": -56.61,
+"hi": -14.62,
+"lo": -56.82
 }
 },
-"cur": -42.58,
-"cur_ts": 1798106400,
+"cur": -57.31,
+"cur_ts": 1798279200,
 "hi": -14.62,
-"lo": -53.4,
-"checked": 1798103887,
+"lo": -57.51,
+"checked": 1798276714,
 "done": false
 },
 "coin|bitget|QUSDT|1798060663": {
@@ -30018,6 +30028,54 @@
 "hi": 4.54,
 "lo": -12.72,
 "checked": 1798233460,
+"done": false
+},
+"coin|binance|SUPERUSDT|1798183063": {
+"asset": "coin",
+"kind": "pump",
+"market": "binance",
+"symbol": "SUPERUSDT",
+"name": "SUPER",
+"ts": 1798183063.0,
+"price": 0.1173,
+"note": "테마 순환매",
+"repeats": 1,
+"res": {
+"h24": {
+"r": -15.26,
+"hi": -0.85,
+"lo": -16.62
+}
+},
+"cur": -14.92,
+"cur_ts": 1798279200,
+"hi": -0.85,
+"lo": -16.62,
+"checked": 1798276714,
+"done": false
+},
+"coin|binance|CATIUSDT|1798183063": {
+"asset": "coin",
+"kind": "pump",
+"market": "binance",
+"symbol": "CATIUSDT",
+"name": "CATI",
+"ts": 1798183063.0,
+"price": 0.04691,
+"note": "테마 순환매",
+"repeats": 5,
+"res": {
+"h24": {
+"r": 9.15,
+"hi": 40.14,
+"lo": -1.15
+}
+},
+"cur": 7.84,
+"cur_ts": 1798279200,
+"hi": 40.14,
+"lo": -1.15,
+"checked": 1798276714,
 "done": false
 }
 }
