@@ -912,3 +912,4 @@
 {"t": "trend", "ts": 1798391870, "symbol": "HOMEUSDT", "base": "HOME", "price": 0.00805, "score": 78.2, "rs7": 145.5, "rs30": 131.2, "new": true}
 {"t": "trend", "ts": 1798391870, "symbol": "CATIUSDT", "base": "CATI", "price": 0.04546, "score": 67.2, "rs7": 20.8, "rs30": 51.1, "new": true}
 {"t": "trend", "ts": 1798391870, "symbol": "PUMPUSDT", "base": "PUMP", "price": 0.003319, "score": 66.5, "rs7": 9.1, "rs30": 53.3, "new": true}
+{"t": "pump", "ts": 1798413493, "market": "binance", "symbol": "THEUSDT", "base": "THE", "price": 0.025, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 3.29, "chg2h": 7.26, "chg24h": 23.15, "qvol": 4704077.85644, "vol_x": 0.8, "off_high": -12.24, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "THE 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
