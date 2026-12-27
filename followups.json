@@ -22762,7 +22762,7 @@
 "cur_ts": 1798344000,
 "hi": 13.06,
 "lo": -39.45,
-"checked": 1798370257,
+"checked": 1798377471,
 "done": false
 },
 "stock|KR|115180|1795749642": {
@@ -22946,14 +22946,19 @@
 "r": -47.51,
 "hi": 164.3,
 "lo": -50.52
+},
+"h720": {
+"r": -28.55,
+"hi": 164.3,
+"lo": -66.23
 }
 },
-"cur": -29.96,
-"cur_ts": 1797818400,
+"cur": -28.69,
+"cur_ts": 1798380000,
 "hi": 164.3,
 "lo": -66.23,
-"checked": 1797815901,
-"done": false
+"checked": 1798377471,
+"done": true
 },
 "stock|US|TE|1795792798": {
 "asset": "stock",
@@ -28285,7 +28290,7 @@
 "cur_ts": 1797908400,
 "hi": 1.57,
 "lo": -65.49,
-"checked": 1798370257,
+"checked": 1798377471,
 "done": false
 },
 "coin|bitget|GRVTUSDT|1797463101": {
@@ -28790,7 +28795,7 @@
 "cur_ts": 1797908400,
 "hi": 8.79,
 "lo": -28.62,
-"checked": 1798370257,
+"checked": 1798377471,
 "done": false
 },
 "stock|KR|498150|1797556683": {
@@ -30180,6 +30185,54 @@
 "hi": 9.86,
 "lo": -15.41,
 "checked": 1798348665,
+"done": false
+},
+"coin|binance|SAHARAUSDT|1798283862": {
+"asset": "coin",
+"kind": "pump",
+"market": "binance",
+"symbol": "SAHARAUSDT",
+"name": "SAHARA",
+"ts": 1798283862.0,
+"price": 0.00472,
+"note": "거래량 폭증",
+"repeats": 2,
+"res": {
+"h24": {
+"r": -3.6,
+"hi": 5.93,
+"lo": -18.22
+}
+},
+"cur": 2.33,
+"cur_ts": 1798380000,
+"hi": 9.53,
+"lo": -18.22,
+"checked": 1798377471,
+"done": false
+},
+"coin|binance|IDUSDT|1798291065": {
+"asset": "coin",
+"kind": "pump",
+"market": "binance",
+"symbol": "IDUSDT",
+"name": "ID",
+"ts": 1798291065.0,
+"price": 0.023,
+"note": "원인 미확인",
+"repeats": 2,
+"res": {
+"h24": {
+"r": -9.57,
+"hi": 6.52,
+"lo": -16.52
+}
+},
+"cur": -9.13,
+"cur_ts": 1798380000,
+"hi": 6.52,
+"lo": -16.52,
+"checked": 1798377471,
 "done": false
 }
 }
