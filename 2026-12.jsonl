@@ -930,3 +930,7 @@
 {"t": "trend", "ts": 1798485508, "symbol": "HOMEUSDT", "base": "HOME", "price": 0.01366, "score": 90.3, "rs7": 74.9, "rs30": 319.2, "new": true}
 {"t": "trend", "ts": 1798485508, "symbol": "PUMPUSDT", "base": "PUMP", "price": 0.003216, "score": 77.6, "rs7": 13.7, "rs30": 54.6, "new": true}
 {"t": "trend", "ts": 1798485508, "symbol": "CATIUSDT", "base": "CATI", "price": 0.04595, "score": 68.6, "rs7": 23.8, "rs30": 56.6, "new": true}
+{"t": "pump", "ts": 1798492668, "market": "binance", "symbol": "BANKUSDT", "base": "BANK", "price": 0.0199, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 6.42, "chg2h": 11.8, "chg24h": 48.51, "qvol": 12047615.39327, "vol_x": 0.9, "off_high": -5.24, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "Lorenzo Protocol 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
+{"t": "pump", "ts": 1798492668, "market": "bitget", "symbol": "ICNTUSDT", "base": "ICNT", "price": 0.2651, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 4.33, "chg2h": -5.19, "chg24h": 37.0, "qvol": 1487318.655385, "vol_x": 0.2, "off_high": -14.15, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "Impossible Cloud Network Token 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
+{"t": "trend", "ts": 1798492681, "symbol": "BANKUSDT", "base": "BANK", "price": 0.02, "score": 72.5, "rs7": 64.9, "rs30": 66.5, "new": true}
+{"t": "trend", "ts": 1798492681, "symbol": "ZECUSDT", "base": "ZEC", "price": 812.2, "score": 66.8, "rs7": 22.9, "rs30": 36.4, "new": true}
