@@ -2176,5 +2176,23 @@
 "result_pct": 2.54,
 "resolved_ts": 1797887868,
 "reported": 1
+},
+{
+"id": 123,
+"ts": 1798427897,
+"market": "KR",
+"symbol": "475960",
+"name": "토모큐브",
+"theme": "오가노이드",
+"leader": "엠비디",
+"ref_price": 46350.0,
+"target_pct": 2.0,
+"deadline": 1798525800,
+"status": "pending",
+"best_price": 46350.0,
+"last_price": null,
+"result_pct": null,
+"resolved_ts": null,
+"reported": 0
 }
 ]
