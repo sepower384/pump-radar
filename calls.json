@@ -2194,5 +2194,41 @@
 "result_pct": -4.96,
 "resolved_ts": 1798528681,
 "reported": 1
+},
+{
+"id": 124,
+"ts": 1798557462,
+"market": "US",
+"symbol": "RGTI",
+"name": "Rigetti Computing, Inc.",
+"theme": "양자컴퓨팅",
+"leader": "IonQ, Inc.",
+"ref_price": 11.21,
+"target_pct": 2.0,
+"deadline": 1798664400,
+"status": "pending",
+"best_price": 11.21,
+"last_price": null,
+"result_pct": null,
+"resolved_ts": null,
+"reported": 0
+},
+{
+"id": 125,
+"ts": 1798557462,
+"market": "US",
+"symbol": "QBTS",
+"name": "D-Wave Quantum Inc.",
+"theme": "양자컴퓨팅",
+"leader": "IonQ, Inc.",
+"ref_price": 9.32,
+"target_pct": 2.0,
+"deadline": 1798664400,
+"status": "pending",
+"best_price": 9.32,
+"last_price": null,
+"result_pct": null,
+"resolved_ts": null,
+"reported": 0
 }
 ]
