@@ -952,3 +952,4 @@
 {"t": "trend", "ts": 1798543112, "symbol": "BANKUSDT", "base": "BANK", "price": 0.0197, "score": 69.9, "rs7": 39.7, "rs30": 71.0, "new": true}
 {"t": "trend", "ts": 1798543112, "symbol": "BARDUSDT", "base": "BARD", "price": 0.0953, "score": 65.7, "rs7": 17.4, "rs30": 65.5, "new": true}
 {"t": "trend", "ts": 1798543112, "symbol": "ZECUSDT", "base": "ZEC", "price": 812.9, "score": 65.0, "rs7": 23.9, "rs30": 35.9, "new": true}
+{"t": "pump", "ts": 1798550263, "market": "binance", "symbol": "FOGOUSDT", "base": "FOGO", "price": 0.0015, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 9.49, "chg2h": 11.94, "chg24h": 26.05, "qvol": 3917204.2367, "vol_x": 3.4, "off_high": -5.66, "direction": "up", "tag": "거래량 폭증", "tags": ["거래량 폭증"], "conf": "낮음", "headline": "FOGO 급등 — 매수세 몰림", "news": ""}
