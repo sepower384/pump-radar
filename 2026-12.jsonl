@@ -949,3 +949,6 @@
 {"t": "pump", "ts": 1798535866, "market": "binance", "symbol": "BANANAUSDT", "base": "BANANA", "price": 2.894, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 2.81, "chg2h": 10.92, "chg24h": 30.24, "qvol": 5511311.073952, "vol_x": 1.1, "off_high": -6.61, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "Banana Gun 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
 {"t": "trend", "ts": 1798535873, "symbol": "PUMPUSDT", "base": "PUMP", "price": 0.003456, "score": 93.7, "rs7": 24.5, "rs30": 61.4, "new": true}
 {"t": "trend", "ts": 1798535873, "symbol": "HOMEUSDT", "base": "HOME", "price": 0.01339, "score": 87.1, "rs7": 98.7, "rs30": 308.2, "new": true}
+{"t": "trend", "ts": 1798543112, "symbol": "BANKUSDT", "base": "BANK", "price": 0.0197, "score": 69.9, "rs7": 39.7, "rs30": 71.0, "new": true}
+{"t": "trend", "ts": 1798543112, "symbol": "BARDUSDT", "base": "BARD", "price": 0.0953, "score": 65.7, "rs7": 17.4, "rs30": 65.5, "new": true}
+{"t": "trend", "ts": 1798543112, "symbol": "ZECUSDT", "base": "ZEC", "price": 812.9, "score": 65.0, "rs7": 23.9, "rs30": 35.9, "new": true}
