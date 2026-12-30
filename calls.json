@@ -2230,5 +2230,23 @@
 "result_pct": -3.54,
 "resolved_ts": null,
 "reported": 0
+},
+{
+"id": 126,
+"ts": 1798600718,
+"market": "KR",
+"symbol": "328130",
+"name": "루닛",
+"theme": "의료AI",
+"leader": "뷰노",
+"ref_price": 16200.0,
+"target_pct": 2.0,
+"deadline": 1799044200,
+"status": "pending",
+"best_price": 16200.0,
+"last_price": null,
+"result_pct": null,
+"resolved_ts": null,
+"reported": 0
 }
 ]
