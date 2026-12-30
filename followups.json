@@ -22740,7 +22740,7 @@
 "ts": 1795749614.0,
 "price": 0.033672,
 "note": "거래량 폭증",
-"repeats": 2,
+"repeats": 3,
 "res": {
 "h24": {
 "r": -14.53,
@@ -22762,7 +22762,7 @@
 "cur_ts": 1798344000,
 "hi": 13.06,
 "lo": -39.45,
-"checked": 1798636672,
+"checked": 1798643913,
 "done": false
 },
 "stock|KR|115180|1795749642": {
@@ -23069,7 +23069,7 @@
 "cur_ts": 1797908400,
 "hi": 4.45,
 "lo": -91.55,
-"checked": 1798636672,
+"checked": 1798643913,
 "done": false
 },
 "stock|US|LAES|1795800015": {
@@ -23298,7 +23298,7 @@
 "cur_ts": 1798473600,
 "hi": 18.41,
 "lo": -87.16,
-"checked": 1798636672,
+"checked": 1798643913,
 "done": false
 },
 "coin|bitget|LABUSDT|1795879204": {
@@ -23332,7 +23332,7 @@
 "cur_ts": 1798473600,
 "hi": 2.45,
 "lo": -62.71,
-"checked": 1798636672,
+"checked": 1798643913,
 "done": false
 },
 "coin|binance|FETUSDT|1795915207": {
@@ -23711,14 +23711,19 @@
 "r": -21.95,
 "hi": 30.49,
 "lo": -33.47
+},
+"h720": {
+"r": -19.11,
+"hi": 30.49,
+"lo": -33.47
 }
 },
-"cur": -16.4,
-"cur_ts": 1798423200,
+"cur": -19.11,
+"cur_ts": 1798646400,
 "hi": 30.49,
 "lo": -33.47,
-"checked": 1798420671,
-"done": false
+"checked": 1798643913,
+"done": true
 },
 "coin|binance|ANTBUSDT|1796044833": {
 "asset": "coin",
@@ -23745,14 +23750,19 @@
 "r": 23.25,
 "hi": 32.99,
 "lo": -3.61
+},
+"h720": {
+"r": 57.04,
+"hi": 65.84,
+"lo": -3.61
 }
 },
-"cur": 60.72,
-"cur_ts": 1798423200,
+"cur": 55.4,
+"cur_ts": 1798646400,
 "hi": 65.84,
 "lo": -3.61,
-"checked": 1798420671,
-"done": false
+"checked": 1798643913,
+"done": true
 },
 "coin|binance|SHAZBUSDT|1796052006": {
 "asset": "coin",
@@ -28370,7 +28380,7 @@
 "cur_ts": 1797908400,
 "hi": 1.57,
 "lo": -65.49,
-"checked": 1798636672,
+"checked": 1798643913,
 "done": false
 },
 "coin|bitget|GRVTUSDT|1797463101": {
@@ -28875,7 +28885,7 @@
 "cur_ts": 1797908400,
 "hi": 8.79,
 "lo": -28.62,
-"checked": 1798636672,
+"checked": 1798643913,
 "done": false
 },
 "stock|KR|498150|1797556683": {
@@ -29975,7 +29985,7 @@
 "ts": 1797974263.0,
 "price": 754.0,
 "note": "뉴스",
-"repeats": 4,
+"repeats": 5,
 "res": {
 "h24": {
 "r": -3.29,
@@ -30517,7 +30527,7 @@
 "ts": 1798348660.0,
 "price": 0.3512,
 "note": "원인 미확인",
-"repeats": 6,
+"repeats": 7,
 "res": {
 "h24": {
 "r": 35.64,
@@ -30655,6 +30665,54 @@
 "hi": -2.0,
 "lo": -18.0,
 "checked": 1798636672,
+"done": false
+},
+"stock|US|RGTI|1798557462": {
+"asset": "stock",
+"kind": "stock",
+"market": "US",
+"symbol": "RGTI",
+"name": "Rigetti Computing, Inc.",
+"ts": 1798557462.0,
+"price": 11.21,
+"note": "양자컴퓨팅 관찰 콜",
+"repeats": 1,
+"res": {
+"h24": {
+"r": -5.8,
+"hi": 1.83,
+"lo": -7.76
+}
+},
+"cur": -5.53,
+"cur_ts": 1798664400,
+"hi": 1.83,
+"lo": -8.74,
+"checked": 1798643913,
+"done": false
+},
+"stock|US|QBTS|1798557462": {
+"asset": "stock",
+"kind": "stock",
+"market": "US",
+"symbol": "QBTS",
+"name": "D-Wave Quantum Inc.",
+"ts": 1798557462.0,
+"price": 9.32,
+"note": "양자컴퓨팅 관찰 콜",
+"repeats": 1,
+"res": {
+"h24": {
+"r": -3.54,
+"hi": 2.79,
+"lo": -6.33
+}
+},
+"cur": -3.65,
+"cur_ts": 1798664400,
+"hi": 2.79,
+"lo": -6.76,
+"checked": 1798643913,
 "done": false
 }
 }
