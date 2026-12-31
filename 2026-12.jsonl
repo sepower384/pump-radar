@@ -995,3 +995,7 @@
 {"t": "trend", "ts": 1798665471, "symbol": "BANANAUSDT", "base": "BANANA", "price": 4.204, "score": 71.2, "rs7": 66.0, "rs30": 104.8, "new": true}
 {"t": "trend", "ts": 1798665471, "symbol": "币安人生USDT", "base": "币安人生", "price": 0.5951, "score": 65.9, "rs7": 8.2, "rs30": 57.1, "new": true}
 {"t": "trend", "ts": 1798665471, "symbol": "STRKUSDT", "base": "STRK", "price": 0.0729, "score": 65.0, "rs7": 28.8, "rs30": 205.9, "new": true}
+{"t": "pump", "ts": 1798679885, "market": "binance", "symbol": "PROVEUSDT", "base": "PROVE", "price": 0.1465, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 51.19, "chg2h": 53.24, "chg24h": 54.54, "qvol": 3514431.90235, "vol_x": 4.8, "off_high": -1.01, "direction": "up", "tag": "국내 매수세", "tags": ["국내 매수세", "거래량 폭증"], "conf": "낮음", "headline": "Succinct 급등 — 한국에서 먼저 매수", "news": ""}
+{"t": "pump", "ts": 1798679885, "market": "binance", "symbol": "STRKUSDT", "base": "STRK", "price": 0.07682, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 3.91, "chg2h": 3.52, "chg24h": 26.91, "qvol": 57181432.8408442, "vol_x": 0.8, "off_high": -0.89, "direction": "up", "tag": "뉴스", "tags": ["뉴스", "뉴스", "검색 급증"], "conf": "높음", "headline": "Starknet 급등 — 뉴스 재료", "news": "STRK Jumps 25% as Starknet Moves to Cut Ties With Ethereum (BigGo Finance)"}
+{"t": "trend", "ts": 1798679890, "symbol": "PUMPUSDT", "base": "PUMP", "price": 0.003672, "score": 84.6, "rs7": 22.3, "rs30": 47.4, "new": true}
+{"t": "trend", "ts": 1798679890, "symbol": "HOMEUSDT", "base": "HOME", "price": 0.01311, "score": 79.0, "rs7": 52.2, "rs30": 259.5, "new": true}
