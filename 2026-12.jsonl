@@ -999,3 +999,4 @@
 {"t": "pump", "ts": 1798679885, "market": "binance", "symbol": "STRKUSDT", "base": "STRK", "price": 0.07682, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 3.91, "chg2h": 3.52, "chg24h": 26.91, "qvol": 57181432.8408442, "vol_x": 0.8, "off_high": -0.89, "direction": "up", "tag": "뉴스", "tags": ["뉴스", "뉴스", "검색 급증"], "conf": "높음", "headline": "Starknet 급등 — 뉴스 재료", "news": "STRK Jumps 25% as Starknet Moves to Cut Ties With Ethereum (BigGo Finance)"}
 {"t": "trend", "ts": 1798679890, "symbol": "PUMPUSDT", "base": "PUMP", "price": 0.003672, "score": 84.6, "rs7": 22.3, "rs30": 47.4, "new": true}
 {"t": "trend", "ts": 1798679890, "symbol": "HOMEUSDT", "base": "HOME", "price": 0.01311, "score": 79.0, "rs7": 52.2, "rs30": 259.5, "new": true}
+{"t": "trend", "ts": 1798687088, "symbol": "COWUSDT", "base": "COW", "price": 0.1306, "score": 70.1, "rs7": 15.6, "rs30": 56.0, "new": true}
