@@ -188,5 +188,35 @@
    "status": "ok",
    "message_id": 2157
   }
+ },
+ "M-2026-12": {
+  "at": 1798766300,
+  "file": "급등탐정_월간리포트_2026-12.pdf",
+  "ups": 425,
+  "scored": 415,
+  "telegram": {
+   "status": "ok",
+   "message_id": 2243
+  }
+ },
+ "Q-2026-4": {
+  "at": 1798766303,
+  "file": "급등탐정_분기리포트_2026-4.pdf",
+  "ups": 1136,
+  "scored": 1126,
+  "telegram": {
+   "status": "ok",
+   "message_id": 2244
+  }
+ },
+ "Y-2026": {
+  "at": 1798766305,
+  "file": "급등탐정_연간리포트_2026.pdf",
+  "ups": 1472,
+  "scored": 1462,
+  "telegram": {
+   "status": "ok",
+   "message_id": 2245
+  }
  }
 }
