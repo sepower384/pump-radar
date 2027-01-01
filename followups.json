@@ -22762,7 +22762,7 @@
 "cur_ts": 1798344000,
 "hi": 13.06,
 "lo": -39.45,
-"checked": 1798787895,
+"checked": 1798795062,
 "done": false
 },
 "stock|KR|115180|1795749642": {
@@ -23069,7 +23069,7 @@
 "cur_ts": 1797908400,
 "hi": 4.45,
 "lo": -91.55,
-"checked": 1798787895,
+"checked": 1798795062,
 "done": false
 },
 "stock|US|LAES|1795800015": {
@@ -23298,7 +23298,7 @@
 "cur_ts": 1798473600,
 "hi": 18.41,
 "lo": -87.16,
-"checked": 1798787895,
+"checked": 1798795062,
 "done": false
 },
 "coin|bitget|LABUSDT|1795879204": {
@@ -23332,7 +23332,7 @@
 "cur_ts": 1798473600,
 "hi": 2.45,
 "lo": -62.71,
-"checked": 1798787895,
+"checked": 1798795062,
 "done": false
 },
 "coin|binance|FETUSDT|1795915207": {
@@ -28470,7 +28470,7 @@
 "cur_ts": 1797908400,
 "hi": 1.57,
 "lo": -65.49,
-"checked": 1798787895,
+"checked": 1798795062,
 "done": false
 },
 "coin|bitget|GRVTUSDT|1797463101": {
@@ -28975,7 +28975,7 @@
 "cur_ts": 1797908400,
 "hi": 8.79,
 "lo": -28.62,
-"checked": 1798787895,
+"checked": 1798795062,
 "done": false
 },
 "stock|KR|498150|1797556683": {
@@ -30778,7 +30778,7 @@
 "ts": 1798535866.0,
 "price": 2.894,
 "note": "원인 미확인",
-"repeats": 10,
+"repeats": 11,
 "res": {
 "h24": {
 "r": 85.25,
@@ -31031,6 +31031,78 @@
 "hi": -0.34,
 "lo": -30.24,
 "checked": 1798773485,
+"done": false
+},
+"coin|binance|MINAUSDT|1798701502": {
+"asset": "coin",
+"kind": "pump",
+"market": "binance",
+"symbol": "MINAUSDT",
+"name": "MINA",
+"ts": 1798701502.0,
+"price": 0.05082,
+"note": "뉴스",
+"repeats": 1,
+"res": {
+"h24": {
+"r": -19.74,
+"hi": 4.29,
+"lo": -21.68
+}
+},
+"cur": -18.42,
+"cur_ts": 1798797600,
+"hi": 4.29,
+"lo": -21.68,
+"checked": 1798795062,
+"done": false
+},
+"coin|binance|ZKPUSDT|1798701502": {
+"asset": "coin",
+"kind": "pump",
+"market": "binance",
+"symbol": "ZKPUSDT",
+"name": "ZKP",
+"ts": 1798701502.0,
+"price": 0.0278,
+"note": "뉴스",
+"repeats": 1,
+"res": {
+"h24": {
+"r": -11.87,
+"hi": -7.19,
+"lo": -16.19
+}
+},
+"cur": -8.99,
+"cur_ts": 1798797600,
+"hi": -1.44,
+"lo": -16.19,
+"checked": 1798795062,
+"done": false
+},
+"coin|binance|TURBOUSDT|1798708660": {
+"asset": "coin",
+"kind": "pump",
+"market": "binance",
+"symbol": "TURBOUSDT",
+"name": "TURBO",
+"ts": 1798708660.0,
+"price": 0.000596,
+"note": "거래소 상장",
+"repeats": 2,
+"res": {
+"h24": {
+"r": -7.89,
+"hi": 4.7,
+"lo": -16.11
+}
+},
+"cur": -7.05,
+"cur_ts": 1798797600,
+"hi": 4.7,
+"lo": -16.11,
+"checked": 1798795062,
 "done": false
 }
 }
