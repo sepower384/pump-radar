@@ -22762,7 +22762,7 @@
 "cur_ts": 1798344000,
 "hi": 13.06,
 "lo": -39.45,
-"checked": 1798823865,
+"checked": 1798831063,
 "done": false
 },
 "stock|KR|115180|1795749642": {
@@ -23069,7 +23069,7 @@
 "cur_ts": 1797908400,
 "hi": 4.45,
 "lo": -91.55,
-"checked": 1798823865,
+"checked": 1798831063,
 "done": false
 },
 "stock|US|LAES|1795800015": {
@@ -23298,7 +23298,7 @@
 "cur_ts": 1798473600,
 "hi": 18.41,
 "lo": -87.16,
-"checked": 1798823865,
+"checked": 1798831063,
 "done": false
 },
 "coin|bitget|LABUSDT|1795879204": {
@@ -23332,7 +23332,7 @@
 "cur_ts": 1798473600,
 "hi": 2.45,
 "lo": -62.71,
-"checked": 1798823865,
+"checked": 1798831063,
 "done": false
 },
 "coin|binance|FETUSDT|1795915207": {
@@ -28485,7 +28485,7 @@
 "cur_ts": 1797908400,
 "hi": 1.57,
 "lo": -65.49,
-"checked": 1798823865,
+"checked": 1798831063,
 "done": false
 },
 "coin|bitget|GRVTUSDT|1797463101": {
@@ -28990,7 +28990,7 @@
 "cur_ts": 1797908400,
 "hi": 8.79,
 "lo": -28.62,
-"checked": 1798823865,
+"checked": 1798831063,
 "done": false
 },
 "stock|KR|498150|1797556683": {
@@ -30793,7 +30793,7 @@
 "ts": 1798535866.0,
 "price": 2.894,
 "note": "원인 미확인",
-"repeats": 12,
+"repeats": 13,
 "res": {
 "h24": {
 "r": 85.25,
@@ -31162,6 +31162,30 @@
 "hi": 4.92,
 "lo": -17.85,
 "checked": 1798809490,
+"done": false
+},
+"coin|bitget|TRIAUSDT|1798737501": {
+"asset": "coin",
+"kind": "pump",
+"market": "bitget",
+"symbol": "TRIAUSDT",
+"name": "TRIA",
+"ts": 1798737501.0,
+"price": 0.003447,
+"note": "원인 미확인",
+"repeats": 1,
+"res": {
+"h24": {
+"r": -19.06,
+"hi": 32.96,
+"lo": -22.92
+}
+},
+"cur": -14.8,
+"cur_ts": 1798830000,
+"hi": 32.96,
+"lo": -22.92,
+"checked": 1798831063,
 "done": false
 }
 }

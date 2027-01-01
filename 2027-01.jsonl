@@ -22,3 +22,4 @@
 {"t": "trend", "ts": 1798823863, "symbol": "PUMPUSDT", "base": "PUMP", "price": 0.003921, "score": 95.1, "rs7": 27.1, "rs30": 65.9, "new": true}
 {"t": "trend", "ts": 1798823863, "symbol": "TURBOUSDT", "base": "TURBO", "price": 0.00062, "score": 73.3, "rs7": 33.5, "rs30": 31.2, "new": true}
 {"t": "trend", "ts": 1798823863, "symbol": "DASHUSDT", "base": "DASH", "price": 34.66, "score": 68.9, "rs7": 15.6, "rs30": 19.4, "new": true}
+{"t": "pump", "ts": 1798831059, "market": "binance", "symbol": "BANANAUSDT", "base": "BANANA", "price": 5.027, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 4.23, "chg2h": 10.1, "chg24h": 20.61, "qvol": 19542176.372786, "vol_x": 1.1, "off_high": -2.24, "direction": "up", "tag": "원인 미확인", "tags": ["원인 미확인"], "conf": "낮음", "headline": "Banana Gun 급등 — 이유 불명 · 큰손 주도 의심", "news": ""}
