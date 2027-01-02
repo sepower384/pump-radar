@@ -26,3 +26,4 @@
 {"t": "trend", "ts": 1798838309, "symbol": "ZECUSDT", "base": "ZEC", "price": 1006.4, "score": 97.7, "rs7": 28.9, "rs30": 59.5, "new": true}
 {"t": "trend", "ts": 1798859906, "symbol": "STRKUSDT", "base": "STRK", "price": 0.07215, "score": 80.6, "rs7": 19.5, "rs30": 215.2, "new": true}
 {"t": "trend", "ts": 1798859906, "symbol": "BANANAUSDT", "base": "BANANA", "price": 4.815, "score": 77.8, "rs7": 107.5, "rs30": 118.4, "new": true}
+{"t": "pump", "ts": 1798867059, "market": "bitget", "symbol": "USUSDT", "base": "US", "price": 0.002786, "chg5m": 0.0, "chg15m": 0.0, "chg1h": 10.51, "chg2h": 6.99, "chg24h": 37.85, "qvol": 1469300.78588281, "vol_x": 0.6, "off_high": -4.23, "direction": "up", "tag": "뉴스", "tags": ["뉴스", "뉴스"], "conf": "높음", "headline": "US 급등 — 뉴스 재료", "news": "[아침코인] 1월 2일 US(탈루스) 34%↑ BICO(바이코노미) 33%↑ 등 (디지털애셋)"}
